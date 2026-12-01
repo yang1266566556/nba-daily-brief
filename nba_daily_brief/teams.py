@@ -6,7 +6,8 @@ three-letter stats codes for a few teams (NY, GS, NO, SA, WSH, UTAH).
 
 from __future__ import annotations
 
-# abbr -> (Chinese, English nickname used in prose and X queries)
+# abbr -> (Chinese, English nickname). Nicknames are for prose only.
+# X search does not use them: bare words like Heat or Spurs match the wrong posts.
 TEAMS: dict[str, tuple[str, str]] = {
     "ATL": ("老鹰", "Hawks"),
     "BOS": ("凯尔特人", "Celtics"),
@@ -48,11 +49,61 @@ TEAMS: dict[str, tuple[str, str]] = {
 
 POR_ABBRS = {"POR"}
 
+# ESPN scoreboard spellings that should share one full name.
+ABBR_CANON = {
+    "GSW": "GS",
+    "NOP": "NO",
+    "NYK": "NY",
+    "SAS": "SA",
+    "UTA": "UTAH",
+    "WAS": "WSH",
+}
+
+# Full names as ESPN's team directory spells them. "LA Clippers" is their
+# display name; "Los Angeles Clippers" is the other unambiguous full form.
+FULL_NAMES: dict[str, tuple[str, ...]] = {
+    "ATL": ("Atlanta Hawks",),
+    "BOS": ("Boston Celtics",),
+    "BKN": ("Brooklyn Nets",),
+    "CHA": ("Charlotte Hornets",),
+    "CHI": ("Chicago Bulls",),
+    "CLE": ("Cleveland Cavaliers",),
+    "DAL": ("Dallas Mavericks",),
+    "DEN": ("Denver Nuggets",),
+    "DET": ("Detroit Pistons",),
+    "GS": ("Golden State Warriors",),
+    "HOU": ("Houston Rockets",),
+    "IND": ("Indiana Pacers",),
+    "LAC": ("LA Clippers", "Los Angeles Clippers"),
+    "LAL": ("Los Angeles Lakers",),
+    "MEM": ("Memphis Grizzlies",),
+    "MIA": ("Miami Heat",),
+    "MIL": ("Milwaukee Bucks",),
+    "MIN": ("Minnesota Timberwolves",),
+    "NO": ("New Orleans Pelicans",),
+    "NY": ("New York Knicks",),
+    "OKC": ("Oklahoma City Thunder",),
+    "ORL": ("Orlando Magic",),
+    "PHI": ("Philadelphia 76ers",),
+    "PHX": ("Phoenix Suns",),
+    "POR": ("Portland Trail Blazers",),
+    "SA": ("San Antonio Spurs",),
+    "SAC": ("Sacramento Kings",),
+    "TOR": ("Toronto Raptors",),
+    "UTAH": ("Utah Jazz",),
+    "WSH": ("Washington Wizards",),
+}
+
 
 def normalize_abbr(abbr: str | None) -> str:
     if not abbr:
         return ""
     return abbr.upper()
+
+
+def canonical_abbr(abbr: str | None) -> str:
+    key = normalize_abbr(abbr)
+    return ABBR_CANON.get(key, key)
 
 
 def zh_name(abbr: str | None) -> str:
@@ -67,6 +118,10 @@ def en_nickname(abbr: str | None) -> str:
     if key in TEAMS:
         return TEAMS[key][1]
     return key or "Unknown"
+
+
+def en_full_names(abbr: str | None) -> tuple[str, ...]:
+    return FULL_NAMES.get(canonical_abbr(abbr), ())
 
 
 def team_label(abbr: str | None) -> str:

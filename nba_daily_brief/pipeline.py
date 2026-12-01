@@ -144,7 +144,12 @@ def collect(slate: date, selection: str, now: datetime, failures: list[dict], so
     finals = [game for game in games if game.get("final")]
     if finals:
         start, end = window_for(finals)
-        x_payload = fetch_posts(finals, start, end)
+        x_payload = fetch_posts(
+            finals,
+            start,
+            end,
+            featured_id=(featured or {}).get("id"),
+        )
     next_games = []
     if not finals:
         next_games = _upcoming_league_games(payload or {}, slate, failures)

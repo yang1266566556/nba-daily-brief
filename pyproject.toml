@@ -7,3 +7,6 @@ dependencies = []
 
 [tool.setuptools.packages.find]
 include = ["nba_daily_brief*"]
+
+[tool.setuptools.package-data]
+nba_daily_brief = ["data/*.json"]
