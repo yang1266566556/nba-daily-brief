@@ -1,6 +1,6 @@
 {
   "slate": "2026-11-29",
-  "generated_at": "2026-12-01T11:36:29.924345+08:00",
+  "generated_at": "2026-12-01T11:43:34.967698+08:00",
   "selection": "requested",
   "season_name": "2026-27",
   "games": [
@@ -9966,7 +9966,7 @@
       "diff": 231.0
     }
   },
-  "standings_at": "2026-12-01T11:36:29.924345+08:00",
+  "standings_at": "2026-12-01T11:43:34.967698+08:00",
   "standings_focus": [
     "POR",
     "NO"
@@ -11231,8 +11231,9 @@
   ],
   "cdn_note": "cdn.nba.com 的当日记分板没有取到（常见是 403 或超时）。本报比分不用它，也不把失败补成数字。",
   "x": {
-    "status": "skipped",
-    "note": "这次运行的环境里没有 X_BEARER_TOKEN（或等价的 TWITTER_BEARER_TOKEN），相关帖文省略，也不抓取网页。仓库里的 Actions secret 不会进入这次生成；在这个分支上重跑同一天时，secret 会写进同一份 reports 目录。"
+    "status": "error",
+    "note": "已配置 token，但 X 官方接口返回 HTTP 401（token 无效或已过期）。这一节不编造帖文，也不改用网页抓取。",
+    "query": "(Cavaliers OR Heat OR Grizzlies OR Lakers OR Spurs OR Celtics OR Jazz OR Suns) lang:en -is:retweet -is:reply"
   },
   "next_games": [],
   "methods_href": "../../docs/methods.md",

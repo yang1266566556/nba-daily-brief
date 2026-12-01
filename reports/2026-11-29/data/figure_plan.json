@@ -1,7 +1,7 @@
 {
   "font_family": "Noto Sans CJK SC",
   "dpi": 600,
-  "figures_dir": "/workspace/reports/2026-11-29/figures",
+  "figures_dir": "/home/runner/work/nba-daily-brief/nba-daily-brief/reports/2026-11-29/figures",
   "figures": [
     {
       "id": "shot_hotspot",

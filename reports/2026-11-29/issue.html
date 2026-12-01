@@ -86,7 +86,7 @@
 <p align="center"><img src="figures/cover.png" alt="2026.11.29 画报封面：鹈鹕 109，开拓者 112。15分的洞。" width="640"></p>
 <h1>15分的洞</h1>
 <p>开拓者曾落后 15 分，终场 112–109 赢下鹈鹕。封面只留这场。同夜其余终场在正文。</p>
-<p><em>2026-11-29 · 2026-12-01 11:36 亚洲/上海 · 已结束 10 场</em></p>
+<p><em>2026-11-29 · 2026-12-01 11:43 亚洲/上海 · 已结束 10 场</em></p>
 <p>单场样本很吵，观察和解释分开。完整公式与坐标在<a href="../../docs/methods.md">方法说明</a>。想按版式看这一期，打开 <a href="issue.html">issue.html</a>。</p>
 <h2>今夜判断</h2>
 <p><strong>开拓者以 112–109 击败鹈鹕。开拓者一度落后 15 分，终场只赢 3 分。</strong></p>
@@ -192,7 +192,7 @@
 <li>鹈鹕 Dejounte Murray，踝，未出场。（ESPN）</li>
 </ul>
 <h2>排名语境</h2>
-<p>下面的顺位取自 2026-12-01 11:36 的 ESPN 排名。它不是比赛日结束那一刻的冻结表；如果此后还有比赛结束，顺位已经变了。</p>
+<p>下面的顺位取自 2026-12-01 11:43 的 ESPN 排名。它不是比赛日结束那一刻的冻结表；如果此后还有比赛结束，顺位已经变了。</p>
 <ul>
 <li>开拓者，西部第 6，抓取时 14-6，胜场差 2。</li>
 <li>鹈鹕，西部第 12，抓取时 6-15，胜场差 10.5。</li>
@@ -216,7 +216,7 @@
 <p>已核对赛后正文。没有足够完整的直接引语，所以不放原声。短于 12 个字符的引号片段没有凑成一节。</p>
 <p>另有 2 条标题以 Sources 起头。匿名信源的断言没有转述。</p>
 <h2>相关帖文</h2>
-<p>这次运行的环境里没有 X_BEARER_TOKEN（或等价的 TWITTER_BEARER_TOKEN），相关帖文省略，也不抓取网页。仓库里的 Actions secret 不会进入这次生成；在这个分支上重跑同一天时，secret 会写进同一份 reports 目录。</p>
+<p>已配置 token，但 X 官方接口返回 HTTP 401（token 无效或已过期）。这一节不编造帖文，也不改用网页抓取。</p>
 <h2>图</h2>
 <p>封面在最上面，不重复。下面是分析图的 annotated 版；同名 `-clean` 去掉标题和说明，数据和几何不变。</p>
 <h3>鹈鹕 @ 开拓者的出手位置</h3>
@@ -245,7 +245,7 @@
 </ul>
 <h2>来源与缺失</h2>
 <p>这一期的赛程日由命令指定。</p>
-<p>抓取时间 2026-12-01 11:36。识别用的 User-Agent 是 `nba-daily-brief/0.1`。</p>
+<p>抓取时间 2026-12-01 11:43。识别用的 User-Agent 是 `nba-daily-brief/0.1`。</p>
 <ul>
 <li>ESPN 赛程日 2026-11-29：https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&amp;limit=100</li>
 <li>ESPN summary MIA @ CLE：https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910054</li>
