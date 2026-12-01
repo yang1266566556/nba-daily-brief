@@ -1,0 +1,1209 @@
+{
+  "note": "2026-12-01 核对。球员和教练的用户名来自 Wikidata P2002，Jason Kidd 来自 2026-10-15 NBA.com 刊登的 ESPN 名单原文里写明的 @RealJasonKidd。写入前用 X 公开资料核对过：显示名、用户名或简介里要能对上本人姓名；找不到、已停用、受保护，或明显是粉丝页、转载号的，没有收。没有核实到的人不猜测。公开来源互相矛盾的用户名也不收。",
+  "players": [
+    {
+      "name": "AJ Dybantsa",
+      "handle": "AJ_Dybantsa",
+      "source": "https://www.wikidata.org/wiki/Q120562122#P2002",
+      "team": "WSH"
+    },
+    {
+      "name": "AJ Johnson",
+      "handle": "aj_johnson04",
+      "source": "https://www.wikidata.org/wiki/Q126902785#P2002",
+      "team": "NO"
+    },
+    {
+      "name": "Aaron Gordon",
+      "handle": "Double0AG",
+      "source": "https://www.wikidata.org/wiki/Q12058834#P2002",
+      "team": "DEN"
+    },
+    {
+      "name": "Ace Bailey",
+      "handle": "AiriousB",
+      "source": "https://www.wikidata.org/wiki/Q123560799#P2002",
+      "team": "UTAH"
+    },
+    {
+      "name": "Al Horford",
+      "handle": "Al_Horford",
+      "source": "https://www.wikidata.org/wiki/Q521931#P2002",
+      "team": "GS"
+    },
+    {
+      "name": "Alex Caruso",
+      "handle": "ACFresh21",
+      "source": "https://www.wikidata.org/wiki/Q27662581#P2002",
+      "team": "OKC"
+    },
+    {
+      "name": "Alex Karaban",
+      "handle": "AlexKaraban",
+      "source": "https://www.wikidata.org/wiki/Q117405118#P2002",
+      "team": "SAC"
+    },
+    {
+      "name": "Andre Drummond",
+      "handle": "AndreDrummond",
+      "source": "https://www.wikidata.org/wiki/Q493115#P2002",
+      "team": "NY"
+    },
+    {
+      "name": "Andrew Wiggins",
+      "handle": "22wiggins",
+      "source": "https://www.wikidata.org/wiki/Q4758911#P2002",
+      "team": "MIA"
+    },
+    {
+      "name": "Anfernee Simons",
+      "handle": "AnferneeSimons",
+      "source": "https://www.wikidata.org/wiki/Q49692513#P2002",
+      "team": "PHI"
+    },
+    {
+      "name": "Anthony Davis",
+      "handle": "AntDavis23",
+      "source": "https://www.wikidata.org/wiki/Q317008#P2002",
+      "team": "WSH"
+    },
+    {
+      "name": "Anthony Edwards",
+      "handle": "theantman05",
+      "source": "https://www.wikidata.org/wiki/Q60951627#P2002",
+      "team": "MIN"
+    },
+    {
+      "name": "Arthur Kaluma",
+      "handle": "___kingart",
+      "source": "https://www.wikidata.org/wiki/Q108328674#P2002",
+      "team": "LAL"
+    },
+    {
+      "name": "Bam Adebayo",
+      "handle": "Bam1of1",
+      "source": "https://www.wikidata.org/wiki/Q21620668#P2002",
+      "team": "MIA"
+    },
+    {
+      "name": "Baylor Scheierman",
+      "handle": "playforhim3",
+      "source": "https://www.wikidata.org/wiki/Q100920277#P2002",
+      "team": "BOS"
+    },
+    {
+      "name": "Ben Simmons",
+      "handle": "BenSimmons25",
+      "source": "https://www.wikidata.org/wiki/Q18638003#P2002",
+      "team": "SAC"
+    },
+    {
+      "name": "Bennett Stirtz",
+      "handle": "bennett_stirtz",
+      "source": "https://www.wikidata.org/wiki/Q133066148#P2002",
+      "team": "OKC"
+    },
+    {
+      "name": "Bogdan Bogdanovic",
+      "handle": "LeaderOfHorde",
+      "source": "https://www.wikidata.org/wiki/Q245990#P2002",
+      "team": "HOU"
+    },
+    {
+      "name": "Bradley Beal",
+      "handle": "RealDealBeal23",
+      "source": "https://www.wikidata.org/wiki/Q897000#P2002",
+      "team": "LAC"
+    },
+    {
+      "name": "Brandin Podziemski",
+      "handle": "brandinpodziem2",
+      "source": "https://www.wikidata.org/wiki/Q116360316#P2002",
+      "team": "GS"
+    },
+    {
+      "name": "Brandon Ingram",
+      "handle": "B_Ingram13",
+      "source": "https://www.wikidata.org/wiki/Q19880865#P2002",
+      "team": "LAC"
+    },
+    {
+      "name": "Brayden Burries",
+      "handle": "BraydenBurries",
+      "source": "https://www.wikidata.org/wiki/Q132150978#P2002",
+      "team": "MIL"
+    },
+    {
+      "name": "Brooks Barnhizer",
+      "handle": "BrooksBarnhizer",
+      "source": "https://www.wikidata.org/wiki/Q131004971#P2002",
+      "team": "OKC"
+    },
+    {
+      "name": "Bruce Thornton",
+      "handle": "Bruce2T_",
+      "source": "https://www.wikidata.org/wiki/Q123467310#P2002",
+      "team": "HOU"
+    },
+    {
+      "name": "Buddy Hield",
+      "handle": "buddyhield",
+      "source": "https://www.wikidata.org/wiki/Q19663167#P2002",
+      "team": "CHI"
+    },
+    {
+      "name": "CJ McCollum",
+      "handle": "CJMcCollum",
+      "source": "https://www.wikidata.org/wiki/Q5006560#P2002",
+      "team": "ATL"
+    },
+    {
+      "name": "Cam Whitmore",
+      "handle": "_camwhitmore_",
+      "source": "https://www.wikidata.org/wiki/Q113240286#P2002",
+      "team": "DEN"
+    },
+    {
+      "name": "Cameron Carr",
+      "handle": "cameroncarr43",
+      "source": "https://www.wikidata.org/wiki/Q136766193#P2002",
+      "team": "LAL"
+    },
+    {
+      "name": "Caris LeVert",
+      "handle": "CarisLeVert",
+      "source": "https://www.wikidata.org/wiki/Q16228087#P2002",
+      "team": "MIL"
+    },
+    {
+      "name": "Carter Bryant",
+      "handle": "carterdbryant",
+      "source": "https://www.wikidata.org/wiki/Q125030310#P2002",
+      "team": "SA"
+    },
+    {
+      "name": "Cason Wallace",
+      "handle": "wallace_cason",
+      "source": "https://www.wikidata.org/wiki/Q114414145#P2002",
+      "team": "OKC"
+    },
+    {
+      "name": "Chet Holmgren",
+      "handle": "ChetHolmgren",
+      "source": "https://www.wikidata.org/wiki/Q88234141#P2002",
+      "team": "OKC"
+    },
+    {
+      "name": "Chris Cenac Jr.",
+      "handle": "chriscenacjr",
+      "source": "https://www.wikidata.org/wiki/Q130549258#P2002",
+      "team": "BOS"
+    },
+    {
+      "name": "Clint Capela",
+      "handle": "CapelaClint",
+      "source": "https://www.wikidata.org/wiki/Q2979330#P2002",
+      "team": "HOU"
+    },
+    {
+      "name": "Cooper Flagg",
+      "handle": "Cooper_Flagg",
+      "source": "https://www.wikidata.org/wiki/Q115492038#P2002",
+      "team": "DAL"
+    },
+    {
+      "name": "Dailyn Swain",
+      "handle": "dai1yn",
+      "source": "https://www.wikidata.org/wiki/Q130363048#P2002",
+      "team": "CHI"
+    },
+    {
+      "name": "Dalton Knecht",
+      "handle": "DaltonKnecht3",
+      "source": "https://www.wikidata.org/wiki/Q123416102#P2002",
+      "team": "NY"
+    },
+    {
+      "name": "Damian Lillard",
+      "handle": "Dame_Lillard",
+      "source": "https://www.wikidata.org/wiki/Q622308#P2002",
+      "team": "POR"
+    },
+    {
+      "name": "Danny Wolf",
+      "handle": "Daniel_Wolf6",
+      "source": "https://www.wikidata.org/wiki/Q120671600#P2002",
+      "team": "BKN"
+    },
+    {
+      "name": "Day'Ron Sharpe",
+      "handle": "dayron_sharpe",
+      "source": "https://www.wikidata.org/wiki/Q103497700#P2002",
+      "team": "BKN"
+    },
+    {
+      "name": "De'Aaron Fox",
+      "handle": "swipathefox",
+      "source": "https://www.wikidata.org/wiki/Q21621315#P2002",
+      "team": "SA"
+    },
+    {
+      "name": "De'Anthony Melton",
+      "handle": "DeAnthonyMelton",
+      "source": "https://www.wikidata.org/wiki/Q50874963#P2002",
+      "team": "GS"
+    },
+    {
+      "name": "DeAndre Jordan",
+      "handle": "DeAndre",
+      "source": "https://www.wikidata.org/wiki/Q60478#P2002",
+      "team": "NO"
+    },
+    {
+      "name": "DeMar DeRozan",
+      "handle": "DeMar_DeRozan",
+      "source": "https://www.wikidata.org/wiki/Q456374#P2002",
+      "team": "DEN"
+    },
+    {
+      "name": "Deandre Ayton",
+      "handle": "DeandreAyton",
+      "source": "https://www.wikidata.org/wiki/Q22958459#P2002",
+      "team": "WSH"
+    },
+    {
+      "name": "Dejounte Murray",
+      "handle": "DejounteMurray",
+      "source": "https://www.wikidata.org/wiki/Q24006188#P2002",
+      "team": "NO"
+    },
+    {
+      "name": "Dereck Lively II",
+      "handle": "DereckLively",
+      "source": "https://www.wikidata.org/wiki/Q111231195#P2002",
+      "team": "DAL"
+    },
+    {
+      "name": "Derik Queen",
+      "handle": "derikqueen1",
+      "source": "https://www.wikidata.org/wiki/Q124655262#P2002",
+      "team": "NO"
+    },
+    {
+      "name": "Derrick White",
+      "handle": "Dwhite921",
+      "source": "https://www.wikidata.org/wiki/Q30122669#P2002",
+      "team": "BOS"
+    },
+    {
+      "name": "Desmond Bane",
+      "handle": "DBane0625",
+      "source": "https://www.wikidata.org/wiki/Q78170313#P2002",
+      "team": "ORL"
+    },
+    {
+      "name": "Devin Booker",
+      "handle": "DevinBook",
+      "source": "https://www.wikidata.org/wiki/Q20031362#P2002",
+      "team": "PHX"
+    },
+    {
+      "name": "Devin Carter",
+      "handle": "kingcarter2225",
+      "source": "https://www.wikidata.org/wiki/Q124795308#P2002",
+      "team": "BOS"
+    },
+    {
+      "name": "Devin Vassell",
+      "handle": "Yvngdevo",
+      "source": "https://www.wikidata.org/wiki/Q82831692#P2002",
+      "team": "SA"
+    },
+    {
+      "name": "Dillon Brooks",
+      "handle": "dillonbrooks24",
+      "source": "https://www.wikidata.org/wiki/Q23302754#P2002",
+      "team": "PHX"
+    },
+    {
+      "name": "Domantas Sabonis",
+      "handle": "Dsabonis11",
+      "source": "https://www.wikidata.org/wiki/Q5289916#P2002",
+      "team": "SAC"
+    },
+    {
+      "name": "Donovan Clingan",
+      "handle": "clingan_donovan",
+      "source": "https://www.wikidata.org/wiki/Q117268111#P2002",
+      "team": "POR"
+    },
+    {
+      "name": "Donovan Mitchell",
+      "handle": "spidadmitchell",
+      "source": "https://www.wikidata.org/wiki/Q30122104#P2002",
+      "team": "CLE"
+    },
+    {
+      "name": "Dorian Finney-Smith",
+      "handle": "doefinney_10",
+      "source": "https://www.wikidata.org/wiki/Q25757154#P2002",
+      "team": "ATL"
+    },
+    {
+      "name": "Draymond Green",
+      "handle": "Money23Green",
+      "source": "https://www.wikidata.org/wiki/Q2614593#P2002",
+      "team": "GS"
+    },
+    {
+      "name": "Duop Reath",
+      "handle": "DuopReath",
+      "source": "https://www.wikidata.org/wiki/Q55956317#P2002",
+      "team": "PHX"
+    },
+    {
+      "name": "Emanuel Sharp",
+      "handle": "emanuelsharp_",
+      "source": "https://www.wikidata.org/wiki/Q125132702#P2002",
+      "team": "SAC"
+    },
+    {
+      "name": "Franz Wagner",
+      "handle": "franzboogie",
+      "source": "https://www.wikidata.org/wiki/Q53394086#P2002",
+      "team": "ORL"
+    },
+    {
+      "name": "Fred VanVleet",
+      "handle": "FredVanVleet",
+      "source": "https://www.wikidata.org/wiki/Q16236628#P2002",
+      "team": "HOU"
+    },
+    {
+      "name": "Gary Trent Jr.",
+      "handle": "gtrentjr",
+      "source": "https://www.wikidata.org/wiki/Q29045079#P2002",
+      "team": "MIL"
+    },
+    {
+      "name": "Giannis Antetokounmpo",
+      "handle": "Giannis_An34",
+      "source": "https://www.wikidata.org/wiki/Q8991894#P2002",
+      "team": "MIA"
+    },
+    {
+      "name": "Gradey Dick",
+      "handle": "gradey_dick",
+      "source": "https://www.wikidata.org/wiki/Q112277896#P2002",
+      "team": "LAC"
+    },
+    {
+      "name": "Grayson Allen",
+      "handle": "GraysonJAllen",
+      "source": "https://www.wikidata.org/wiki/Q19864618#P2002",
+      "team": "CHA"
+    },
+    {
+      "name": "Harrison Barnes",
+      "handle": "hbarnes",
+      "source": "https://www.wikidata.org/wiki/Q222851#P2002",
+      "team": "SA"
+    },
+    {
+      "name": "Immanuel Quickley",
+      "handle": "IQ_GodSon",
+      "source": "https://www.wikidata.org/wiki/Q55433150#P2002",
+      "team": "TOR"
+    },
+    {
+      "name": "Isaac Okoro",
+      "handle": "isaacokoro303",
+      "source": "https://www.wikidata.org/wiki/Q66309754#P2002",
+      "team": "CHI"
+    },
+    {
+      "name": "Isaiah Hartenstein",
+      "handle": "Ipjh55",
+      "source": "https://www.wikidata.org/wiki/Q19286282#P2002",
+      "team": "OKC"
+    },
+    {
+      "name": "Isaiah Jackson",
+      "handle": "IJackson22",
+      "source": "https://www.wikidata.org/wiki/Q106782830#P2002",
+      "team": "LAC"
+    },
+    {
+      "name": "Ivica Zubac",
+      "handle": "ivicazubac",
+      "source": "https://www.wikidata.org/wiki/Q23761524#P2002",
+      "team": "IND"
+    },
+    {
+      "name": "Ja Morant",
+      "handle": "JaMorant",
+      "source": "https://www.wikidata.org/wiki/Q59656031#P2002",
+      "team": "POR"
+    },
+    {
+      "name": "Jaden Hardy",
+      "handle": "JadenHardy1",
+      "source": "https://www.wikidata.org/wiki/Q104081164#P2002",
+      "team": "LAL"
+    },
+    {
+      "name": "Jahmai Mashack",
+      "handle": "JahmaiM",
+      "source": "https://www.wikidata.org/wiki/Q135102256#P2002",
+      "team": "MEM"
+    },
+    {
+      "name": "Jalen Brunson",
+      "handle": "jalenbrunson1",
+      "source": "https://www.wikidata.org/wiki/Q17305725#P2002",
+      "team": "NY"
+    },
+    {
+      "name": "Jalen Green",
+      "handle": "JalenGreen",
+      "source": "https://www.wikidata.org/wiki/Q58009130#P2002",
+      "team": "PHX"
+    },
+    {
+      "name": "Jalen Johnson",
+      "handle": "Jalen_J23",
+      "source": "https://www.wikidata.org/wiki/Q66187310#P2002",
+      "team": "ATL"
+    },
+    {
+      "name": "Jalen Smith",
+      "handle": "JalenJuice4",
+      "source": "https://www.wikidata.org/wiki/Q56250275#P2002",
+      "team": "CHI"
+    },
+    {
+      "name": "Jamal Murray",
+      "handle": "BeMore27",
+      "source": "https://www.wikidata.org/wiki/Q20711111#P2002",
+      "team": "DEN"
+    },
+    {
+      "name": "James Harden",
+      "handle": "JHarden13",
+      "source": "https://www.wikidata.org/wiki/Q136678#P2002",
+      "team": "CLE"
+    },
+    {
+      "name": "James Wiseman",
+      "handle": "BigTicket_JW",
+      "source": "https://www.wikidata.org/wiki/Q55614905#P2002",
+      "team": "NY"
+    },
+    {
+      "name": "Jarred Vanderbilt",
+      "handle": "JVando",
+      "source": "https://www.wikidata.org/wiki/Q29045021#P2002",
+      "team": "LAL"
+    },
+    {
+      "name": "Jarrett Allen",
+      "handle": "_bigjayy_",
+      "source": "https://www.wikidata.org/wiki/Q29048308#P2002",
+      "team": "CLE"
+    },
+    {
+      "name": "Jase Richardson",
+      "handle": "JaseRich4",
+      "source": "https://www.wikidata.org/wiki/Q130942214#P2002",
+      "team": "ORL"
+    },
+    {
+      "name": "Jaxson Hayes",
+      "handle": "hayes_jaxson",
+      "source": "https://www.wikidata.org/wiki/Q60963199#P2002",
+      "team": "UTAH"
+    },
+    {
+      "name": "Jaylen Brown",
+      "handle": "FCHWPO",
+      "source": "https://www.wikidata.org/wiki/Q19664817#P2002",
+      "team": "PHI"
+    },
+    {
+      "name": "Jaylon Tyson",
+      "handle": "jaylontyson",
+      "source": "https://www.wikidata.org/wiki/Q124545788#P2002",
+      "team": "CLE"
+    },
+    {
+      "name": "Jayson Tatum",
+      "handle": "jaytatum0",
+      "source": "https://www.wikidata.org/wiki/Q21623063#P2002",
+      "team": "BOS"
+    },
+    {
+      "name": "Jerami Grant",
+      "handle": "JeramiGrant",
+      "source": "https://www.wikidata.org/wiki/Q6180570#P2002",
+      "team": "MEM"
+    },
+    {
+      "name": "Jett Howard",
+      "handle": "JettHoward5",
+      "source": "https://www.wikidata.org/wiki/Q116687537#P2002",
+      "team": "DAL"
+    },
+    {
+      "name": "Joel Embiid",
+      "handle": "JoelEmbiid",
+      "source": "https://www.wikidata.org/wiki/Q15920046#P2002",
+      "team": "PHI"
+    },
+    {
+      "name": "John Collins",
+      "handle": "jcollins20_",
+      "source": "https://www.wikidata.org/wiki/Q28935742#P2002",
+      "team": "DET"
+    },
+    {
+      "name": "Johni Broome",
+      "handle": "JohniBroome",
+      "source": "https://www.wikidata.org/wiki/Q105989289#P2002",
+      "team": "MIN"
+    },
+    {
+      "name": "Jordan Clarkson",
+      "handle": "JordanClarksons",
+      "source": "https://www.wikidata.org/wiki/Q17302809#P2002",
+      "team": "NY"
+    },
+    {
+      "name": "Jordan McLaughlin",
+      "handle": "itsmclaughlin11",
+      "source": "https://www.wikidata.org/wiki/Q55583972#P2002",
+      "team": "SA"
+    },
+    {
+      "name": "Josh Hart",
+      "handle": "joshhart",
+      "source": "https://www.wikidata.org/wiki/Q21621436#P2002",
+      "team": "NY"
+    },
+    {
+      "name": "Josh Okogie",
+      "handle": "CallMe_NonStop",
+      "source": "https://www.wikidata.org/wiki/Q51337517#P2002",
+      "team": "UTAH"
+    },
+    {
+      "name": "Jrue Holiday",
+      "handle": "Jrue_Holiday11",
+      "source": "https://www.wikidata.org/wiki/Q622213#P2002",
+      "team": "POR"
+    },
+    {
+      "name": "Julius Randle",
+      "handle": "J30_RANDLE",
+      "source": "https://www.wikidata.org/wiki/Q15623860#P2002",
+      "team": "BKN"
+    },
+    {
+      "name": "Jusuf Nurkic",
+      "handle": "bosnianbeast27",
+      "source": "https://www.wikidata.org/wiki/Q115915#P2002",
+      "team": "UTAH"
+    },
+    {
+      "name": "Karl-Anthony Towns",
+      "handle": "KarlTowns",
+      "source": "https://www.wikidata.org/wiki/Q6372315#P2002",
+      "team": "NY"
+    },
+    {
+      "name": "Kawhi Leonard",
+      "handle": "kawhileonard",
+      "source": "https://www.wikidata.org/wiki/Q926248#P2002",
+      "team": "TOR"
+    },
+    {
+      "name": "Keaton Wagler",
+      "handle": "KeatonW34",
+      "source": "https://www.wikidata.org/wiki/Q137424776#P2002",
+      "team": "LAC"
+    },
+    {
+      "name": "Kentavious Caldwell-Pope",
+      "handle": "CaldwellPope",
+      "source": "https://www.wikidata.org/wiki/Q13562909#P2002",
+      "team": "PHI"
+    },
+    {
+      "name": "Kevin Durant",
+      "handle": "KDTrey5",
+      "source": "https://www.wikidata.org/wiki/Q29545#P2002",
+      "team": "HOU"
+    },
+    {
+      "name": "Kevin Huerter",
+      "handle": "KevinHuerter",
+      "source": "https://www.wikidata.org/wiki/Q54311721#P2002",
+      "team": "DET"
+    },
+    {
+      "name": "Khris Middleton",
+      "handle": "Khris22m",
+      "source": "https://www.wikidata.org/wiki/Q558663#P2002",
+      "team": "WSH"
+    },
+    {
+      "name": "Klay Thompson",
+      "handle": "KlayThompson",
+      "source": "https://www.wikidata.org/wiki/Q29342#P2002",
+      "team": "MIA"
+    },
+    {
+      "name": "Kobe Brown",
+      "handle": "TheKobe24Brown",
+      "source": "https://www.wikidata.org/wiki/Q100762367#P2002",
+      "team": "IND"
+    },
+    {
+      "name": "Kris Murray",
+      "handle": "KrisMurray24",
+      "source": "https://www.wikidata.org/wiki/Q115581689#P2002",
+      "team": "MEM"
+    },
+    {
+      "name": "Kristaps Porzingis",
+      "handle": "kporzee",
+      "source": "https://www.wikidata.org/wiki/Q14834367#P2002",
+      "team": "GS"
+    },
+    {
+      "name": "Kylan Boswell",
+      "handle": "BamBam_Boz",
+      "source": "https://www.wikidata.org/wiki/Q122961726#P2002",
+      "team": "CHA"
+    },
+    {
+      "name": "Kyle Kuzma",
+      "handle": "kylekuzma",
+      "source": "https://www.wikidata.org/wiki/Q30063347#P2002",
+      "team": "MIL"
+    },
+    {
+      "name": "Kyrie Irving",
+      "handle": "KyrieIrving",
+      "source": "https://www.wikidata.org/wiki/Q348618#P2002",
+      "team": "DAL"
+    },
+    {
+      "name": "Landry Shamet",
+      "handle": "landryshamet",
+      "source": "https://www.wikidata.org/wiki/Q44968365#P2002",
+      "team": "NY"
+    },
+    {
+      "name": "Larry Nance Jr.",
+      "handle": "Larrydn22",
+      "source": "https://www.wikidata.org/wiki/Q19605398#P2002",
+      "team": "IND"
+    },
+    {
+      "name": "LeBron James",
+      "handle": "KingJames",
+      "source": "https://www.wikidata.org/wiki/Q36159#P2002",
+      "team": "PHI"
+    },
+    {
+      "name": "Leonard Miller",
+      "handle": "LeonardMi11er",
+      "source": "https://www.wikidata.org/wiki/Q112724651#P2002",
+      "team": "CHI"
+    },
+    {
+      "name": "Liam McNeeley",
+      "handle": "liammcneeley30",
+      "source": "https://www.wikidata.org/wiki/Q123455593#P2002",
+      "team": "CHA"
+    },
+    {
+      "name": "Luguentz Dort",
+      "handle": "luthebeast",
+      "source": "https://www.wikidata.org/wiki/Q59209443#P2002",
+      "team": "ATL"
+    },
+    {
+      "name": "Luke Kennard",
+      "handle": "LukeKennard5",
+      "source": "https://www.wikidata.org/wiki/Q28935925#P2002",
+      "team": "PHX"
+    },
+    {
+      "name": "Malik Monk",
+      "handle": "AhmadMonk",
+      "source": "https://www.wikidata.org/wiki/Q21622110#P2002",
+      "team": "SAC"
+    },
+    {
+      "name": "Maliq Brown",
+      "handle": "MaliqBrown1",
+      "source": "https://www.wikidata.org/wiki/Q123248782#P2002",
+      "team": "SA"
+    },
+    {
+      "name": "Marcus Smart",
+      "handle": "smart_MS3",
+      "source": "https://www.wikidata.org/wiki/Q6758454#P2002",
+      "team": "HOU"
+    },
+    {
+      "name": "Mario Hezonja",
+      "handle": "mariohezonja",
+      "source": "https://www.wikidata.org/wiki/Q2024753#P2002",
+      "team": "CLE"
+    },
+    {
+      "name": "Mason Plumlee",
+      "handle": "masonplumlee",
+      "source": "https://www.wikidata.org/wiki/Q6783608#P2002",
+      "team": "SAC"
+    },
+    {
+      "name": "Matisse Thybulle",
+      "handle": "MatisseThybulle",
+      "source": "https://www.wikidata.org/wiki/Q50938690#P2002",
+      "team": "LAL"
+    },
+    {
+      "name": "Meleek Thomas",
+      "handle": "ThomasMeleek",
+      "source": "https://www.wikidata.org/wiki/Q130550619#P2002",
+      "team": "CLE"
+    },
+    {
+      "name": "Mikal Bridges",
+      "handle": "mikal_bridges",
+      "source": "https://www.wikidata.org/wiki/Q23800231#P2002",
+      "team": "NY"
+    },
+    {
+      "name": "Mikel Brown Jr.",
+      "handle": "MikelBrownJr1",
+      "source": "https://www.wikidata.org/wiki/Q132127812#P2002",
+      "team": "BKN"
+    },
+    {
+      "name": "Miles Bridges",
+      "handle": "MilesBridges",
+      "source": "https://www.wikidata.org/wiki/Q27925506#P2002",
+      "team": "PHX"
+    },
+    {
+      "name": "Morez Johnson Jr.",
+      "handle": "morezjohnsonJr",
+      "source": "https://www.wikidata.org/wiki/Q126956900#P2002",
+      "team": "DAL"
+    },
+    {
+      "name": "Moritz Wagner",
+      "handle": "moritz_weasley",
+      "source": "https://www.wikidata.org/wiki/Q22999836#P2002",
+      "team": "BKN"
+    },
+    {
+      "name": "Myles Turner",
+      "handle": "Original_Turner",
+      "source": "https://www.wikidata.org/wiki/Q17403499#P2002",
+      "team": "MIL"
+    },
+    {
+      "name": "Naz Reid",
+      "handle": "nazreon",
+      "source": "https://www.wikidata.org/wiki/Q55641235#P2002",
+      "team": "CHA"
+    },
+    {
+      "name": "Nick Martinelli",
+      "handle": "N_Martinelli1",
+      "source": "https://www.wikidata.org/wiki/Q131863928#P2002",
+      "team": "LAC"
+    },
+    {
+      "name": "Nick Richards",
+      "handle": "iamnickrichards",
+      "source": "https://www.wikidata.org/wiki/Q39070726#P2002",
+      "team": "MIA"
+    },
+    {
+      "name": "Nickeil Alexander-Walker",
+      "handle": "NickeilAW",
+      "source": "https://www.wikidata.org/wiki/Q56513207#P2002",
+      "team": "ATL"
+    },
+    {
+      "name": "Nikola Vucevic",
+      "handle": "NikolaVucevic",
+      "source": "https://www.wikidata.org/wiki/Q659886#P2002",
+      "team": "ORL"
+    },
+    {
+      "name": "Norman Powell",
+      "handle": "npowell2404",
+      "source": "https://www.wikidata.org/wiki/Q16661017#P2002",
+      "team": "CHI"
+    },
+    {
+      "name": "Onyeka Okongwu",
+      "handle": "BigO21_",
+      "source": "https://www.wikidata.org/wiki/Q44858580#P2002",
+      "team": "ATL"
+    },
+    {
+      "name": "Paolo Banchero",
+      "handle": "Pp_doesit",
+      "source": "https://www.wikidata.org/wiki/Q92198887#P2002",
+      "team": "ORL"
+    },
+    {
+      "name": "Pascal Siakam",
+      "handle": "pskills43",
+      "source": "https://www.wikidata.org/wiki/Q23541220#P2002",
+      "team": "IND"
+    },
+    {
+      "name": "Paul George",
+      "handle": "Yg_Trece",
+      "source": "https://www.wikidata.org/wiki/Q973121#P2002",
+      "team": "BOS"
+    },
+    {
+      "name": "Precious Achiuwa",
+      "handle": "PreciousAchiuwa",
+      "source": "https://www.wikidata.org/wiki/Q63112754#P2002",
+      "team": "SAC"
+    },
+    {
+      "name": "Quadir Copeland",
+      "handle": "unoducat",
+      "source": "https://www.wikidata.org/wiki/Q123248762#P2002",
+      "team": "HOU"
+    },
+    {
+      "name": "RJ Barrett",
+      "handle": "RjBarrett6",
+      "source": "https://www.wikidata.org/wiki/Q32786169#P2002",
+      "team": "TOR"
+    },
+    {
+      "name": "Reed Sheppard",
+      "handle": "reed_sheppard",
+      "source": "https://www.wikidata.org/wiki/Q116408003#P2002",
+      "team": "HOU"
+    },
+    {
+      "name": "Robert Williams III",
+      "handle": "rob_williamsIII",
+      "source": "https://www.wikidata.org/wiki/Q28151848#P2002",
+      "team": "POR"
+    },
+    {
+      "name": "Royce O'Neale",
+      "handle": "BucketsONeale00",
+      "source": "https://www.wikidata.org/wiki/Q26106945#P2002",
+      "team": "CHA"
+    },
+    {
+      "name": "Rudy Gobert",
+      "handle": "rudygobert27",
+      "source": "https://www.wikidata.org/wiki/Q3446792#P2002",
+      "team": "MIN"
+    },
+    {
+      "name": "Rui Hachimura",
+      "handle": "rui_8mura",
+      "source": "https://www.wikidata.org/wiki/Q22959347#P2002",
+      "team": "LAC"
+    },
+    {
+      "name": "Ryan Conwell",
+      "handle": "ryanc0nwell",
+      "source": "https://www.wikidata.org/wiki/Q133286646#P2002",
+      "team": "MIA"
+    },
+    {
+      "name": "Ryan Dunn",
+      "handle": "Almighty_ry3",
+      "source": "https://www.wikidata.org/wiki/Q123266149#P2002",
+      "team": "PHX"
+    },
+    {
+      "name": "Ryan Kalkbrenner",
+      "handle": "RyanKalkbrenner",
+      "source": "https://www.wikidata.org/wiki/Q106818559#P2002",
+      "team": "CHA"
+    },
+    {
+      "name": "Santi Aldama",
+      "handle": "santialdama",
+      "source": "https://www.wikidata.org/wiki/Q69308603#P2002",
+      "team": "DAL"
+    },
+    {
+      "name": "Shai Gilgeous-Alexander",
+      "handle": "shaiglalex",
+      "source": "https://www.wikidata.org/wiki/Q32860369#P2002",
+      "team": "OKC"
+    },
+    {
+      "name": "Stephen Curry",
+      "handle": "StephenCurry30",
+      "source": "https://www.wikidata.org/wiki/Q352159#P2002",
+      "team": "GS"
+    },
+    {
+      "name": "Stephon Castle",
+      "handle": "StephonCastle",
+      "source": "https://www.wikidata.org/wiki/Q116407174#P2002",
+      "team": "SA"
+    },
+    {
+      "name": "Steven Adams",
+      "handle": "RealStevenAdams",
+      "source": "https://www.wikidata.org/wiki/Q7614435#P2002",
+      "team": "HOU"
+    },
+    {
+      "name": "T.J. McConnell",
+      "handle": "TJMcConnell",
+      "source": "https://www.wikidata.org/wiki/Q16228369#P2002",
+      "team": "IND"
+    },
+    {
+      "name": "Taylor Hendricks",
+      "handle": "tayxhendricks",
+      "source": "https://www.wikidata.org/wiki/Q116186160#P2002",
+      "team": "MEM"
+    },
+    {
+      "name": "Thomas Bryant",
+      "handle": "nolimittb31",
+      "source": "https://www.wikidata.org/wiki/Q21260552#P2002",
+      "team": "CLE"
+    },
+    {
+      "name": "Tim Hardaway Jr.",
+      "handle": "T_HardJR",
+      "source": "https://www.wikidata.org/wiki/Q5256411#P2002",
+      "team": "MIA"
+    },
+    {
+      "name": "Tobias Harris",
+      "handle": "tobias31",
+      "source": "https://www.wikidata.org/wiki/Q2481543#P2002",
+      "team": "SA"
+    },
+    {
+      "name": "Tony Bradley",
+      "handle": "ToBrad1",
+      "source": "https://www.wikidata.org/wiki/Q29438680#P2002",
+      "team": "UTAH"
+    },
+    {
+      "name": "Trae Young",
+      "handle": "TheTraeYoung",
+      "source": "https://www.wikidata.org/wiki/Q29045112#P2002",
+      "team": "WSH"
+    },
+    {
+      "name": "Tre Jones",
+      "handle": "Tre3Jones",
+      "source": "https://www.wikidata.org/wiki/Q61677596#P2002",
+      "team": "CHI"
+    },
+    {
+      "name": "Trey Lyles",
+      "handle": "TreyLyles",
+      "source": "https://www.wikidata.org/wiki/Q17513432#P2002",
+      "team": "MIN"
+    },
+    {
+      "name": "Tyler Bilodeau",
+      "handle": "TylerBilodeau34",
+      "source": "https://www.wikidata.org/wiki/Q133277046#P2002",
+      "team": "BKN"
+    },
+    {
+      "name": "Tyler Herro",
+      "handle": "raf_tyler",
+      "source": "https://www.wikidata.org/wiki/Q61959905#P2002",
+      "team": "MIL"
+    },
+    {
+      "name": "Tyrese Maxey",
+      "handle": "TyreseMaxey",
+      "source": "https://www.wikidata.org/wiki/Q62860683#P2002",
+      "team": "PHI"
+    },
+    {
+      "name": "Ugonna Onyenso",
+      "handle": "OnyensoUgonna",
+      "source": "https://www.wikidata.org/wiki/Q113383777#P2002",
+      "team": "DET"
+    },
+    {
+      "name": "VJ Edgecombe",
+      "handle": "vj_edgecombe",
+      "source": "https://www.wikidata.org/wiki/Q123533017#P2002",
+      "team": "PHI"
+    },
+    {
+      "name": "Wendell Carter Jr.",
+      "handle": "wendellcarter34",
+      "source": "https://www.wikidata.org/wiki/Q28925029#P2002",
+      "team": "ORL"
+    },
+    {
+      "name": "Will Riley",
+      "handle": "WillRiley_7",
+      "source": "https://www.wikidata.org/wiki/Q130355819#P2002",
+      "team": "WSH"
+    },
+    {
+      "name": "Yves Missi",
+      "handle": "Yves_missi",
+      "source": "https://www.wikidata.org/wiki/Q124370526#P2002",
+      "team": "NO"
+    },
+    {
+      "name": "Zach Collins",
+      "handle": "zcollins_33",
+      "source": "https://www.wikidata.org/wiki/Q23880401#P2002",
+      "team": "CHI"
+    },
+    {
+      "name": "Zach LaVine",
+      "handle": "ZachLaVine",
+      "source": "https://www.wikidata.org/wiki/Q15908942#P2002",
+      "team": "SAC"
+    },
+    {
+      "name": "Zeke Nnaji",
+      "handle": "ZekeNnaji_Hoopz",
+      "source": "https://www.wikidata.org/wiki/Q76438339#P2002",
+      "team": "DEN"
+    },
+    {
+      "name": "Zion Williamson",
+      "handle": "Zionwilliamson",
+      "source": "https://www.wikidata.org/wiki/Q29165842#P2002",
+      "team": "NO"
+    },
+    {
+      "name": "Zuby Ejiofor",
+      "handle": "Zubyejiofor",
+      "source": "https://www.wikidata.org/wiki/Q133280048#P2002",
+      "team": "ATL"
+    }
+  ],
+  "coaches": [
+    {
+      "name": "Tiago Splitter",
+      "handle": "tiagosplitter",
+      "source": "https://www.wikidata.org/wiki/Q352168#P2002",
+      "team": "CHI"
+    },
+    {
+      "name": "JJ Redick",
+      "handle": "jj_redick",
+      "source": "https://www.wikidata.org/wiki/Q369109#P2002",
+      "team": "LAL"
+    }
+  ],
+  "espn": [
+    {
+      "name": "Alyssa Lang",
+      "handle": "AlyssaLang",
+      "source": "https://www.wikidata.org/wiki/Q121354074#P2002",
+      "general": true
+    },
+    {
+      "name": "Brian Windhorst",
+      "handle": "WindhorstESPN",
+      "source": "https://www.wikidata.org/wiki/Q4965665#P2002",
+      "general": true
+    },
+    {
+      "name": "Danny Green",
+      "handle": "DGreen_14",
+      "source": "https://www.wikidata.org/wiki/Q555436#P2002",
+      "general": true
+    },
+    {
+      "name": "Dave McMenamin",
+      "handle": "mcten",
+      "source": "https://www.wikidata.org/wiki/Q130221829#P2002",
+      "general": true
+    },
+    {
+      "name": "Dave Pasch",
+      "handle": "DavePasch",
+      "source": "https://www.wikidata.org/wiki/Q5229535#P2002",
+      "general": true
+    },
+    {
+      "name": "Iman Shumpert",
+      "handle": "imanshumpert",
+      "source": "https://www.wikidata.org/wiki/Q716081#P2002",
+      "general": true
+    },
+    {
+      "name": "Jason Kidd",
+      "handle": "RealJasonKidd",
+      "source": "https://www.nba.com/news/espn-announces-commentator-roster-2026-27",
+      "general": true
+    },
+    {
+      "name": "Jeremy Lin",
+      "handle": "JLin7",
+      "source": "https://www.wikidata.org/wiki/Q309590#P2002",
+      "general": true
+    },
+    {
+      "name": "Katie George",
+      "handle": "Katie_George05",
+      "source": "https://www.wikidata.org/wiki/Q66690706#P2002",
+      "general": true
+    },
+    {
+      "name": "Lisa Salters",
+      "handle": "saltersl",
+      "source": "https://www.wikidata.org/wiki/Q13562645#P2002",
+      "general": true
+    },
+    {
+      "name": "Mike Monaco",
+      "handle": "MikeMonaco_",
+      "source": "https://www.wikidata.org/wiki/Q116278088#P2002",
+      "general": true
+    },
+    {
+      "name": "Ramona Shelburne",
+      "handle": "ramonashelburne",
+      "source": "https://www.wikidata.org/wiki/Q7289936#P2002",
+      "general": true
+    },
+    {
+      "name": "Shams Charania",
+      "handle": "ShamsCharania",
+      "source": "https://www.wikidata.org/wiki/Q48816340#P2002",
+      "general": true
+    },
+    {
+      "name": "Vincent Goodwill",
+      "handle": "VinceGoodwill",
+      "source": "https://www.wikidata.org/wiki/Q79057337#P2002",
+      "general": true
+    }
+  ]
+}

@@ -92,7 +92,7 @@ GitHub 只在默认分支上执行 schedule。这份工作流进 `main` 之前�
 
 ## 配置 X_BEARER_TOKEN
 
-相关帖文只走 X 官方最近搜索 `GET https://api.x.com/2/tweets/search/recent`。没有 token 时，简报会写明这一节省略，其余部分照常生成。不要去抓 X 的网页。
+相关帖文只走 X 官方最近搜索 `GET https://api.x.com/2/tweets/search/recent`。查询只用已核实的官方账号（当晚出场的球员、当值主教练、ESPN 记者与评论员的 `from:`），不用 Heat、Spurs 这类绰号。名单和来源在 `nba_daily_brief/data/x_handles.json`。没有 token 时，简报会写明这一节省略，其余部分照常生成。不要去抓 X 的网页。
 
 本地：
 

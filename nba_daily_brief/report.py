@@ -7,6 +7,7 @@ from zoneinfo import ZoneInfo
 
 from nba_daily_brief.recaps import slate_notes
 from nba_daily_brief.textutil import num, pct, pp, result_phrase, winner_loser
+from nba_daily_brief.x_source import section_note
 
 SHANGHAI = ZoneInfo("Asia/Shanghai")
 
@@ -531,7 +532,7 @@ def _news(bundle: dict) -> str:
 
 def _x(bundle: dict) -> str:
     payload = bundle.get("x") or {}
-    lines = ["## 相关帖文", "", payload.get("note") or "X 一节没有结果。", ""]
+    lines = ["## 相关帖文", "", section_note(payload), ""]
     for post in payload.get("posts") or []:
         who = post.get("name") or "未命名"
         user = f"@{post['username']}" if post.get("username") else ""
