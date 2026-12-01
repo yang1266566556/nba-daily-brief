@@ -24,7 +24,11 @@ jobs:
   brief:
     runs-on: ubuntu-24.04
     steps:
+      # workflow_dispatch on this draft branch overwrites reports/<date>/,
+      # including the cover and the X section. Do not run it against main.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v5
         with:

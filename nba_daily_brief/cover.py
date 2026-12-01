@@ -66,6 +66,9 @@ def build_cover(bundle: dict) -> dict:
         cover = _game_cover(game, judgment, slate, len(games))
     else:
         cover = _empty_cover(slate)
+    featured_id = (game or {}).get("id") or judgment.get("game_id")
+    cover["slate_games"] = _slate_rows(games, featured_id)
+    cover["slate_title"] = f"当晚 {len(games)} 场" if games else ""
     cover["alt"] = _alt(cover)
     return cover
 
@@ -111,8 +114,8 @@ def _game_cover(game: dict, judgment: dict, slate: str, n_games: int) -> dict:
     deficit = _max_deficit(game, winner) if winner else None
     kind = judgment.get("kind")
     home, away = game["home"], game["away"]
-    accent = TEAM_INK.get(winner["abbr"] if winner else home["abbr"], GOLD)
-    second = TEAM_INK.get(loser["abbr"] if loser else away["abbr"], PAPER)
+    away_ink = TEAM_INK.get(away.get("abbr") or "", GOLD)
+    home_ink = TEAM_INK.get(home.get("abbr") or "", GOLD)
     if kind == "comeback" and deficit is not None and deficit >= 8:
         hero = str(int(round(deficit)))
         unit = "分的洞"
@@ -120,7 +123,7 @@ def _game_cover(game: dict, judgment: dict, slate: str, n_games: int) -> dict:
         title = f"{hero}分的洞"
         dek = (
             f"{winner['zh']}曾落后 {hero} 分，终场 {winner['score']}–{loser['score']} 赢下{loser['zh']}。"
-            "这一期从这场追分写起，同夜其余终场都在后面。"
+            "封面上下两队对等，底下是同夜全部终场。"
         )
         kicker = "焦点战"
     elif kind in {"efficiency_gap", "close_efficiency"} and winner and loser:
@@ -172,12 +175,16 @@ def _game_cover(game: dict, judgment: dict, slate: str, n_games: int) -> dict:
         issue_title=title,
         dek=dek,
         n_games=n_games,
-        accent=accent,
-        second=second,
+        accent=home_ink,
+        second=away_ink,
         away_zh=away.get("zh") or "",
         away_score=str(away.get("score") if away.get("score") is not None else ""),
+        away_ink=away_ink,
+        away_on=_on_ink(away_ink),
         home_zh=home.get("zh") or "",
         home_score=str(home.get("score") if home.get("score") is not None else ""),
+        home_ink=home_ink,
+        home_on=_on_ink(home_ink),
         winner_side="home" if winner and winner.get("abbr") == home.get("abbr") else "away",
         subject_name="",
     )
@@ -229,6 +236,35 @@ def _empty_cover(slate: str) -> dict:
     )
 
 
+def _slate_rows(games: list[dict], featured_id: str | None) -> list[dict]:
+    rows = []
+    for game in sorted(games, key=lambda item: item.get("tip") or ""):
+        away, home = game.get("away") or {}, game.get("home") or {}
+        if away.get("score") is None or home.get("score") is None:
+            continue
+        rows.append(
+            {
+                "away_zh": away.get("zh") or away.get("abbr") or "",
+                "away_score": str(away.get("score")),
+                "away_ink": TEAM_INK.get(away.get("abbr") or "", GOLD),
+                "home_zh": home.get("zh") or home.get("abbr") or "",
+                "home_score": str(home.get("score")),
+                "home_ink": TEAM_INK.get(home.get("abbr") or "", GOLD),
+                "featured": bool(featured_id and game.get("id") == featured_id),
+            }
+        )
+    return rows
+
+
+def _on_ink(color: str) -> str:
+    text = color.lstrip("#")
+    if len(text) != 6:
+        return PAPER
+    red, green, blue = int(text[0:2], 16), int(text[2:4], 16), int(text[4:6], 16)
+    luminance = 0.2126 * red + 0.7152 * green + 0.0722 * blue
+    return INK if luminance > 170 else PAPER
+
+
 def _poster(**fields) -> dict:
     fields.update(
         {
@@ -247,8 +283,9 @@ def _alt(cover: dict) -> str:
         return f"{cover['date_display']} 画报封面：{cover['subject_name']} {cover['hero']} 分。没有肖像。"
     if cover["mode"] == "empty":
         return f"{cover['date_display']} 画报封面：这一天没有终场。"
+    n = len(cover.get("slate_games") or [])
     return (
-        f"{cover['date_display']} 画报封面：{cover['kicker']}，"
-        f"{cover['away_zh']} {cover['away_score']}–{cover['home_score']} {cover['home_zh']}。"
-        f"{cover['hero']}{cover['unit']}。"
+        f"{cover['date_display']} 画报封面：{cover['away_zh']} {cover['away_score']}，"
+        f"{cover['home_zh']} {cover['home_score']}。{cover['hero']}{cover['unit']}。"
+        f"同夜 {n} 场终场都在封面上。"
     )

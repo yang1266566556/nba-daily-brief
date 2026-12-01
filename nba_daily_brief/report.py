@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
+from nba_daily_brief.recaps import slate_notes
 from nba_daily_brief.textutil import num, pct, pp, result_phrase, winner_loser
 
 SHANGHAI = ZoneInfo("Asia/Shanghai")
@@ -51,6 +52,7 @@ def render_report(bundle: dict) -> str:
     parts = [
         _header(bundle),
         _judgment(bundle),
+        _slate(bundle),
         _scores(bundle),
         _efficiency(bundle),
         _zones(bundle),
@@ -174,11 +176,30 @@ def _judgment(bundle: dict) -> str:
     return "\n".join(lines)
 
 
+def _slate(bundle: dict) -> str:
+    notes = slate_notes(bundle)
+    if not notes:
+        return ""
+    lines = [
+        "## 当晚场次",
+        "",
+        "封面故事只占一场。下面每场用终场和一到两个能核对的事实带过，不另起一篇。",
+        "",
+    ]
+    for note in notes:
+        mark = "封面 · " if note.get("featured") else ""
+        lines.append(f"**{mark}{note['heading']}**")
+        lines.append("")
+        lines.append(note["body"])
+        lines.append("")
+    return "\n".join(lines)
+
+
 def _scores(bundle: dict) -> str:
     lines = [
         "## 赛果",
         "",
-        "比分按客队–主队写。胜的那一边写在「胜者」里，避免把客队分数误读成赢球。",
+        "同一晚的比分再列成表，客队在前。胜者单独一列。",
         "",
     ]
     finals = [game for game in bundle["games"] if game.get("final")]

@@ -31,7 +31,11 @@ def fetch_posts(games: list[dict], window_start: datetime, window_end: datetime)
     if not token:
         return {
             "status": "skipped",
-            "note": "未配置 X_BEARER_TOKEN（或等价的 TWITTER_BEARER_TOKEN）。相关帖文一节省略，不抓取网页。",
+            "note": (
+                "这次运行的环境里没有 X_BEARER_TOKEN（或等价的 TWITTER_BEARER_TOKEN），"
+                "相关帖文省略，也不抓取网页。仓库里的 Actions secret 不会进入这次生成；"
+                "在这个分支上重跑同一天时，secret 会写进同一份 reports 目录。"
+            ),
         }
     query = _query(games)
     params = {
