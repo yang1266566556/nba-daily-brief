@@ -1,0 +1,9 @@
+[project]
+name = "nba-daily-brief"
+version = "0.1.0"
+description = "Unattended daily NBA recap and academic figures."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["nba_daily_brief*"]

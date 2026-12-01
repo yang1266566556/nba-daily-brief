@@ -1,0 +1,17 @@
+# Required to render figures. Install them yourself.
+# Do not copy install.packages() out of a book example into these scripts.
+#
+# Ubuntu 24.04:
+#   sudo apt-get install -y r-base r-cran-ggplot2 r-cran-scales r-cran-jsonlite r-cran-ragg fonts-noto-cjk
+#
+# Or, from a CRAN mirror, without putting the call inside the plot scripts:
+#   Rscript -e 'install.packages(c("ggplot2", "scales", "jsonlite", "ragg"), repos="https://cloud.r-project.org")'
+#
+# ragg is optional. save_academic_plot uses it for PNG when it is installed.
+# MetBrewer is optional. academic_palette falls back to the bundled hex colors.
+
+ggplot2 (>= 3.4.0)
+scales (>= 1.2.0)
+jsonlite (>= 1.8.0)
+ragg (>= 1.2.0)
+fonts-noto-cjk
