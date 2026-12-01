@@ -21,6 +21,7 @@ script_arg <- grep("^--file=", commandArgs(trailingOnly = FALSE), value = TRUE)
 script_path <- sub("^--file=", "", script_arg[[1]])
 repo <- normalizePath(file.path(dirname(script_path), ".."))
 source(file.path(repo, "scripts", "academic_plot_helpers.R"))
+source(file.path(repo, "scripts", "render_cover.R"))
 
 `%||%` <- function(x, y) if (is.null(x) || length(x) == 0) y else x
 
@@ -301,6 +302,18 @@ for (spec in plan$figures) {
     FALSE
   })
   if (!isTRUE(ok)) failures <- c(failures, spec$id)
+}
+
+if (!is.null(plan$cover)) {
+  cover_ok <- tryCatch({
+    draw_cover(plan$cover, fig_dir, dpi = DPI)
+    message("wrote cover")
+    TRUE
+  }, error = function(err) {
+    message("FAIL cover: ", conditionMessage(err))
+    FALSE
+  })
+  if (!isTRUE(cover_ok)) failures <- c(failures, "cover")
 }
 
 if (length(failures)) {

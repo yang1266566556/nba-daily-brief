@@ -26,6 +26,7 @@ from nba_daily_brief.espn import (
     season_label,
 )
 from nba_daily_brief.figures import render_figures
+from nba_daily_brief.issue_html import render_issue_html
 from nba_daily_brief.http_util import fetch_json
 from nba_daily_brief.quotes import extract_quotes, is_rumor_headline
 from nba_daily_brief.report import render_report
@@ -50,14 +51,15 @@ def generate(slate: date | None, output_root: Path, skip_figures: bool = False) 
     bundle["methods_href"] = Path(
         os_relpath(REPO_ROOT / "docs" / "methods.md", out_dir)
     ).as_posix()
-    if not skip_figures and any(game.get("final") for game in bundle["games"]):
+    if not skip_figures:
         bundle["figure_run"] = render_figures(bundle, out_dir, REPO_ROOT)
         bundle["figure_files"] = bundle["figure_run"]["files"]
     else:
-        bundle["figure_run"] = {"ok": False, "note": "未请求出图。" if skip_figures else "", "files": []}
+        bundle["figure_run"] = {"ok": False, "note": "未请求出图。", "files": [], "cover": None}
         bundle["figure_files"] = []
     text = render_report(bundle)
     (out_dir / "report.md").write_text(text, encoding="utf-8")
+    (out_dir / "issue.html").write_text(render_issue_html(bundle, text), encoding="utf-8")
     (out_dir / "data").mkdir(parents=True, exist_ok=True)
     (out_dir / "data" / "brief.json").write_text(
         json.dumps(_slim(bundle), ensure_ascii=False, indent=2),

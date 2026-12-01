@@ -7,6 +7,7 @@ import subprocess
 from pathlib import Path
 
 from nba_daily_brief.analyze import _featured_side, _zone_rows
+from nba_daily_brief.cover import build_cover
 from nba_daily_brief.metrics import (
     BASELINE_FROM_RIM,
     BASKET_X,
@@ -54,19 +55,20 @@ def render_figures(bundle: dict, out_dir: Path, repo_root: Path) -> dict:
         if spec:
             _write_csv(data_dir / spec["csv"], spec.pop("rows"))
             specs.append(spec)
+    cover = build_cover(bundle)
+    bundle["cover"] = cover
     plan = {
         "font_family": "Noto Sans CJK SC",
         "dpi": 600,
         "figures_dir": str(fig_dir),
         "figures": specs,
+        "cover": cover,
     }
     plan_path = data_dir / "figure_plan.json"
     plan_path.write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
     script = repo_root / "scripts" / "render_figures.R"
-    if not specs:
-        return {"ok": False, "note": "没有达到门槛的图。", "files": [], "log": ""}
     if not script.exists():
-        return {"ok": False, "note": "缺少 scripts/render_figures.R。", "files": [], "log": ""}
+        return {"ok": False, "note": "缺少 scripts/render_figures.R。", "files": [], "log": "", "cover": None}
     completed = subprocess.run(
         ["Rscript", "--encoding=UTF-8", str(script), str(plan_path)],
         cwd=repo_root,
@@ -89,12 +91,19 @@ def render_figures(bundle: dict, out_dir: Path, repo_root: Path) -> dict:
                     "caption": spec.get("caption") or "",
                 }
             )
+    cover_png = fig_dir / "cover.png"
     note = ""
     if completed.returncode != 0:
         note = f"Rscript 退出码 {completed.returncode}。已生成的图仍会放进简报，失败写在 render.log。"
-    elif not files:
+    elif not files and not cover_png.exists():
         note = "R 脚本跑完了，但没有产出 PNG。"
-    return {"ok": completed.returncode == 0 and bool(files), "note": note, "files": files, "log": log}
+    return {
+        "ok": completed.returncode == 0 and (bool(files) or cover_png.exists()),
+        "note": note,
+        "files": files,
+        "log": log,
+        "cover": "figures/cover.png" if cover_png.exists() else None,
+    }
 
 
 def _write_csv(path: Path, rows: list[dict]) -> None:

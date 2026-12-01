@@ -68,14 +68,26 @@ def render_report(bundle: dict) -> str:
 
 def _empty(bundle: dict) -> str:
     slate = bundle["slate"]
-    lines = [
-        f"# NBA 每日简报 · {slate}",
-        "",
-        f"生成于 {_clock(bundle['generated_at'])}（亚洲/上海）。",
-        "",
-        f"ESPN 赛程日 {slate} 没有已结束的 NBA 比赛。效率、热区和分差图都没有可计算的终场样本，所以这份简报停在赛程。",
-        "",
-    ]
+    cover = bundle.get("cover") or {}
+    lines = []
+    image = (bundle.get("figure_run") or {}).get("cover")
+    if image:
+        lines.extend(
+            [
+                f'<p align="center"><img src="{image}" alt="{cover.get("alt") or "封面"}" width="640"></p>',
+                "",
+            ]
+        )
+    lines.extend(
+        [
+            f"# {cover.get('issue_title') or '今天没有终场'}",
+            "",
+            cover.get("dek") or f"ESPN 赛程日 {slate} 没有已结束的 NBA 比赛。",
+            "",
+            f"*{_dateline(bundle, 0)}*",
+            "",
+        ]
+    )
     scheduled = [game for game in bundle.get("games") or [] if not game.get("final")]
     if scheduled:
         lines.append("抓取时尚未结束的场次：")
@@ -105,29 +117,36 @@ def _empty(bundle: dict) -> str:
 
 def _header(bundle: dict) -> str:
     finals = [game for game in bundle["games"] if game.get("final")]
-    reason = {
-        "latest_completed": "日期是默认值：亚洲/上海时间下，最近一个全部比赛已经结束的 ESPN 赛程日。",
-        "requested": "日期由命令行指定。",
-        "no_completed_slate": "回看窗口里没有找到全部结束的赛程日。",
-    }.get(bundle.get("selection"), "日期来自本次运行的选择规则。")
+    cover = bundle.get("cover") or {}
+    href = bundle.get("methods_href", "../docs/methods.md")
+    lines = []
+    image = (bundle.get("figure_run") or {}).get("cover")
+    if image:
+        alt = cover.get("alt") or "本期封面"
+        lines.extend(
+            [
+                f'<p align="center"><img src="{image}" alt="{alt}" width="640"></p>',
+                "",
+            ]
+        )
+    title = cover.get("issue_title") or f"画报 · {bundle['slate']}"
+    dek = cover.get("dek") or f"已结束 {len(finals)} 场。"
     open_games = [game for game in bundle["games"] if not game.get("final")]
-    extra = ""
     if open_games:
-        extra = f" 另有 {len(open_games)} 场在抓取时尚未结束，不进入效率计算。"
-    return "\n".join(
+        dek += f" 另有 {len(open_games)} 场还没结束，不放进效率。"
+    lines.extend(
         [
-            f"# NBA 每日简报 · {bundle['slate']}",
+            f"# {title}",
             "",
-            f"生成于 {_clock(bundle['generated_at'])}（亚洲/上海）。比赛日 {bundle['slate']} 是 ESPN 的赛程日，不是北京时间的自然日。已结束 {len(finals)} 场。{extra}",
+            dek,
             "",
-            reason,
+            f"*{_dateline(bundle, len(finals))}*",
             "",
-            "这是一份公开数据备忘。观察和解释分开写；单场样本默认很吵。指标公式、坐标和失败时的处理见[方法说明]("
-            + bundle.get("methods_href", "../docs/methods.md")
-            + ")。",
+            f"单场样本很吵，观察和解释分开。完整公式与坐标在[方法说明]({href})。想按版式看这一期，打开 [issue.html](issue.html)。",
             "",
         ]
     )
+    return "\n".join(lines)
 
 
 def _judgment(bundle: dict) -> str:
@@ -136,8 +155,6 @@ def _judgment(bundle: dict) -> str:
         "## 今夜判断",
         "",
         f"**{item.get('headline') or '没有形成判断。'}**",
-        "",
-        "真实命中率（TS%）= 得分 / [2 × (投篮出手 + 0.44 × 罚球出手)]。后文第一次出现的其他指标，在「效率对照」里说明。",
         "",
         item.get("observation") or "",
         "",
@@ -152,13 +169,18 @@ def _judgment(bundle: dict) -> str:
         lines.append("")
         lines.extend(f"- {row}" for row in evidence)
         lines.append("")
-    lines.append("同夜其余终场在下一节。这一判断不自动覆盖每一场。")
+    lines.append("这一判断只解释上面这一场，不自动覆盖同夜每一场。TS% 把罚球算进得分效率，式子在方法说明。")
     lines.append("")
     return "\n".join(lines)
 
 
 def _scores(bundle: dict) -> str:
-    lines = ["## 赛果", ""]
+    lines = [
+        "## 赛果",
+        "",
+        "比分按客队–主队写。胜的那一边写在「胜者」里，避免把客队分数误读成赢球。",
+        "",
+    ]
     finals = [game for game in bundle["games"] if game.get("final")]
     lines.append("| 开球（上海） | 客 @ 主 | 比分（客–主） | 胜者 | 胜方 TS% | 负方 TS% |")
     lines.append("| --- | --- | --- | --- | --- | --- |")
@@ -182,10 +204,8 @@ def _scores(bundle: dict) -> str:
     night = bundle.get("night") or {}
     if night.get("ts_median") is not None:
         lines.append(
-            f"当夜已结束比赛里，球队 TS% 的中位数是 {pct(night['ts_median'])}（{night.get('teams')} 个球队-场次，一场一条，不是按回合加权）。"
+            f"当夜球队 TS% 的中位数是 {pct(night['ts_median'])}，一场一条，共 {night.get('teams')} 个球队-场次，没有按回合加权。"
         )
-        lines.append("")
-    lines.append("比分按客队–主队书写，和「客 @ 主」同一方向。胜者战绩仍在各场页面上，多半已经计入这场；这一表不再把战绩和比分挤在一起。TS% 用记分板得分和球队出手重算。")
     lines.append("")
     pending = [game for game in bundle["games"] if not game.get("final")]
     if pending:
@@ -202,11 +222,7 @@ def _efficiency(bundle: dict) -> str:
     lines = [
         "## 效率对照",
         "",
-        "有效命中率（eFG%）= (投篮命中 + 0.5 × 三分命中) / 投篮出手。失误率（TOV%）= 失误 / (投篮出手 + 0.44 × 罚球出手 + 失误)，越低越好。进攻篮板率（ORB%）= 进攻篮板 / (进攻篮板 + 对手防守篮板)。罚球率 = 罚球出手 / 投篮出手。",
-        "",
-        "进攻评分和防守评分共用这场两队估算回合的平均值。单队回合约等于投篮出手 − 进攻篮板 + 失误 + 0.44 × 罚球出手。ORtg 是每百回合得分，DRtg 是每百回合失分。这不是官方 tracking 回合。",
-        "",
-        "使用率（USG%）= (个人出手负担 × 球队分钟 / 5) / (个人分钟 × 球队出手负担)。出手负担 = 投篮出手 + 0.44 × 罚球出手 + 失误。",
+        "eFG% 只看投篮，TOV% 越低越好，ORB% 是进攻篮板占可抢篮板的比例，FTA/FGA 是罚球相对出手。ORtg / DRtg 是估算的每百回合得分和失分，不是官方回合。式子在方法说明。",
         "",
     ]
     if not game or not (game["home"].get("box") and game["away"].get("box")):
@@ -215,7 +231,7 @@ def _efficiency(bundle: dict) -> str:
         return "\n".join(lines)
     home, away = game["home"], game["away"]
     night = bundle.get("night") or {}
-    lines.append(f"焦点比赛是{result_phrase(game)}。参照列是当夜中位数，含本场。")
+    lines.append(f"焦点是{result_phrase(game)}。中位数含本场，是对照，不是赛季基线。")
     lines.append("")
     lines.append(f"| 指标 | {home['zh']} | {away['zh']} | 当夜中位数 |")
     lines.append("| --- | --- | --- | --- |")
@@ -275,9 +291,9 @@ def _zones(bundle: dict) -> str:
         lines.append("")
         return "\n".join(lines)
     lines.append(
-        f"坐标来自 {_match(game)} 的 ESPN play-by-play。篮筐按 (25, 1) 对齐播报的英尺数；对不上或越界的 {game.get('shot_reject', 0)} 个点已剔除，保留 {len(game.get('shots') or [])} 个。"
+        f"下面是 {_match(game)} 对得上播报距离的 {len(game.get('shots') or [])} 个出手，剔掉了 {game.get('shot_reject', 0)} 个对不上的点。"
     )
-    lines.append("区域命中率的对照是同夜其他比赛，不含本场。图上只比较该队至少 8 次、对照至少 10 次的区域；下面的分母包括更小的样本。")
+    lines.append("色块比的是和同夜其他比赛的差距，不含本场。少于 8 次的区域不进图，分母仍写在这里。")
     lines.append("")
     for side in (game["home"], game["away"]):
         zones = (game.get("zones") or {}).get(side["abbr"]) or {}
@@ -525,7 +541,7 @@ def _figures(bundle: dict) -> str:
         lines.append(note)
         lines.append("")
         return "\n".join(lines)
-    lines.append("下面嵌的是带标题的 annotated 版。同名 `-clean.pdf` 和 `-clean.png` 去掉了标题、副标题和说明，数据和几何不变。热图描边不超过 0.25 磅。")
+    lines.append("封面在最上面，不重复。下面是分析图的 annotated 版；同名 `-clean` 去掉标题和说明，数据和几何不变。")
     lines.append("")
     for item in files:
         lines.append(f"### {item['title']}")
@@ -546,7 +562,15 @@ def _figures(bundle: dict) -> str:
 
 
 def _sources(bundle: dict) -> str:
+    reason = {
+        "latest_completed": "这一期是默认选择：亚洲/上海时间下，最近一个全部比赛已经结束的 ESPN 赛程日。",
+        "requested": "这一期的赛程日由命令指定。",
+        "no_completed_slate": "回看窗口里没有找到全部结束的赛程日。",
+    }.get(bundle.get("selection"))
     lines = ["## 来源与缺失", ""]
+    if reason:
+        lines.append(reason)
+        lines.append("")
     lines.append(f"抓取时间 {_clock(bundle.get('generated_at'))}。识别用的 User-Agent 是 `nba-daily-brief/0.1`。")
     lines.append("")
     for source in bundle.get("sources") or []:
@@ -615,6 +639,13 @@ def _parse_stamp(value: str | None):
         return datetime.fromisoformat(value.replace("Z", "+00:00"))
     except ValueError:
         return None
+
+
+def _dateline(bundle: dict, n_finals: int) -> str:
+    return (
+        f"{bundle['slate']} · {_clock(bundle.get('generated_at'))} 亚洲/上海 · "
+        f"已结束 {n_finals} 场"
+    )
 
 
 def _tip(value: str | None) -> str:

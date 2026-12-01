@@ -8,6 +8,7 @@ from datetime import date
 from pathlib import Path
 
 from nba_daily_brief.analyze import FIGURE_PRIORITY, MAX_FIGURES, build_judgment, choose_figures
+from nba_daily_brief.cover import build_cover
 from nba_daily_brief.espn import parse_clock_seconds
 from nba_daily_brief.metrics import (
     count_lead_changes,
@@ -113,6 +114,32 @@ class EditorialTests(unittest.TestCase):
         self.assertIn("14", judgment["headline"])
         self.assertIn("观察", judgment["observation"])
         self.assertIn("解释", judgment["interpretation"])
+
+    def test_cover_follows_the_comeback_and_has_no_portrait(self):
+        home = _team("POR", "开拓者", 112, winner=True, ts=0.555, efg=0.488)
+        away = _team("NO", "鹈鹕", 109, ts=0.50, efg=0.407)
+        game = _game("1", home, away, changes=8)
+        game["flow"] = [
+            {"elapsed_min": 0, "margin": 0},
+            {"elapsed_min": 30, "margin": -15},
+            {"elapsed_min": 48, "margin": 3},
+        ]
+        judgment = build_judgment([game], game)
+        cover = build_cover(
+            {
+                "slate": "2026-11-29",
+                "games": [game],
+                "judgment": judgment,
+                "featured_id": "1",
+            }
+        )
+        self.assertEqual(judgment["kind"], "comeback")
+        self.assertEqual(cover["mode"], "game")
+        self.assertEqual(cover["hero"], "15")
+        self.assertIn("开拓者", cover["home_zh"])
+        blob = " ".join(str(value) for value in cover.values()).lower()
+        self.assertNotIn("openai", blob)
+        self.assertNotIn("dall", blob)
 
     def test_empty_report_states_the_gap(self):
         text = render_report(

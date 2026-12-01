@@ -1,7 +1,7 @@
 {
   "slate": "2026-11-29",
-  "generated_at": "2026-12-01T11:01:16.857213+08:00",
-  "selection": "latest_completed",
+  "generated_at": "2026-12-01T11:16:52.190145+08:00",
+  "selection": "requested",
   "season_name": "2026-27",
   "games": [
     {
@@ -9640,11 +9640,11 @@
       "zh": "雄鹿",
       "conference": "东部",
       "seed": 15.0,
-      "wins": 3.0,
+      "wins": 4.0,
       "losses": 18.0,
-      "gb": "13",
-      "win_pct": 0.14285715,
-      "diff": -219.0
+      "gb": "12.5",
+      "win_pct": 0.18181819,
+      "diff": -212.0
     },
     "BKN": {
       "abbr": "BKN",
@@ -9807,7 +9807,7 @@
       "seed": 15.0,
       "wins": 2.0,
       "losses": 17.0,
-      "gb": "14",
+      "gb": "13.5",
       "win_pct": 0.10526316,
       "diff": -250.0
     },
@@ -9818,7 +9818,7 @@
       "seed": 14.0,
       "wins": 4.0,
       "losses": 17.0,
-      "gb": "13",
+      "gb": "12.5",
       "win_pct": 0.1904762,
       "diff": -149.0
     },
@@ -9829,7 +9829,7 @@
       "seed": 13.0,
       "wins": 4.0,
       "losses": 15.0,
-      "gb": "12",
+      "gb": "11.5",
       "win_pct": 0.21052632,
       "diff": -130.0
     },
@@ -9840,7 +9840,7 @@
       "seed": 12.0,
       "wins": 6.0,
       "losses": 15.0,
-      "gb": "11",
+      "gb": "10.5",
       "win_pct": 0.2857143,
       "diff": -154.0
     },
@@ -9851,7 +9851,7 @@
       "seed": 11.0,
       "wins": 9.0,
       "losses": 10.0,
-      "gb": "7",
+      "gb": "6.5",
       "win_pct": 0.47368422,
       "diff": -32.0
     },
@@ -9862,7 +9862,7 @@
       "seed": 10.0,
       "wins": 11.0,
       "losses": 10.0,
-      "gb": "6",
+      "gb": "5.5",
       "win_pct": 0.52380955,
       "diff": 50.0
     },
@@ -9873,7 +9873,7 @@
       "seed": 9.0,
       "wins": 11.0,
       "losses": 9.0,
-      "gb": "5.5",
+      "gb": "5",
       "win_pct": 0.55,
       "diff": -15.0
     },
@@ -9884,7 +9884,7 @@
       "seed": 8.0,
       "wins": 11.0,
       "losses": 8.0,
-      "gb": "5",
+      "gb": "4.5",
       "win_pct": 0.57894737,
       "diff": -5.0
     },
@@ -9895,7 +9895,7 @@
       "seed": 7.0,
       "wins": 12.0,
       "losses": 7.0,
-      "gb": "4",
+      "gb": "3.5",
       "win_pct": 0.6315789,
       "diff": 22.0
     },
@@ -9906,7 +9906,7 @@
       "seed": 6.0,
       "wins": 14.0,
       "losses": 6.0,
-      "gb": "2.5",
+      "gb": "2",
       "win_pct": 0.7,
       "diff": 140.0
     },
@@ -9917,7 +9917,7 @@
       "seed": 4.0,
       "wins": 15.0,
       "losses": 6.0,
-      "gb": "2",
+      "gb": "1.5",
       "win_pct": 0.71428573,
       "diff": 211.0
     },
@@ -9928,7 +9928,7 @@
       "seed": 5.0,
       "wins": 15.0,
       "losses": 6.0,
-      "gb": "2",
+      "gb": "1.5",
       "win_pct": 0.71428573,
       "diff": 175.0
     },
@@ -9936,23 +9936,23 @@
       "abbr": "HOU",
       "zh": "火箭",
       "conference": "西部",
-      "seed": 3.0,
-      "wins": 15.0,
+      "seed": 2.0,
+      "wins": 16.0,
       "losses": 5.0,
-      "gb": "1.5",
-      "win_pct": 0.75,
-      "diff": 192.0
+      "gb": "0.5",
+      "win_pct": 0.7619048,
+      "diff": 197.0
     },
     "LAL": {
       "abbr": "LAL",
       "zh": "湖人",
       "conference": "西部",
-      "seed": 2.0,
+      "seed": 3.0,
       "wins": 16.0,
-      "losses": 4.0,
+      "losses": 5.0,
       "gb": "0.5",
-      "win_pct": 0.8,
-      "diff": 125.0
+      "win_pct": 0.7619048,
+      "diff": 120.0
     },
     "SA": {
       "abbr": "SA",
@@ -9960,13 +9960,13 @@
       "conference": "西部",
       "seed": 1.0,
       "wins": 17.0,
-      "losses": 4.0,
+      "losses": 5.0,
       "gb": "-",
-      "win_pct": 0.8095238,
-      "diff": 238.0
+      "win_pct": 0.77272725,
+      "diff": 231.0
     }
   },
-  "standings_at": "2026-12-01T11:01:16.857213+08:00",
+  "standings_at": "2026-12-01T11:16:52.190145+08:00",
   "standings_focus": [
     "POR",
     "NO"
@@ -10136,13 +10136,7 @@
     }
   ],
   "quotes": [],
-  "headlines": [
-    {
-      "headline": "The seven biggest surprises, trends of the 2026-27 NBA season",
-      "url": "https://www.espn.com/nba/story/_/id/50598400/nba-biggest-surprises-trends-2026-27-season",
-      "published": "2026-11-30T11:55:45Z"
-    }
-  ],
+  "headlines": [],
   "rumors_skipped": 2,
   "injuries": [
     {
@@ -11131,10 +11125,6 @@
   ],
   "sources": [
     {
-      "name": "ESPN scoreboard（探测赛历）",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=100"
-    },
-    {
       "name": "ESPN 赛程日 2026-11-29",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=100"
     },
@@ -11246,6 +11236,31 @@
   },
   "next_games": [],
   "methods_href": "../../docs/methods.md",
+  "cover": {
+    "mode": "game",
+    "slate": "2026-11-29",
+    "kicker": "焦点战",
+    "hero": "15",
+    "unit": "分的洞",
+    "deck": "终场只赢 3 分",
+    "issue_title": "15分的洞",
+    "dek": "开拓者曾落后 15 分，终场 112–109 赢下鹈鹕。这一期从这场追分写起，同夜其余终场都在后面。",
+    "n_games": 10,
+    "accent": "#E03A3E",
+    "second": "#0C2340",
+    "away_zh": "鹈鹕",
+    "away_score": "109",
+    "home_zh": "开拓者",
+    "home_score": "112",
+    "winner_side": "home",
+    "subject_name": "",
+    "masthead": "NBA 画报",
+    "date_display": "2026.11.29",
+    "ink": "#141414",
+    "paper": "#F3EEE4",
+    "gold": "#C6A15B",
+    "alt": "2026.11.29 画报封面：焦点战，鹈鹕 109–112 开拓者。15分的洞。"
+  },
   "figure_files": [
     {
       "id": "shot_hotspot",

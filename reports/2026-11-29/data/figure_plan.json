@@ -141,5 +141,30 @@
       "subtitle": "只保留 play-by-play 里出现次数最多的 8 对。",
       "caption": "句子格式是“球员 makes …（球员 assists）”。这不是全场传球网络，单场一次的连接没有画进去。"
     }
-  ]
+  ],
+  "cover": {
+    "mode": "game",
+    "slate": "2026-11-29",
+    "kicker": "焦点战",
+    "hero": "15",
+    "unit": "分的洞",
+    "deck": "终场只赢 3 分",
+    "issue_title": "15分的洞",
+    "dek": "开拓者曾落后 15 分，终场 112–109 赢下鹈鹕。这一期从这场追分写起，同夜其余终场都在后面。",
+    "n_games": 10,
+    "accent": "#E03A3E",
+    "second": "#0C2340",
+    "away_zh": "鹈鹕",
+    "away_score": "109",
+    "home_zh": "开拓者",
+    "home_score": "112",
+    "winner_side": "home",
+    "subject_name": "",
+    "masthead": "NBA 画报",
+    "date_display": "2026.11.29",
+    "ink": "#141414",
+    "paper": "#F3EEE4",
+    "gold": "#C6A15B",
+    "alt": "2026.11.29 画报封面：焦点战，鹈鹕 109–112 开拓者。15分的洞。"
+  }
 }
