@@ -66,9 +66,6 @@ def build_cover(bundle: dict) -> dict:
         cover = _game_cover(game, judgment, slate, len(games))
     else:
         cover = _empty_cover(slate)
-    featured_id = (game or {}).get("id") or judgment.get("game_id")
-    cover["slate_games"] = _slate_rows(games, featured_id)
-    cover["slate_title"] = f"当晚 {len(games)} 场" if games else ""
     cover["alt"] = _alt(cover)
     return cover
 
@@ -123,7 +120,7 @@ def _game_cover(game: dict, judgment: dict, slate: str, n_games: int) -> dict:
         title = f"{hero}分的洞"
         dek = (
             f"{winner['zh']}曾落后 {hero} 分，终场 {winner['score']}–{loser['score']} 赢下{loser['zh']}。"
-            "封面上下两队对等，底下是同夜全部终场。"
+            "封面只留这场。同夜其余终场在正文。"
         )
         kicker = "焦点战"
     elif kind in {"efficiency_gap", "close_efficiency"} and winner and loser:
@@ -236,26 +233,6 @@ def _empty_cover(slate: str) -> dict:
     )
 
 
-def _slate_rows(games: list[dict], featured_id: str | None) -> list[dict]:
-    rows = []
-    for game in sorted(games, key=lambda item: item.get("tip") or ""):
-        away, home = game.get("away") or {}, game.get("home") or {}
-        if away.get("score") is None or home.get("score") is None:
-            continue
-        rows.append(
-            {
-                "away_zh": away.get("zh") or away.get("abbr") or "",
-                "away_score": str(away.get("score")),
-                "away_ink": TEAM_INK.get(away.get("abbr") or "", GOLD),
-                "home_zh": home.get("zh") or home.get("abbr") or "",
-                "home_score": str(home.get("score")),
-                "home_ink": TEAM_INK.get(home.get("abbr") or "", GOLD),
-                "featured": bool(featured_id and game.get("id") == featured_id),
-            }
-        )
-    return rows
-
-
 def _on_ink(color: str) -> str:
     text = color.lstrip("#")
     if len(text) != 6:
@@ -283,9 +260,7 @@ def _alt(cover: dict) -> str:
         return f"{cover['date_display']} 画报封面：{cover['subject_name']} {cover['hero']} 分。没有肖像。"
     if cover["mode"] == "empty":
         return f"{cover['date_display']} 画报封面：这一天没有终场。"
-    n = len(cover.get("slate_games") or [])
     return (
         f"{cover['date_display']} 画报封面：{cover['away_zh']} {cover['away_score']}，"
         f"{cover['home_zh']} {cover['home_score']}。{cover['hero']}{cover['unit']}。"
-        f"同夜 {n} 场终场都在封面上。"
     )

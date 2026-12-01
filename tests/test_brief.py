@@ -137,6 +137,8 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(cover["mode"], "game")
         self.assertEqual(cover["hero"], "15")
         self.assertIn("开拓者", cover["home_zh"])
+        self.assertNotEqual(cover["away_ink"], cover["home_ink"])
+        self.assertNotIn("slate_games", cover)
         blob = " ".join(str(value) for value in cover.values()).lower()
         self.assertNotIn("openai", blob)
         self.assertNotIn("dall", blob)

@@ -150,7 +150,7 @@
     "unit": "分的洞",
     "deck": "终场只赢 3 分",
     "issue_title": "15分的洞",
-    "dek": "开拓者曾落后 15 分，终场 112–109 赢下鹈鹕。封面上下两队对等，底下是同夜全部终场。",
+    "dek": "开拓者曾落后 15 分，终场 112–109 赢下鹈鹕。封面只留这场。同夜其余终场在正文。",
     "n_games": 10,
     "accent": "#E03A3E",
     "second": "#0C2340",
@@ -169,99 +169,6 @@
     "ink": "#141414",
     "paper": "#F3EEE4",
     "gold": "#C6A15B",
-    "slate_games": [
-      {
-        "away_zh": "热火",
-        "away_score": "124",
-        "away_ink": "#98002E",
-        "home_zh": "骑士",
-        "home_score": "119",
-        "home_ink": "#860038",
-        "featured": false
-      },
-      {
-        "away_zh": "湖人",
-        "away_score": "103",
-        "away_ink": "#552583",
-        "home_zh": "灰熊",
-        "home_score": "95",
-        "home_ink": "#5D76A9",
-        "featured": false
-      },
-      {
-        "away_zh": "凯尔特人",
-        "away_score": "105",
-        "away_ink": "#007A33",
-        "home_zh": "马刺",
-        "home_score": "126",
-        "home_ink": "#C4CED4",
-        "featured": false
-      },
-      {
-        "away_zh": "太阳",
-        "away_score": "105",
-        "away_ink": "#1D1160",
-        "home_zh": "爵士",
-        "home_score": "112",
-        "home_ink": "#002B5C",
-        "featured": false
-      },
-      {
-        "away_zh": "魔术",
-        "away_score": "108",
-        "away_ink": "#0077C0",
-        "home_zh": "活塞",
-        "home_score": "101",
-        "home_ink": "#C8102E",
-        "featured": false
-      },
-      {
-        "away_zh": "老鹰",
-        "away_score": "132",
-        "away_ink": "#E03A3E",
-        "home_zh": "尼克斯",
-        "home_score": "108",
-        "home_ink": "#006BB6",
-        "featured": false
-      },
-      {
-        "away_zh": "掘金",
-        "away_score": "105",
-        "away_ink": "#0E2240",
-        "home_zh": "猛龙",
-        "home_score": "118",
-        "home_ink": "#CE1141",
-        "featured": false
-      },
-      {
-        "away_zh": "鹈鹕",
-        "away_score": "109",
-        "away_ink": "#0C2340",
-        "home_zh": "开拓者",
-        "home_score": "112",
-        "home_ink": "#E03A3E",
-        "featured": true
-      },
-      {
-        "away_zh": "快船",
-        "away_score": "103",
-        "away_ink": "#C8102E",
-        "home_zh": "勇士",
-        "home_score": "105",
-        "home_ink": "#1D428A",
-        "featured": false
-      },
-      {
-        "away_zh": "森林狼",
-        "away_score": "116",
-        "away_ink": "#0C2340",
-        "home_zh": "国王",
-        "home_score": "98",
-        "home_ink": "#5A2D81",
-        "featured": false
-      }
-    ],
-    "slate_title": "当晚 10 场",
-    "alt": "2026.11.29 画报封面：鹈鹕 109，开拓者 112。15分的洞。同夜 10 场终场都在封面上。"
+    "alt": "2026.11.29 画报封面：鹈鹕 109，开拓者 112。15分的洞。"
   }
 }

@@ -42,6 +42,7 @@ DETAIL_ZH = {
     "Finger": "手指",
     "Thumb": "拇指",
     "Hand": "手",
+    "Heel": "脚跟",
 }
 KEEP_STATUS = set(STATUS_ZH)
 
@@ -405,61 +406,49 @@ def _blazers(bundle: dict) -> str:
 
 
 def _availability(bundle: dict) -> str:
-    lines = ["## 可用性", ""]
-    injuries = bundle.get("injuries") or []
-    if not injuries and not bundle.get("inactive_notes"):
-        lines.append("出场球队的伤停名单没有取到，或者名单是空的。这里不补传闻。")
-        lines.append("")
-        return "\n".join(lines)
+    """A short bulletin for the featured game only. Empty means omit the section."""
+    game = _focus(bundle)
+    if not game:
+        return ""
+    teams = {game["home"].get("abbr"), game["away"].get("abbr")}
     played = bundle.get("played_minutes") or {}
-    shown = 0
-    stale = 0
-    conflicts = []
-    fresh = [item for item in injuries if _injury_is_current(item, bundle.get("generated_at"))]
-    stale = len(injuries) - len(fresh)
-    for item in fresh:
-        status = item.get("status") or ""
-        if status not in KEEP_STATUS:
+    bullets: list[str] = []
+    seen: set[str] = set()
+    for item in bundle.get("injuries") or []:
+        if item.get("team") not in teams:
             continue
-        minutes = played.get(item.get("id"))
-        if minutes:
-            conflicts.append(f"{item.get('team_zh')}的 {item.get('name')} 仍在名单上，但本场出场 {num(minutes, 0)} 分钟。出场记录优先。")
+        if item.get("status") not in {"Out", "Doubtful"}:
             continue
+        if played.get(item.get("id")):
+            continue
+        name = item.get("name") or ""
+        if not name or name in seen:
+            continue
+        seen.add(name)
         detail = item.get("detail") or ""
-        detail_text = f"{DETAIL_ZH[detail]}（{detail}）" if detail in DETAIL_ZH else (f"ESPN 原文：{detail}" if detail else "部位未写")
-        return_date = f" 名单上的日期 {item['return_date'][:10]} 是来源字段，不是本报的预测。" if item.get("return_date") else ""
-        lines.append(
-            f"- {item.get('team_zh')} {item.get('name')}：{STATUS_ZH.get(status, status)}，{detail_text}。更新时间 {_clock(item.get('updated'))}。{return_date}"
-        )
-        shown += 1
-        if shown >= 12:
+        bit = DETAIL_ZH.get(detail, detail)
+        status = "未出场" if item.get("status") == "Out" else "出战成疑"
+        extra = f"{bit}，" if bit else ""
+        bullets.append(f"- {item.get('team_zh') or ''} {name}，{extra}{status}。（ESPN）")
+        if len(bullets) >= 4:
             break
-    if not shown and not conflicts:
-        lines.append("近三周更新过的名单里，没有缺阵、出战成疑、不确定或每日观察的条目。")
-    if stale:
-        lines.append("")
-        lines.append(f"另有 {stale} 条更早的赛季缺阵记录，不在这里展开。")
-    if len(fresh) > shown:
-        lines.append("")
-        lines.append("更长的名单没有整表贴出。上面只保留和本场球队有关、且状态明确的条目。")
-    if conflicts:
-        lines.append("")
-        lines.extend(conflicts)
-    coach = bundle.get("coach_decision_count") or 0
-    if coach:
-        lines.append("")
-        lines.append(f"另有 {coach} 人因教练决定未出场。不逐一点名。")
-    other = bundle.get("inactive_notes") or []
-    if other:
-        lines.append("")
-        lines.append("box score 里、不是教练决定的未出场：")
-        lines.append("")
-        for note in other:
-            lines.append(f"- {note}")
-    lines.append("")
-    lines.append("伤停是抓取时 ESPN 的名单，不是赛后官方医疗复盘。")
-    lines.append("")
-    return "\n".join(lines)
+    for note in bundle.get("inactive_notes") or []:
+        if len(bullets) >= 4:
+            break
+        if not any(note.startswith(side.get("zh") or "\0") for side in (game["home"], game["away"])):
+            continue
+        if any(name and name in note for name in seen):
+            continue
+        reason = note.split("：", 1)[-1].strip().upper()
+        if reason in {"", "COACH'S DECISION", "COACHSDECISION"}:
+            continue
+        reason_zh = {"ILLNESS": "病", "INJURY": "伤", "REST": "休息", "PERSONAL": "个人原因"}.get(reason, reason.title())
+        who = note.split("：", 1)[0].strip()
+        seen.add(who)
+        bullets.append(f"- {who}，{reason_zh}，未出场。（ESPN box score）")
+    if not bullets:
+        return ""
+    return "## 伤停\n\n" + "\n".join(bullets) + "\n"
 
 
 def _standings(bundle: dict) -> str:
@@ -643,23 +632,6 @@ def _match(game: dict) -> str:
     home = (game.get("home") or {}).get("zh") or "?"
     away = (game.get("away") or {}).get("zh") or "?"
     return f"{away} @ {home}"
-
-
-def _injury_is_current(item: dict, generated: str | None) -> bool:
-    updated = _parse_stamp(item.get("updated"))
-    moment = _parse_stamp(generated)
-    if updated is None or moment is None:
-        return True
-    return abs((moment - updated).total_seconds()) <= 21 * 24 * 3600
-
-
-def _parse_stamp(value: str | None):
-    if not value:
-        return None
-    try:
-        return datetime.fromisoformat(value.replace("Z", "+00:00"))
-    except ValueError:
-        return None
 
 
 def _dateline(bundle: dict, n_finals: int) -> str:
