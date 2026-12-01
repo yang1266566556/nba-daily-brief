@@ -1,6 +1,6 @@
 {
   "slate": "2026-11-29",
-  "generated_at": "2026-12-01T11:43:34.967698+08:00",
+  "generated_at": "2026-12-01T11:51:47.163720+08:00",
   "selection": "requested",
   "season_name": "2026-27",
   "games": [
@@ -9966,7 +9966,7 @@
       "diff": 231.0
     }
   },
-  "standings_at": "2026-12-01T11:43:34.967698+08:00",
+  "standings_at": "2026-12-01T11:51:47.163720+08:00",
   "standings_focus": [
     "POR",
     "NO"
@@ -11231,9 +11231,58 @@
   ],
   "cdn_note": "cdn.nba.com 的当日记分板没有取到（常见是 403 或超时）。本报比分不用它，也不把失败补成数字。",
   "x": {
-    "status": "error",
-    "note": "已配置 token，但 X 官方接口返回 HTTP 401（token 无效或已过期）。这一节不编造帖文，也不改用网页抓取。",
-    "query": "(Cavaliers OR Heat OR Grizzlies OR Lakers OR Spurs OR Celtics OR Jazz OR Suns) lang:en -is:retweet -is:reply"
+    "status": "ok",
+    "query": "(Cavaliers OR Heat OR Grizzlies OR Lakers OR Spurs OR Celtics OR Jazz OR Suns) lang:en -is:retweet -is:reply",
+    "posts": [
+      {
+        "name": "waaaahnited",
+        "username": "bettercallfoul",
+        "created_at": "2026-11-30T19:59:55.000Z",
+        "text": "Really want to know what happens when a big club gets relegated. Has happened with Villa, Newcastle and West Ham and so nearly Spurs last year, so cmon United",
+        "truncated": false,
+        "url": "https://x.com/bettercallfoul/status/2127492842218197034"
+      },
+      {
+        "name": "AI prediction Radar",
+        "username": "AIpredictionss",
+        "created_at": "2026-11-30T19:59:55.000Z",
+        "text": "Extended FDV above $100M one day after launch?: Yes UP 15.16 pp in 1h.  UP 15.16 pp · Extended FDV above $100M one day after launch? Yes: now 93.3% · was 78.14% https://t.co/47wh5K…",
+        "truncated": true,
+        "url": "https://x.com/AIpredictionss/status/2127492841710772329"
+      },
+      {
+        "name": "ALL GAS BETTING ⛽️",
+        "username": "ALL_GASBETTING",
+        "created_at": "2026-11-30T19:59:31.000Z",
+        "text": "🏀 NBA MONDAY CHEAT SHEET 🏀  • Hornets ML • Nuggets +7.5 • Thunder ML • Rockets ML • Spurs ML • Celtics ML • Pelicans ML  7 PLAYS. LET’S GET TO WORK. 💰🔥  WHO’S TAILING?  @Playbook",
+        "truncated": false,
+        "url": "https://x.com/ALL_GASBETTING/status/2127492742871994793"
+      },
+      {
+        "name": "Pauly Rubino 🍕 Super-Shadow Banned! 🇵🇸",
+        "username": "PaulyRubino",
+        "created_at": "2026-11-30T19:59:13.000Z",
+        "text": "🛸 Possible Alien Tech Signs Everywhere 👽📡 https://t.co/hMjrZ3yCDp Sabine Hossenfelder (@skdh) reviews recent reports of slow-spinning stars, excess infrared heat, and narrowband ra…",
+        "truncated": true,
+        "url": "https://x.com/PaulyRubino/status/2127492669492568245"
+      },
+      {
+        "name": "mr double",
+        "username": "dblewins",
+        "created_at": "2026-11-30T19:58:43.000Z",
+        "text": "🏀 NBA 1ST QUARTER PLAYER PROPS 🔥  Anthony Davis 4+ Rebounds (1Q) Wizards @ Hornets  Isaiah Hartenstein 2+ Assists (1Q) Thunder @ Nets  Alperen Sengun 3+ Assists (1Q) Lakers @ Rocke…",
+        "truncated": true,
+        "url": "https://x.com/dblewins/status/2127492541943574768"
+      },
+      {
+        "name": "Cllr Chris Eynon",
+        "username": "CllrChrisEynon",
+        "created_at": "2026-11-30T19:58:34.000Z",
+        "text": "The latest JRF Destitution report confirms millions can’t afford the basics.   In Sunderland, this is nothing new. Decades of deprivation and broken promises mean too many families…",
+        "truncated": true,
+        "url": "https://x.com/CllrChrisEynon/status/2127492504408785096"
+      }
+    ]
   },
   "next_games": [],
   "methods_href": "../../docs/methods.md",

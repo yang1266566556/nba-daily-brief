@@ -4,7 +4,7 @@
 
 开拓者曾落后 15 分，终场 112–109 赢下鹈鹕。封面只留这场。同夜其余终场在正文。
 
-*2026-11-29 · 2026-12-01 11:43 亚洲/上海 · 已结束 10 场*
+*2026-11-29 · 2026-12-01 11:51 亚洲/上海 · 已结束 10 场*
 
 单场样本很吵，观察和解释分开。完整公式与坐标在[方法说明](../../docs/methods.md)。想按版式看这一期，打开 [issue.html](issue.html)。
 
@@ -157,7 +157,7 @@ eFG% 只看投篮，TOV% 越低越好，ORB% 是进攻篮板占可抢篮板的�
 
 ## 排名语境
 
-下面的顺位取自 2026-12-01 11:43 的 ESPN 排名。它不是比赛日结束那一刻的冻结表；如果此后还有比赛结束，顺位已经变了。
+下面的顺位取自 2026-12-01 11:51 的 ESPN 排名。它不是比赛日结束那一刻的冻结表；如果此后还有比赛结束，顺位已经变了。
 
 - 开拓者，西部第 6，抓取时 14-6，胜场差 2。
 - 鹈鹕，西部第 12，抓取时 6-15，胜场差 10.5。
@@ -186,7 +186,14 @@ eFG% 只看投篮，TOV% 越低越好，ORB% 是进攻篮板占可抢篮板的�
 
 ## 相关帖文
 
-已配置 token，但 X 官方接口返回 HTTP 401（token 无效或已过期）。这一节不编造帖文，也不改用网页抓取。
+X 一节没有结果。
+
+- waaaahnited @bettercallfoul：Really want to know what happens when a big club gets relegated. Has happened with Villa, Newcastle and West Ham and so nearly Spurs last year, so cmon United [原帖](https://x.com/bettercallfoul/status/2127492842218197034)
+- AI prediction Radar @AIpredictionss：Extended FDV above $100M one day after launch?: Yes UP 15.16 pp in 1h.  UP 15.16 pp · Extended FDV above $100M one day after launch? Yes: now 93.3% · was 78.14% https://t.co/47wh5K…（帖文较长，这里截断） [原帖](https://x.com/AIpredictionss/status/2127492841710772329)
+- ALL GAS BETTING ⛽️ @ALL_GASBETTING：🏀 NBA MONDAY CHEAT SHEET 🏀  • Hornets ML • Nuggets +7.5 • Thunder ML • Rockets ML • Spurs ML • Celtics ML • Pelicans ML  7 PLAYS. LET’S GET TO WORK. 💰🔥  WHO’S TAILING?  @Playbook [原帖](https://x.com/ALL_GASBETTING/status/2127492742871994793)
+- Pauly Rubino 🍕 Super-Shadow Banned! 🇵🇸 @PaulyRubino：🛸 Possible Alien Tech Signs Everywhere 👽📡 https://t.co/hMjrZ3yCDp Sabine Hossenfelder (@skdh) reviews recent reports of slow-spinning stars, excess infrared heat, and narrowband ra…（帖文较长，这里截断） [原帖](https://x.com/PaulyRubino/status/2127492669492568245)
+- mr double @dblewins：🏀 NBA 1ST QUARTER PLAYER PROPS 🔥  Anthony Davis 4+ Rebounds (1Q) Wizards @ Hornets  Isaiah Hartenstein 2+ Assists (1Q) Thunder @ Nets  Alperen Sengun 3+ Assists (1Q) Lakers @ Rocke…（帖文较长，这里截断） [原帖](https://x.com/dblewins/status/2127492541943574768)
+- Cllr Chris Eynon @CllrChrisEynon：The latest JRF Destitution report confirms millions can’t afford the basics.   In Sunderland, this is nothing new. Decades of deprivation and broken promises mean too many families…（帖文较长，这里截断） [原帖](https://x.com/CllrChrisEynon/status/2127492504408785096)
 
 ## 图
 
@@ -236,7 +243,7 @@ eFG% 只看投篮，TOV% 越低越好，ORB% 是进攻篮板占可抢篮板的�
 
 这一期的赛程日由命令指定。
 
-抓取时间 2026-12-01 11:43。识别用的 User-Agent 是 `nba-daily-brief/0.1`。
+抓取时间 2026-12-01 11:51。识别用的 User-Agent 是 `nba-daily-brief/0.1`。
 
 - ESPN 赛程日 2026-11-29：https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=100
 - ESPN summary MIA @ CLE：https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910054
