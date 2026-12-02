@@ -1,0 +1,168 @@
+{
+  "font_family": "Noto Sans CJK SC",
+  "dpi": 600,
+  "figures_dir": "/home/runner/work/nba-daily-brief/nba-daily-brief/reports/2026-11-30/figures",
+  "figures": [
+    {
+      "id": "shot_hotspot",
+      "stem": "shot-hotspot",
+      "csv": "shot-hotspot.csv",
+      "width_mm": 178,
+      "height_mm": 125,
+      "title": "湖人 @ 火箭的出手位置",
+      "subtitle": "保留 164 个坐标，剔除 39 个越界或与播报英尺数不符的点。",
+      "caption": "颜色是约 2 英尺格子里的出手次数，不是命中率。篮筐取在 (25, 1)，这是和 ESPN 播报距离对齐后的坐标，不是官方 tracking 的声明。",
+      "court": {
+        "basket_x": 25.0,
+        "basket_y": 1.0,
+        "three_r": 23.75,
+        "corner_x": 22.0,
+        "ra_r": 4.0,
+        "lane_half_w": 8.0,
+        "ft_dy": 13.75,
+        "baseline_dy": -5.25,
+        "ylim": 36.0
+      }
+    },
+    {
+      "id": "zone_efficiency",
+      "stem": "zone-efficiency",
+      "csv": "zone-efficiency.csv",
+      "width_mm": 168,
+      "height_mm": 92,
+      "title": "湖人与火箭的区域效率",
+      "subtitle": "只画该队至少 8 次、同夜其他比赛至少 10 次的区域。",
+      "caption": "颜色是该队区域命中率减去同夜其他比赛的命中率，单位为百分点，0 放在中间。对照不含本场。出手次数写在简报正文。",
+      "x_order": [
+        "限制区",
+        "中距离",
+        "底角三分",
+        "弧顶三分"
+      ],
+      "y_order": [
+        "火箭",
+        "湖人"
+      ],
+      "legend": "百分点",
+      "palette": "rdbu",
+      "midpoint": 0,
+      "border_width": 0.08
+    },
+    {
+      "id": "lead_tracker",
+      "stem": "lead-tracker",
+      "csv": "lead-tracker.csv",
+      "width_mm": 178,
+      "height_mm": 96,
+      "title": "湖人 @ 火箭的分差",
+      "subtitle": "逐回合比分 443 个节点。主队是火箭。",
+      "caption": "纵轴为主队得分减客队得分，零线是平局。 ESPN 汇总的领先变化是 7 次。"
+    },
+    {
+      "id": "four_factors",
+      "stem": "four-factors",
+      "csv": "four-factors.csv",
+      "width_mm": 178,
+      "height_mm": 110,
+      "title": "湖人 @ 火箭的四要素",
+      "subtitle": "横线是当夜全部球队这场数据的中位数，含本场。各面量纲不同。",
+      "caption": "eFG% 为有效命中率，TOV% 为失误率，ORB% 为进攻篮板率，FTA/FGA 为罚球率。中位数不是赛季基线。"
+    },
+    {
+      "id": "usage_ts",
+      "stem": "usage-ts",
+      "csv": "usage-ts.csv",
+      "width_mm": 178,
+      "height_mm": 120,
+      "title": "使用率与真实命中率",
+      "subtitle": "出场至少 12 分钟的 124 人。十字线是这组球员的中位数。",
+      "caption": "点的大小是出场分钟。名字只留给开拓者轮换，以及出手不少于 8 次、真实命中率落在两端的人。重叠的名字不硬挤。",
+      "ts_median": 0.5952,
+      "usg_median": 0.1935
+    },
+    {
+      "id": "quarter_heat",
+      "stem": "quarter-heat",
+      "csv": "quarter-heat.csv",
+      "width_mm": 178,
+      "height_mm": 110.8,
+      "title": "分节得分",
+      "subtitle": "14 个球队-场次，按赛程顺序，不聚类。",
+      "caption": "颜色是该节得分。没有把比分差或效率写进颜色。",
+      "x_order": [
+        "第1节",
+        "第2节",
+        "第3节",
+        "第4节"
+      ],
+      "y_order": [
+        "黄蜂 vs 奇才",
+        "奇才 vs 黄蜂",
+        "活塞 vs 掘金",
+        "掘金 vs 活塞",
+        "篮网 vs 雷霆",
+        "雷霆 vs 篮网",
+        "火箭 vs 湖人",
+        "湖人 vs 火箭",
+        "独行侠 vs 凯尔特人",
+        "凯尔特人 vs 独行侠",
+        "雄鹿 vs 马刺",
+        "马刺 vs 雄鹿",
+        "国王 vs 鹈鹕",
+        "鹈鹕 vs 国王"
+      ],
+      "legend": "得分",
+      "palette": "bluegreen",
+      "border_width": 0.04
+    },
+    {
+      "id": "point_diff",
+      "stem": "point-diff",
+      "csv": "point-diff.csv",
+      "width_mm": 178,
+      "height_mm": 90,
+      "title": "终场分差",
+      "subtitle": "已结束 7 场。纵轴为主队得分减客队得分。",
+      "caption": "蓝色表示主队获胜，橙色表示客队获胜。分差来自 ESPN 记分板。"
+    },
+    {
+      "id": "assist_links",
+      "stem": "assist-links",
+      "csv": "assist-links.csv",
+      "width_mm": 178,
+      "height_mm": 120,
+      "title": "湖人 @ 火箭的助攻连接",
+      "subtitle": "只保留 play-by-play 里出现次数最多的 8 对。",
+      "caption": "句子格式是“球员 makes …（球员 assists）”。这不是全场传球网络，单场一次的连接没有画进去。"
+    }
+  ],
+  "cover": {
+    "mode": "game",
+    "slate": "2026-11-30",
+    "kicker": "焦点战",
+    "hero": "8",
+    "unit": "分的洞",
+    "deck": "终场只赢 5 分",
+    "issue_title": "8分的洞",
+    "dek": "火箭曾落后 8 分，终场 110–105 赢下湖人。封面只留这场。同夜其余终场在正文。",
+    "n_games": 7,
+    "accent": "#CE1141",
+    "second": "#552583",
+    "away_zh": "湖人",
+    "away_score": "105",
+    "away_ink": "#552583",
+    "away_on": "#F3EEE4",
+    "home_zh": "火箭",
+    "home_score": "110",
+    "home_ink": "#CE1141",
+    "home_on": "#F3EEE4",
+    "winner_side": "home",
+    "subject_name": "",
+    "masthead": "NBA 画报",
+    "date_display": "2026.11.30",
+    "ink": "#141414",
+    "paper": "#F3EEE4",
+    "gold": "#C6A15B",
+    "alt": "2026.11.30 画报封面：湖人 105，火箭 110。8分的洞。"
+  }
+}
