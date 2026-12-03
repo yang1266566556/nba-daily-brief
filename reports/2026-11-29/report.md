@@ -4,7 +4,7 @@
 
 开拓者曾落后 15 分，终场 112–109 赢下鹈鹕。封面只留这场。同夜其余终场在正文。
 
-*2026-11-29 · 2026-12-01 11:51 亚洲/上海 · 已结束 10 场*
+*2026-11-29 · 2026-12-03 11:22 亚洲/上海 · 已结束 10 场*
 
 单场样本很吵，观察和解释分开。完整公式与坐标在[方法说明](../../docs/methods.md)。想按版式看这一期，打开 [issue.html](issue.html)。
 
@@ -107,9 +107,9 @@ eFG% 只看投篮，TOV% 越低越好，ORB% 是进攻篮板占可抢篮板的�
 | ORtg | 104.7 | 101.9 | 109.7 |
 | DRtg | 101.9 | 104.7 | 109.7 |
 
-开拓者本场 TS% 55.5%，抓取时赛季场均推算 TS% 58.7%（2026-27，20 场）。相差 -3.3 个百分点。赛季数字包含本场；如果抓取前还有更晚的比赛已经结束，那些场次也在里面。
+开拓者本场 TS% 55.5%，抓取时赛季场均推算 TS% 58.3%（2026-27，21 场）。和赛季累计的差距小于 3 个百分点，留在单场噪声里，不写成状态变化。
 
-鹈鹕本场 TS% 50.0%，抓取时赛季场均推算 TS% 56.1%（2026-27，21 场）。相差 -6.1 个百分点。赛季数字包含本场；如果抓取前还有更晚的比赛已经结束，那些场次也在里面。
+鹈鹕本场 TS% 50.0%，抓取时赛季场均推算 TS% 56.2%（2026-27，22 场）。相差 -6.2 个百分点。赛季数字包含本场；如果抓取前还有更晚的比赛已经结束，那些场次也在里面。
 
 ## 热区与出手结构
 
@@ -138,7 +138,7 @@ eFG% 只看投篮，TOV% 越低越好，ORB% 是进攻篮板占可抢篮板的�
 - Toumani Camara，首发，33 分钟，6 分，TS% 30.4%，USG% 13.2%。
 - 得分更高的是 Ja Morant，24 分，28 分钟，TS% 64.0%。没有进入出场时间前五。
 
-下一场：12-02 12:00 主场对森林狼，未开始。
+下一场：12-04 11:00 主场对爵士，未开始。
 
 含这场在内的近五场，比分来自赛程页：
 
@@ -153,14 +153,14 @@ eFG% 只看投篮，TOV% 越低越好，ORB% 是进攻篮板占可抢篮板的�
 - 开拓者 Chris Youngblood，脚跟，未出场。（ESPN）
 - 开拓者 Yang Hansen，踝，未出场。（ESPN）
 - 开拓者 Damian Lillard，小腿，未出场。（ESPN）
-- 鹈鹕 Dejounte Murray，踝，未出场。（ESPN）
+- 开拓者 Vit Krejci，踝，未出场。（ESPN）
 
 ## 排名语境
 
-下面的顺位取自 2026-12-01 11:51 的 ESPN 排名。它不是比赛日结束那一刻的冻结表；如果此后还有比赛结束，顺位已经变了。
+下面的顺位取自 2026-12-03 11:22 的 ESPN 排名。它不是比赛日结束那一刻的冻结表；如果此后还有比赛结束，顺位已经变了。
 
-- 开拓者，西部第 6，抓取时 14-6，胜场差 2。
-- 鹈鹕，西部第 12，抓取时 6-15，胜场差 10.5。
+- 开拓者，西部第 5，抓取时 14-7，胜场差 2.5。
+- 鹈鹕，西部第 12，抓取时 7-15，胜场差 10。
 
 ## 资讯与原声
 
@@ -182,18 +182,16 @@ eFG% 只看投篮，TOV% 越低越好，ORB% 是进攻篮板占可抢篮板的�
 
 已核对赛后正文。没有足够完整的直接引语，所以不放原声。短于 12 个字符的引号片段没有凑成一节。
 
-另有 2 条标题以 Sources 起头。匿名信源的断言没有转述。
-
 ## 相关帖文
 
-X 一节没有结果。
+下面是短摘录，来自当晚出场的球员、当值主教练，或 ESPN 的记者与评论员，并附上原帖。只收录已核实的官方账号，不是按队名关键词去搜的。
 
-- waaaahnited @bettercallfoul：Really want to know what happens when a big club gets relegated. Has happened with Villa, Newcastle and West Ham and so nearly Spurs last year, so cmon United [原帖](https://x.com/bettercallfoul/status/2127492842218197034)
-- AI prediction Radar @AIpredictionss：Extended FDV above $100M one day after launch?: Yes UP 15.16 pp in 1h.  UP 15.16 pp · Extended FDV above $100M one day after launch? Yes: now 93.3% · was 78.14% https://t.co/47wh5K…（帖文较长，这里截断） [原帖](https://x.com/AIpredictionss/status/2127492841710772329)
-- ALL GAS BETTING ⛽️ @ALL_GASBETTING：🏀 NBA MONDAY CHEAT SHEET 🏀  • Hornets ML • Nuggets +7.5 • Thunder ML • Rockets ML • Spurs ML • Celtics ML • Pelicans ML  7 PLAYS. LET’S GET TO WORK. 💰🔥  WHO’S TAILING?  @Playbook [原帖](https://x.com/ALL_GASBETTING/status/2127492742871994793)
-- Pauly Rubino 🍕 Super-Shadow Banned! 🇵🇸 @PaulyRubino：🛸 Possible Alien Tech Signs Everywhere 👽📡 https://t.co/hMjrZ3yCDp Sabine Hossenfelder (@skdh) reviews recent reports of slow-spinning stars, excess infrared heat, and narrowband ra…（帖文较长，这里截断） [原帖](https://x.com/PaulyRubino/status/2127492669492568245)
-- mr double @dblewins：🏀 NBA 1ST QUARTER PLAYER PROPS 🔥  Anthony Davis 4+ Rebounds (1Q) Wizards @ Hornets  Isaiah Hartenstein 2+ Assists (1Q) Thunder @ Nets  Alperen Sengun 3+ Assists (1Q) Lakers @ Rocke…（帖文较长，这里截断） [原帖](https://x.com/dblewins/status/2127492541943574768)
-- Cllr Chris Eynon @CllrChrisEynon：The latest JRF Destitution report confirms millions can’t afford the basics.   In Sunderland, this is nothing new. Decades of deprivation and broken promises mean too many families…（帖文较长，这里截断） [原帖](https://x.com/CllrChrisEynon/status/2127492504408785096)
+- Rui “Louis” Hachimura 八村 塁 @rui_8mura：See yall in Qatar 🫡🎌 https://t.co/e0rHIBLZSE [原帖](https://x.com/rui_8mura/status/2127179110359462018)
+- Shams Charania @ShamsCharania：Indiana's Tyrese Haliburton -- out since Oct. 26 with a hamstring strain -- will return Tuesday against the Cleveland Cavaliers. [原帖](https://x.com/ShamsCharania/status/2127479497985519992)
+- Dave McMenamin @mcten：Road win over Memphis in the afternoon. The Simpsons cameo at night. Not a bad Sunday’s worth of work for Luka Doncic. https://t.co/bqqXieFnAJ [原帖](https://x.com/mcten/status/2127289973158433231)
+- Vincent Goodwill @VinceGoodwill：Mike Brown waves the white flag with his team down 25. This will be the worst home loss since the season finale against Charlotte last year, when all the starters sat except for Mi…（帖文较长，这里截断） [原帖](https://x.com/VinceGoodwill/status/2127209672990134560)
+- Shams Charania @ShamsCharania：Free agent guard Cam Thomas is signing a two-year deal with the Utah Jazz, sources tell ESPN. With Jusuf Nurkic back in the lineup, the Jazz are working to balance the roster, addi…（帖文较长，这里截断） [原帖](https://x.com/ShamsCharania/status/2127202190213124206)
+- Dave McMenamin @mcten：Luka Doncic had 10 of his 38 points and two of his six assists in the last five minutes to hold off the Grizzlies. Austin Reaves had 27 points and six assists and Walker Kessler ad…（帖文较长，这里截断） [原帖](https://x.com/mcten/status/2127182331488428491)
 
 ## 图
 
@@ -243,7 +241,7 @@ X 一节没有结果。
 
 这一期的赛程日由命令指定。
 
-抓取时间 2026-12-01 11:51。识别用的 User-Agent 是 `nba-daily-brief/0.1`。
+抓取时间 2026-12-03 11:22。识别用的 User-Agent 是 `nba-daily-brief/0.1`。
 
 - ESPN 赛程日 2026-11-29：https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=100
 - ESPN summary MIA @ CLE：https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910054
