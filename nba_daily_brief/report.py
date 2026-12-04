@@ -575,6 +575,7 @@ def _figures(bundle: dict) -> str:
 def _sources(bundle: dict) -> str:
     reason = {
         "latest_completed": "这一期是默认选择：亚洲/上海时间下，最近一个全部比赛已经结束的 ESPN 赛程日。",
+        "backfill": "这一期是补写：自动运行会检查最近 7 个亚洲/上海日历日，补上已经全部结束、但还没有完整报告的赛程日。这一天不是其中最新的一个。",
         "requested": "这一期的赛程日由命令指定。",
         "no_completed_slate": "回看窗口里没有找到全部结束的赛程日。",
     }.get(bundle.get("selection"))
@@ -607,7 +608,11 @@ def _sources(bundle: dict) -> str:
     else:
         lines.append("本次列出的来源请求没有记录到失败。")
         lines.append("")
-    lines.append("重跑同一天会覆盖 `reports/" + bundle["slate"] + "/`，不会另存一份。")
+    lines.append(
+        "若 `reports/"
+        + bundle["slate"]
+        + "/` 已经完整，再次运行会跳过，不覆盖。缺了正文或当时比赛还没全部结束时，下次会重写这一天。"
+    )
     lines.append("")
     return "\n".join(lines)
 

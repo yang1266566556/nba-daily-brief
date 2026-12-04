@@ -1,15 +1,29 @@
 name: daily-nba-brief
 
-# 14:00 Asia/Shanghai is 06:00 UTC. GitHub schedules this only after the
-# workflow file is on the default branch. Until that merge, nothing here
-# pushes to main. Do not run this workflow against main from a draft PR.
+# GitHub runs schedule only after this file is on the default branch, and it
+# does not retry a cron that was delayed or dropped. Minute 0 is the busiest
+# slot, so both crons sit off the hour.
+#
+# Primary:  17 6 * * *  = 06:17 UTC = 14:17 Asia/Shanghai
+# Backup:   47 10 * * * = 10:47 UTC = 18:47 Asia/Shanghai
+#
+# The backup is the same Shanghai afternoon/evening, after a late US West
+# Coast slate should be final. With no date, the entrypoint backfills every
+# fully completed slate in the 7 Shanghai calendar days ending today whose
+# reports/<date>/ is not already complete. A skipped 14:17 run is therefore
+# filled at 18:47, or by the next day's run while the date is still in the
+# window. An explicit workflow_dispatch date writes only that date.
+#
+# Until this is on the default branch, nothing here pushes to main. Do not
+# run this workflow against main from a draft PR.
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "17 6 * * *"
+    - cron: "47 10 * * *"
   workflow_dispatch:
     inputs:
       date:
-        description: "ESPN 赛程日 YYYY-MM-DD。留空则取上海时区最近一个已全部结束的赛程日。"
+        description: "ESPN 赛程日 YYYY-MM-DD。留空则自动补写最近 7 个上海日历日里已全部结束、且报告还不完整的赛程日。填写则只处理这一天。"
         required: false
         type: string
 
@@ -24,8 +38,8 @@ jobs:
   brief:
     runs-on: ubuntu-24.04
     steps:
-      # workflow_dispatch on this draft branch overwrites reports/<date>/,
-      # including the cover and the X section. Do not run it against main.
+      # A complete reports/<date>/ is left in place. An incomplete folder can
+      # still be replaced. Do not run this workflow against main from a draft.
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref }}
@@ -40,11 +54,14 @@ jobs:
           sudo apt-get install -y r-base r-cran-ggplot2 r-cran-scales r-cran-jsonlite r-cran-ragg fonts-noto-cjk
 
       - name: Generate the brief
+        id: generate
         env:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           REPORT_DATE: ${{ inputs.date }}
         run: |
           set -o pipefail
+          # Empty date is catch-up mode. A non-empty date generates only that slate.
+          REPORT_DATE=$(printf '%s' "$REPORT_DATE" | tr -d '[:space:]')
           if [ -n "${REPORT_DATE}" ]; then
             python -m nba_daily_brief --date "${REPORT_DATE}" | tee "$RUNNER_TEMP/brief.log"
           else
@@ -52,6 +69,9 @@ jobs:
           fi
 
       - name: Commit the report folder
+        # Persist any slates that were written even if a later date in the
+        # window failed. The job stays red when the generate step failed.
+        if: steps.generate.outcome == 'success' || steps.generate.outcome == 'failure'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -60,6 +80,15 @@ jobs:
             echo "No report changes."
             exit 0
           fi
-          report_dir=$(grep '^REPORT_DIR=' "$RUNNER_TEMP/brief.log" | tail -1 | cut -d= -f2-)
-          git commit -m "Add NBA daily brief for $(basename "$report_dir")"
+          dates=""
+          if [ -f "$RUNNER_TEMP/brief.log" ]; then
+            dates=$(grep '^REPORT_DIR=' "$RUNNER_TEMP/brief.log" | cut -d= -f2- | sed 's#.*/##' | paste -sd, - | sed 's/,/, /g' || true)
+          fi
+          if [ -z "$dates" ]; then
+            git commit -m "Add NBA daily brief"
+          elif [ "$dates" = "${dates#*,}" ]; then
+            git commit -m "Add NBA daily brief for ${dates}"
+          else
+            git commit -m "Add NBA daily briefs for ${dates}"
+          fi
           git push
