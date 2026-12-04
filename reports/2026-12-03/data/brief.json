@@ -1,0 +1,3956 @@
+{
+  "slate": "2026-12-03",
+  "generated_at": "2026-12-04T22:29:48.254609+08:00",
+  "selection": "latest_completed",
+  "season_name": "2026-27",
+  "games": [
+    {
+      "id": "401910086",
+      "tip": "2026-12-04T00:30Z",
+      "short_name": "WSH @ MIA",
+      "status": "STATUS_FINAL",
+      "completed": true,
+      "closed": true,
+      "final": true,
+      "home": {
+        "abbr": "MIA",
+        "id": "14",
+        "zh": "热火",
+        "nickname": "Heat",
+        "label": "热火（MIA）",
+        "home": true,
+        "score": 125,
+        "winner": true,
+        "record": "14-7",
+        "lines": [
+          28,
+          23,
+          32,
+          42
+        ],
+        "box": {
+          "fgm": 45,
+          "fga": 87,
+          "tpm": 16,
+          "tpa": 38,
+          "ftm": 19,
+          "fta": 35,
+          "oreb": 6,
+          "dreb": 39,
+          "tov": 11,
+          "ast": 34,
+          "paint": 54,
+          "largest_lead": 10,
+          "lead_changes": 9,
+          "efg": 0.6091954022988506,
+          "ts": 0.6103515625,
+          "tov_pct": 0.09700176366843033,
+          "orb_pct": 0.125,
+          "ftr": 0.40229885057471265,
+          "poss_raw": 107.4,
+          "tpa_rate": 0.4367816091954023,
+          "three_pct": 0.42105263157894735,
+          "poss": 108.34,
+          "ortg": 115.37751522983201,
+          "drtg": 111.68543474247738
+        },
+        "players": [
+          {
+            "name": "Giannis Antetokounmpo",
+            "id": "3032977",
+            "starter": true,
+            "minutes": 34.0,
+            "pts": 29,
+            "fgm": 13,
+            "fga": 20,
+            "tpm": 1,
+            "tpa": 1,
+            "ftm": 2,
+            "fta": 6,
+            "oreb": 2,
+            "dreb": 11,
+            "reb": 13,
+            "ast": 3,
+            "tov": 4,
+            "stl": 0,
+            "blk": 2,
+            "pm": -14,
+            "ts": 0.6404593639575972,
+            "efg": 0.675,
+            "usg": 0.3302707749766573
+          },
+          {
+            "name": "Bam Adebayo",
+            "id": "4066261",
+            "starter": true,
+            "minutes": 35.0,
+            "pts": 23,
+            "fgm": 8,
+            "fga": 17,
+            "tpm": 2,
+            "tpa": 5,
+            "ftm": 5,
+            "fta": 12,
+            "oreb": 2,
+            "dreb": 11,
+            "reb": 13,
+            "ast": 9,
+            "tov": 0,
+            "stl": 1,
+            "blk": 0,
+            "pm": 3,
+            "ts": 0.5161579892280072,
+            "efg": 0.5294117647058824,
+            "usg": 0.26832552280171323
+          },
+          {
+            "name": "Klay Thompson",
+            "id": "6475",
+            "starter": true,
+            "minutes": 29.0,
+            "pts": 18,
+            "fgm": 5,
+            "fga": 13,
+            "tpm": 3,
+            "tpa": 11,
+            "ftm": 5,
+            "fta": 7,
+            "oreb": 0,
+            "dreb": 4,
+            "reb": 4,
+            "ast": 1,
+            "tov": 1,
+            "stl": 0,
+            "blk": 0,
+            "pm": -12,
+            "ts": 0.5597014925373135,
+            "efg": 0.5,
+            "usg": 0.2482588335461898
+          },
+          {
+            "name": "Davion Mitchell",
+            "id": "4278053",
+            "starter": true,
+            "minutes": 37.0,
+            "pts": 16,
+            "fgm": 7,
+            "fga": 9,
+            "tpm": 2,
+            "tpa": 3,
+            "ftm": 0,
+            "fta": 1,
+            "oreb": 0,
+            "dreb": 2,
+            "reb": 2,
+            "ast": 12,
+            "tov": 2,
+            "stl": 2,
+            "blk": 1,
+            "pm": 8,
+            "ts": 0.8474576271186441,
+            "efg": 0.8888888888888888,
+            "usg": 0.13032842366175698
+          },
+          {
+            "name": "Pelle Larsson",
+            "id": "4601025",
+            "starter": true,
+            "minutes": 17.0,
+            "pts": 0,
+            "fgm": 0,
+            "fga": 1,
+            "tpm": 0,
+            "tpa": 1,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 1,
+            "reb": 1,
+            "ast": 2,
+            "tov": 1,
+            "stl": 1,
+            "blk": 0,
+            "pm": -23,
+            "ts": 0.0,
+            "efg": 0.0,
+            "usg": 0.04959020645295154
+          },
+          {
+            "name": "Andrew Wiggins",
+            "id": "3059319",
+            "starter": false,
+            "minutes": 18.0,
+            "pts": 8,
+            "fgm": 2,
+            "fga": 7,
+            "tpm": 1,
+            "tpa": 4,
+            "ftm": 3,
+            "fta": 4,
+            "oreb": 0,
+            "dreb": 1,
+            "reb": 1,
+            "ast": 0,
+            "tov": 0,
+            "stl": 1,
+            "blk": 2,
+            "pm": 15,
+            "ts": 0.4566210045662101,
+            "efg": 0.35714285714285715,
+            "usg": 0.20513815402704288
+          },
+          {
+            "name": "Bobby Portis",
+            "id": "3064482",
+            "starter": false,
+            "minutes": 14.0,
+            "pts": 8,
+            "fgm": 3,
+            "fga": 8,
+            "tpm": 2,
+            "tpa": 5,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 2,
+            "dreb": 6,
+            "reb": 8,
+            "ast": 1,
+            "tov": 1,
+            "stl": 1,
+            "blk": 0,
+            "pm": 16,
+            "ts": 0.5,
+            "efg": 0.5,
+            "usg": 0.27097505668934235
+          },
+          {
+            "name": "Myron Gardner",
+            "id": "4431772",
+            "starter": false,
+            "minutes": 15.0,
+            "pts": 10,
+            "fgm": 4,
+            "fga": 6,
+            "tpm": 2,
+            "tpa": 4,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 0,
+            "reb": 0,
+            "ast": 0,
+            "tov": 0,
+            "stl": 1,
+            "blk": 0,
+            "pm": 3,
+            "ts": 0.8333333333333334,
+            "efg": 0.8333333333333334,
+            "usg": 0.16860670194003524
+          },
+          {
+            "name": "Nikola Jovic",
+            "id": "4997528",
+            "starter": false,
+            "minutes": 13.0,
+            "pts": 0,
+            "fgm": 0,
+            "fga": 1,
+            "tpm": 0,
+            "tpa": 1,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 1,
+            "reb": 1,
+            "ast": 3,
+            "tov": 1,
+            "stl": 1,
+            "blk": 1,
+            "pm": 9,
+            "ts": 0.0,
+            "efg": 0.0,
+            "usg": 0.06484873151539818
+          },
+          {
+            "name": "Ryan Conwell",
+            "id": "5107157",
+            "starter": false,
+            "minutes": 27.0,
+            "pts": 13,
+            "fgm": 3,
+            "fga": 5,
+            "tpm": 3,
+            "tpa": 3,
+            "ftm": 4,
+            "fta": 5,
+            "oreb": 0,
+            "dreb": 2,
+            "reb": 2,
+            "ast": 3,
+            "tov": 1,
+            "stl": 1,
+            "blk": 1,
+            "pm": 15,
+            "ts": 0.9027777777777778,
+            "efg": 0.9,
+            "usg": 0.12801619962113786
+          }
+        ],
+        "inactive": [
+          {
+            "name": "Simone Fontecchio",
+            "id": "3899664",
+            "reason": "COACH'S DECISION"
+          },
+          {
+            "name": "Nick Richards",
+            "id": "4278076",
+            "reason": "COACH'S DECISION"
+          },
+          {
+            "name": "Tim Hardaway Jr.",
+            "id": "2528210",
+            "reason": "COACH'S DECISION"
+          },
+          {
+            "name": "Dru Smith",
+            "id": "4066993",
+            "reason": "COACH'S DECISION"
+          },
+          {
+            "name": "Tre Donaldson",
+            "id": "4837356",
+            "reason": "COACH'S DECISION"
+          }
+        ]
+      },
+      "away": {
+        "abbr": "WSH",
+        "id": "27",
+        "zh": "奇才",
+        "nickname": "Wizards",
+        "label": "奇才（WSH）",
+        "home": false,
+        "score": 121,
+        "winner": false,
+        "record": "7-15",
+        "lines": [
+          25,
+          37,
+          26,
+          33
+        ],
+        "box": {
+          "fgm": 48,
+          "fga": 98,
+          "tpm": 17,
+          "tpa": 41,
+          "ftm": 8,
+          "fta": 12,
+          "oreb": 7,
+          "dreb": 42,
+          "tov": 13,
+          "ast": 32,
+          "paint": 48,
+          "largest_lead": 16,
+          "lead_changes": 9,
+          "efg": 0.576530612244898,
+          "ts": 0.5857862122385747,
+          "tov_pct": 0.11179910560715514,
+          "orb_pct": 0.15217391304347827,
+          "ftr": 0.12244897959183673,
+          "poss_raw": 109.28,
+          "tpa_rate": 0.41836734693877553,
+          "three_pct": 0.4146341463414634,
+          "poss": 108.34,
+          "ortg": 111.68543474247738,
+          "drtg": 115.37751522983201
+        },
+        "players": [
+          {
+            "name": "Anthony Davis",
+            "id": "6583",
+            "starter": true,
+            "minutes": 37.0,
+            "pts": 19,
+            "fgm": 8,
+            "fga": 18,
+            "tpm": 0,
+            "tpa": 1,
+            "ftm": 3,
+            "fta": 4,
+            "oreb": 1,
+            "dreb": 13,
+            "reb": 14,
+            "ast": 4,
+            "tov": 2,
+            "stl": 1,
+            "blk": 3,
+            "pm": 18,
+            "ts": 0.4807692307692307,
+            "efg": 0.4444444444444444,
+            "usg": 0.24276908487434806
+          },
+          {
+            "name": "AJ Dybantsa",
+            "id": "5142718",
+            "starter": true,
+            "minutes": 35.0,
+            "pts": 25,
+            "fgm": 12,
+            "fga": 20,
+            "tpm": 1,
+            "tpa": 3,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 4,
+            "dreb": 10,
+            "reb": 14,
+            "ast": 3,
+            "tov": 3,
+            "stl": 1,
+            "blk": 0,
+            "pm": 12,
+            "ts": 0.625,
+            "efg": 0.625,
+            "usg": 0.271266401297361
+          },
+          {
+            "name": "Kyshawn George",
+            "id": "5174563",
+            "starter": true,
+            "minutes": 30.0,
+            "pts": 28,
+            "fgm": 11,
+            "fga": 20,
+            "tpm": 5,
+            "tpa": 10,
+            "ftm": 1,
+            "fta": 1,
+            "oreb": 0,
+            "dreb": 6,
+            "reb": 6,
+            "ast": 7,
+            "tov": 4,
+            "stl": 0,
+            "blk": 0,
+            "pm": -12,
+            "ts": 0.684931506849315,
+            "efg": 0.675,
+            "usg": 0.3362917096663227
+          },
+          {
+            "name": "Alex Sarr",
+            "id": "5160992",
+            "starter": true,
+            "minutes": 29.0,
+            "pts": 4,
+            "fgm": 1,
+            "fga": 3,
+            "tpm": 1,
+            "tpa": 1,
+            "ftm": 1,
+            "fta": 2,
+            "oreb": 1,
+            "dreb": 5,
+            "reb": 6,
+            "ast": 2,
+            "tov": 0,
+            "stl": 1,
+            "blk": 0,
+            "pm": -5,
+            "ts": 0.5154639175257733,
+            "efg": 0.5,
+            "usg": 0.05522935126863813
+          },
+          {
+            "name": "Trae Young",
+            "id": "4277905",
+            "starter": true,
+            "minutes": 30.0,
+            "pts": 12,
+            "fgm": 4,
+            "fga": 9,
+            "tpm": 3,
+            "tpa": 6,
+            "ftm": 1,
+            "fta": 1,
+            "oreb": 0,
+            "dreb": 2,
+            "reb": 2,
+            "ast": 10,
+            "tov": 1,
+            "stl": 0,
+            "blk": 0,
+            "pm": 5,
+            "ts": 0.6355932203389831,
+            "efg": 0.6111111111111112,
+            "usg": 0.1436532507739938
+          },
+          {
+            "name": "Khris Middleton",
+            "id": "6609",
+            "starter": false,
+            "minutes": 3.0,
+            "pts": 0,
+            "fgm": 0,
+            "fga": 2,
+            "tpm": 0,
+            "tpa": 2,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 1,
+            "reb": 1,
+            "ast": 1,
+            "tov": 1,
+            "stl": 0,
+            "blk": 0,
+            "pm": -7,
+            "ts": 0.0,
+            "efg": 0.0,
+            "usg": 0.41279669762641896
+          },
+          {
+            "name": "Deandre Ayton",
+            "id": "4278129",
+            "starter": false,
+            "minutes": 10.0,
+            "pts": 4,
+            "fgm": 2,
+            "fga": 3,
+            "tpm": 0,
+            "tpa": 0,
+            "ftm": 0,
+            "fta": 2,
+            "oreb": 0,
+            "dreb": 2,
+            "reb": 2,
+            "ast": 0,
+            "tov": 0,
+            "stl": 0,
+            "blk": 0,
+            "pm": -18,
+            "ts": 0.5154639175257733,
+            "efg": 0.6666666666666666,
+            "usg": 0.1601651186790506
+          },
+          {
+            "name": "Tre Mann",
+            "id": "4432819",
+            "starter": false,
+            "minutes": 2.0,
+            "pts": 0,
+            "fgm": 0,
+            "fga": 0,
+            "tpm": 0,
+            "tpa": 0,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 0,
+            "reb": 0,
+            "ast": 0,
+            "tov": 0,
+            "stl": 0,
+            "blk": 0,
+            "pm": -4,
+            "ts": null,
+            "efg": null,
+            "usg": 0.0
+          },
+          {
+            "name": "Bilal Coulibaly",
+            "id": "5104155",
+            "starter": false,
+            "minutes": 19.0,
+            "pts": 0,
+            "fgm": 0,
+            "fga": 1,
+            "tpm": 0,
+            "tpa": 1,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 1,
+            "reb": 1,
+            "ast": 2,
+            "tov": 0,
+            "stl": 0,
+            "blk": 1,
+            "pm": -7,
+            "ts": 0.0,
+            "efg": 0.0,
+            "usg": 0.02172614198033784
+          },
+          {
+            "name": "Will Riley",
+            "id": "5144126",
+            "starter": false,
+            "minutes": 21.0,
+            "pts": 7,
+            "fgm": 2,
+            "fga": 6,
+            "tpm": 1,
+            "tpa": 4,
+            "ftm": 2,
+            "fta": 2,
+            "oreb": 1,
+            "dreb": 1,
+            "reb": 2,
+            "ast": 2,
+            "tov": 1,
+            "stl": 0,
+            "blk": 0,
+            "pm": -7,
+            "ts": 0.5087209302325582,
+            "efg": 0.4166666666666667,
+            "usg": 0.15489704653791342
+          },
+          {
+            "name": "Tre Johnson",
+            "id": "5238230",
+            "starter": false,
+            "minutes": 24.0,
+            "pts": 22,
+            "fgm": 8,
+            "fga": 16,
+            "tpm": 6,
+            "tpa": 13,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 1,
+            "reb": 1,
+            "ast": 1,
+            "tov": 1,
+            "stl": 1,
+            "blk": 0,
+            "pm": 5,
+            "ts": 0.6875,
+            "efg": 0.6875,
+            "usg": 0.29239766081871343
+          }
+        ],
+        "inactive": [
+          {
+            "name": "Anthony Gill",
+            "id": "2581184",
+            "reason": "COACH'S DECISION"
+          },
+          {
+            "name": "Bub Carrington",
+            "id": "4845374",
+            "reason": "COACH'S DECISION"
+          }
+        ]
+      },
+      "blazers": false,
+      "lead_changes_espn": 9,
+      "article": {
+        "id": 50680978,
+        "headline": "Heat erase 16-point deficit on Thompson's big night, top Wizards 125-121 for 14th win in 17 games",
+        "description": "Giannis Antetokounmpo had 29 points and 13 rebounds, Bam Adebayo was an assist shy of a triple-double and the Miami Heat erased a 16-point deficit to beat the Washington Wizards 125-121 on Thursday night.",
+        "url": "http://www.espn.com/nba/recap?gameId=401910086",
+        "published": "2026-12-04T03:11:32Z",
+        "story": null,
+        "quotes": []
+      },
+      "injuries": [
+        {
+          "team": "MIA",
+          "team_zh": "热火",
+          "name": "Pelle Larsson",
+          "id": "4601025",
+          "status": "Day-To-Day",
+          "detail": "Ankle",
+          "location": "Leg",
+          "return_date": "2026-12-07",
+          "updated": "2026-12-04T02:15Z"
+        },
+        {
+          "team": "WSH",
+          "team_zh": "奇才",
+          "name": "Tristan Vukcevic",
+          "id": "4997537",
+          "status": "Out",
+          "detail": "Hip",
+          "location": "Torso",
+          "return_date": "2026-12-14",
+          "updated": "2026-12-02T20:48Z"
+        },
+        {
+          "team": "WSH",
+          "team_zh": "奇才",
+          "name": "Felix Okpara",
+          "id": "5105841",
+          "status": "Suspension",
+          "detail": "Suspension",
+          "location": "Other",
+          "return_date": "2026-12-12",
+          "updated": "2026-11-29T22:24Z"
+        },
+        {
+          "team": "WSH",
+          "team_zh": "奇才",
+          "name": "Justin Champagnie",
+          "id": "4432907",
+          "status": "Out",
+          "detail": "Foot",
+          "location": "Leg",
+          "return_date": "2027-02-25",
+          "updated": "2026-10-28T18:38Z"
+        },
+        {
+          "team": "WSH",
+          "team_zh": "奇才",
+          "name": "Jamir Watkins",
+          "id": "4606840",
+          "status": "Out",
+          "detail": "Knee",
+          "location": "Leg",
+          "return_date": "2027-04-02",
+          "updated": "2026-07-30T20:11Z"
+        }
+      ],
+      "shot_reject": 47,
+      "assists": [
+        {
+          "passer": "Bam Adebayo",
+          "scorer": "Klay Thompson",
+          "assists": 4
+        },
+        {
+          "passer": "Davion Mitchell",
+          "scorer": "Giannis Antetokounmpo",
+          "assists": 3
+        },
+        {
+          "passer": "Trae Young",
+          "scorer": "Kyshawn George",
+          "assists": 3
+        },
+        {
+          "passer": "Anthony Davis",
+          "scorer": "AJ Dybantsa",
+          "assists": 2
+        },
+        {
+          "passer": "Bam Adebayo",
+          "scorer": "Giannis Antetokounmpo",
+          "assists": 2
+        },
+        {
+          "passer": "Davion Mitchell",
+          "scorer": "Bam Adebayo",
+          "assists": 2
+        },
+        {
+          "passer": "Davion Mitchell",
+          "scorer": "Bobby Portis",
+          "assists": 2
+        },
+        {
+          "passer": "Davion Mitchell",
+          "scorer": "Ryan Conwell",
+          "assists": 2
+        },
+        {
+          "passer": "Giannis Antetokounmpo",
+          "scorer": "Bam Adebayo",
+          "assists": 2
+        },
+        {
+          "passer": "Kyshawn George",
+          "scorer": "Anthony Davis",
+          "assists": 2
+        },
+        {
+          "passer": "Ryan Conwell",
+          "scorer": "Giannis Antetokounmpo",
+          "assists": 2
+        },
+        {
+          "passer": "Trae Young",
+          "scorer": "Anthony Davis",
+          "assists": 2
+        },
+        {
+          "passer": "Trae Young",
+          "scorer": "Tre Johnson",
+          "assists": 2
+        },
+        {
+          "passer": "AJ Dybantsa",
+          "scorer": "Anthony Davis",
+          "assists": 1
+        },
+        {
+          "passer": "AJ Dybantsa",
+          "scorer": "Tre Johnson",
+          "assists": 1
+        },
+        {
+          "passer": "AJ Dybantsa",
+          "scorer": "Will Riley",
+          "assists": 1
+        },
+        {
+          "passer": "Alex Sarr",
+          "scorer": "AJ Dybantsa",
+          "assists": 1
+        },
+        {
+          "passer": "Alex Sarr",
+          "scorer": "Kyshawn George",
+          "assists": 1
+        },
+        {
+          "passer": "Anthony Davis",
+          "scorer": "Trae Young",
+          "assists": 1
+        },
+        {
+          "passer": "Anthony Davis",
+          "scorer": "Tre Johnson",
+          "assists": 1
+        },
+        {
+          "passer": "Bam Adebayo",
+          "scorer": "Davion Mitchell",
+          "assists": 1
+        },
+        {
+          "passer": "Bam Adebayo",
+          "scorer": "Myron Gardner",
+          "assists": 1
+        },
+        {
+          "passer": "Bam Adebayo",
+          "scorer": "Ryan Conwell",
+          "assists": 1
+        },
+        {
+          "passer": "Bilal Coulibaly",
+          "scorer": "Kyshawn George",
+          "assists": 1
+        },
+        {
+          "passer": "Bilal Coulibaly",
+          "scorer": "Tre Johnson",
+          "assists": 1
+        },
+        {
+          "passer": "Bobby Portis",
+          "scorer": "Davion Mitchell",
+          "assists": 1
+        },
+        {
+          "passer": "Davion Mitchell",
+          "scorer": "Andrew Wiggins",
+          "assists": 1
+        },
+        {
+          "passer": "Davion Mitchell",
+          "scorer": "Klay Thompson",
+          "assists": 1
+        },
+        {
+          "passer": "Davion Mitchell",
+          "scorer": "Myron Gardner",
+          "assists": 1
+        },
+        {
+          "passer": "Giannis Antetokounmpo",
+          "scorer": "Davion Mitchell",
+          "assists": 1
+        },
+        {
+          "passer": "Khris Middleton",
+          "scorer": "Kyshawn George",
+          "assists": 1
+        },
+        {
+          "passer": "Klay Thompson",
+          "scorer": "Myron Gardner",
+          "assists": 1
+        },
+        {
+          "passer": "Kyshawn George",
+          "scorer": "AJ Dybantsa",
+          "assists": 1
+        },
+        {
+          "passer": "Kyshawn George",
+          "scorer": "Deandre Ayton",
+          "assists": 1
+        },
+        {
+          "passer": "Kyshawn George",
+          "scorer": "Trae Young",
+          "assists": 1
+        },
+        {
+          "passer": "Kyshawn George",
+          "scorer": "Tre Johnson",
+          "assists": 1
+        },
+        {
+          "passer": "Kyshawn George",
+          "scorer": "Will Riley",
+          "assists": 1
+        },
+        {
+          "passer": "Nikola Jovic",
+          "scorer": "Andrew Wiggins",
+          "assists": 1
+        },
+        {
+          "passer": "Nikola Jovic",
+          "scorer": "Davion Mitchell",
+          "assists": 1
+        },
+        {
+          "passer": "Nikola Jovic",
+          "scorer": "Giannis Antetokounmpo",
+          "assists": 1
+        },
+        {
+          "passer": "Pelle Larsson",
+          "scorer": "Bam Adebayo",
+          "assists": 1
+        },
+        {
+          "passer": "Pelle Larsson",
+          "scorer": "Giannis Antetokounmpo",
+          "assists": 1
+        },
+        {
+          "passer": "Ryan Conwell",
+          "scorer": "Bam Adebayo",
+          "assists": 1
+        },
+        {
+          "passer": "Trae Young",
+          "scorer": "AJ Dybantsa",
+          "assists": 1
+        },
+        {
+          "passer": "Trae Young",
+          "scorer": "Alex Sarr",
+          "assists": 1
+        },
+        {
+          "passer": "Trae Young",
+          "scorer": "Deandre Ayton",
+          "assists": 1
+        },
+        {
+          "passer": "Tre Johnson",
+          "scorer": "AJ Dybantsa",
+          "assists": 1
+        },
+        {
+          "passer": "Will Riley",
+          "scorer": "Anthony Davis",
+          "assists": 1
+        },
+        {
+          "passer": "Will Riley",
+          "scorer": "Tre Johnson",
+          "assists": 1
+        }
+      ],
+      "lead_changes_recount": 9,
+      "zones": {
+        "MIA": {
+          "底角三分": {
+            "fga": 13,
+            "fgm": 6
+          },
+          "中距离": {
+            "fga": 23,
+            "fgm": 9
+          },
+          "限制区": {
+            "fga": 26,
+            "fgm": 20
+          },
+          "弧顶三分": {
+            "fga": 25,
+            "fgm": 10
+          }
+        },
+        "WSH": {
+          "中距离": {
+            "fga": 37,
+            "fgm": 16
+          },
+          "限制区": {
+            "fga": 20,
+            "fgm": 15
+          },
+          "弧顶三分": {
+            "fga": 33,
+            "fgm": 12
+          },
+          "底角三分": {
+            "fga": 10,
+            "fgm": 5
+          }
+        }
+      },
+      "shot_count": 187,
+      "flow_points": 505
+    },
+    {
+      "id": "401910087",
+      "tip": "2026-12-04T01:00Z",
+      "short_name": "CLE @ CHI",
+      "status": "STATUS_FINAL",
+      "completed": true,
+      "closed": true,
+      "final": true,
+      "home": {
+        "abbr": "CHI",
+        "id": "4",
+        "zh": "公牛",
+        "nickname": "Bulls",
+        "label": "公牛（CHI）",
+        "home": true,
+        "score": 104,
+        "winner": false,
+        "record": "8-13",
+        "lines": [
+          23,
+          31,
+          24,
+          26
+        ],
+        "box": {
+          "fgm": 34,
+          "fga": 85,
+          "tpm": 16,
+          "tpa": 43,
+          "ftm": 20,
+          "fta": 26,
+          "oreb": 15,
+          "dreb": 34,
+          "tov": 21,
+          "ast": 23,
+          "paint": 30,
+          "largest_lead": 7,
+          "lead_changes": 9,
+          "efg": 0.49411764705882355,
+          "ts": 0.5391953546246371,
+          "tov_pct": 0.17881471389645776,
+          "orb_pct": 0.3191489361702128,
+          "ftr": 0.3058823529411765,
+          "poss_raw": 102.44,
+          "tpa_rate": 0.5058823529411764,
+          "three_pct": 0.37209302325581395,
+          "poss": 103.82,
+          "ortg": 100.17337699865152,
+          "drtg": 111.731843575419
+        },
+        "players": [
+          {
+            "name": "Jalen Smith",
+            "id": "4397189",
+            "starter": true,
+            "minutes": 26.0,
+            "pts": 13,
+            "fgm": 5,
+            "fga": 9,
+            "tpm": 2,
+            "tpa": 5,
+            "ftm": 1,
+            "fta": 2,
+            "oreb": 5,
+            "dreb": 5,
+            "reb": 10,
+            "ast": 4,
+            "tov": 4,
+            "stl": 1,
+            "blk": 1,
+            "pm": -3,
+            "ts": 0.6578947368421052,
+            "efg": 0.6666666666666666,
+            "usg": 0.21910238943617694
+          },
+          {
+            "name": "Isaac Okoro",
+            "id": "4432822",
+            "starter": true,
+            "minutes": 18.0,
+            "pts": 5,
+            "fgm": 2,
+            "fga": 5,
+            "tpm": 1,
+            "tpa": 3,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 0,
+            "reb": 0,
+            "ast": 3,
+            "tov": 1,
+            "stl": 1,
+            "blk": 0,
+            "pm": -9,
+            "ts": 0.5,
+            "efg": 0.5,
+            "usg": 0.13680744777475023
+          },
+          {
+            "name": "Matas Buzelis",
+            "id": "4711294",
+            "starter": true,
+            "minutes": 30.0,
+            "pts": 16,
+            "fgm": 4,
+            "fga": 15,
+            "tpm": 1,
+            "tpa": 5,
+            "ftm": 7,
+            "fta": 7,
+            "oreb": 1,
+            "dreb": 3,
+            "reb": 4,
+            "ast": 3,
+            "tov": 1,
+            "stl": 0,
+            "blk": 2,
+            "pm": -22,
+            "ts": 0.4424778761061947,
+            "efg": 0.3,
+            "usg": 0.2610286103542234
+          },
+          {
+            "name": "Buddy Hield",
+            "id": "2990984",
+            "starter": true,
+            "minutes": 30.0,
+            "pts": 17,
+            "fgm": 5,
+            "fga": 7,
+            "tpm": 5,
+            "tpa": 6,
+            "ftm": 2,
+            "fta": 3,
+            "oreb": 2,
+            "dreb": 6,
+            "reb": 8,
+            "ast": 1,
+            "tov": 2,
+            "stl": 1,
+            "blk": 0,
+            "pm": -1,
+            "ts": 1.0216346153846154,
+            "efg": 1.0714285714285714,
+            "usg": 0.14118528610354225
+          },
+          {
+            "name": "Josh Giddey",
+            "id": "4871145",
+            "starter": true,
+            "minutes": 26.0,
+            "pts": 12,
+            "fgm": 5,
+            "fga": 10,
+            "tpm": 2,
+            "tpa": 5,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 1,
+            "dreb": 6,
+            "reb": 7,
+            "ast": 5,
+            "tov": 4,
+            "stl": 0,
+            "blk": 2,
+            "pm": -6,
+            "ts": 0.6,
+            "efg": 0.6,
+            "usg": 0.22099664640536576
+          },
+          {
+            "name": "Zach Collins",
+            "id": "4066650",
+            "starter": false,
+            "minutes": 3.0,
+            "pts": 5,
+            "fgm": 1,
+            "fga": 2,
+            "tpm": 1,
+            "tpa": 1,
+            "ftm": 2,
+            "fta": 2,
+            "oreb": 1,
+            "dreb": 0,
+            "reb": 1,
+            "ast": 1,
+            "tov": 0,
+            "stl": 0,
+            "blk": 0,
+            "pm": 7,
+            "ts": 0.8680555555555556,
+            "efg": 0.75,
+            "usg": 0.39400544959128064
+          },
+          {
+            "name": "Patrick Williams",
+            "id": "4431687",
+            "starter": false,
+            "minutes": 14.0,
+            "pts": 6,
+            "fgm": 2,
+            "fga": 4,
+            "tpm": 2,
+            "tpa": 3,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 1,
+            "dreb": 0,
+            "reb": 1,
+            "ast": 0,
+            "tov": 3,
+            "stl": 1,
+            "blk": 0,
+            "pm": -2,
+            "ts": 0.75,
+            "efg": 0.75,
+            "usg": 0.20521117166212538
+          },
+          {
+            "name": "Leonard Miller",
+            "id": "5044385",
+            "starter": false,
+            "minutes": 9.0,
+            "pts": 4,
+            "fgm": 1,
+            "fga": 4,
+            "tpm": 1,
+            "tpa": 2,
+            "ftm": 1,
+            "fta": 2,
+            "oreb": 1,
+            "dreb": 3,
+            "reb": 4,
+            "ast": 2,
+            "tov": 0,
+            "stl": 0,
+            "blk": 0,
+            "pm": 9,
+            "ts": 0.4098360655737705,
+            "efg": 0.375,
+            "usg": 0.22254011504692703
+          },
+          {
+            "name": "Noa Essengue",
+            "id": "5242496",
+            "starter": false,
+            "minutes": 25.0,
+            "pts": 9,
+            "fgm": 4,
+            "fga": 8,
+            "tpm": 1,
+            "tpa": 4,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 4,
+            "reb": 4,
+            "ast": 0,
+            "tov": 2,
+            "stl": 2,
+            "blk": 1,
+            "pm": -4,
+            "ts": 0.5625,
+            "efg": 0.5625,
+            "usg": 0.16416893732970028
+          },
+          {
+            "name": "Nic Claxton",
+            "id": "4278067",
+            "starter": false,
+            "minutes": 17.0,
+            "pts": 4,
+            "fgm": 0,
+            "fga": 4,
+            "tpm": 0,
+            "tpa": 0,
+            "ftm": 4,
+            "fta": 6,
+            "oreb": 1,
+            "dreb": 4,
+            "reb": 5,
+            "ast": 0,
+            "tov": 2,
+            "stl": 0,
+            "blk": 0,
+            "pm": -8,
+            "ts": 0.3012048192771084,
+            "efg": 0.0,
+            "usg": 0.20859112037185448
+          },
+          {
+            "name": "Tre Jones",
+            "id": "4395626",
+            "starter": false,
+            "minutes": 19.0,
+            "pts": 13,
+            "fgm": 5,
+            "fga": 11,
+            "tpm": 0,
+            "tpa": 4,
+            "ftm": 3,
+            "fta": 4,
+            "oreb": 1,
+            "dreb": 3,
+            "reb": 4,
+            "ast": 1,
+            "tov": 0,
+            "stl": 1,
+            "blk": 0,
+            "pm": -15,
+            "ts": 0.5094043887147336,
+            "efg": 0.45454545454545453,
+            "usg": 0.275631005306181
+          },
+          {
+            "name": "Jordan Hawkins",
+            "id": "4683750",
+            "starter": false,
+            "minutes": 21.0,
+            "pts": 0,
+            "fgm": 0,
+            "fga": 6,
+            "tpm": 0,
+            "tpa": 5,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 1,
+            "dreb": 0,
+            "reb": 1,
+            "ast": 2,
+            "tov": 1,
+            "stl": 0,
+            "blk": 0,
+            "pm": -13,
+            "ts": 0.0,
+            "efg": 0.0,
+            "usg": 0.13680744777475026
+          },
+          {
+            "name": "Dailyn Swain",
+            "id": "4848625",
+            "starter": false,
+            "minutes": 3.0,
+            "pts": 0,
+            "fgm": 0,
+            "fga": 0,
+            "tpm": 0,
+            "tpa": 0,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 0,
+            "reb": 0,
+            "ast": 1,
+            "tov": 0,
+            "stl": 0,
+            "blk": 0,
+            "pm": 7,
+            "ts": null,
+            "efg": null,
+            "usg": 0.0
+          }
+        ],
+        "inactive": []
+      },
+      "away": {
+        "abbr": "CLE",
+        "id": "5",
+        "zh": "骑士",
+        "nickname": "Cavaliers",
+        "label": "骑士（CLE）",
+        "home": false,
+        "score": 116,
+        "winner": true,
+        "record": "10-12",
+        "lines": [
+          26,
+          32,
+          27,
+          31
+        ],
+        "box": {
+          "fgm": 40,
+          "fga": 94,
+          "tpm": 12,
+          "tpa": 37,
+          "ftm": 24,
+          "fta": 30,
+          "oreb": 14,
+          "dreb": 32,
+          "tov": 12,
+          "ast": 24,
+          "paint": 54,
+          "largest_lead": 22,
+          "lead_changes": 9,
+          "efg": 0.48936170212765956,
+          "ts": 0.5410447761194029,
+          "tov_pct": 0.10067114093959731,
+          "orb_pct": 0.2916666666666667,
+          "ftr": 0.3191489361702128,
+          "poss_raw": 105.2,
+          "tpa_rate": 0.39361702127659576,
+          "three_pct": 0.32432432432432434,
+          "poss": 103.82,
+          "ortg": 111.731843575419,
+          "drtg": 100.17337699865152
+        },
+        "players": [
+          {
+            "name": "Jarrett Allen",
+            "id": "4066328",
+            "starter": true,
+            "minutes": 32.0,
+            "pts": 22,
+            "fgm": 7,
+            "fga": 9,
+            "tpm": 0,
+            "tpa": 0,
+            "ftm": 8,
+            "fta": 12,
+            "oreb": 4,
+            "dreb": 8,
+            "reb": 12,
+            "ast": 1,
+            "tov": 0,
+            "stl": 0,
+            "blk": 2,
+            "pm": 32,
+            "ts": 0.7703081232492996,
+            "efg": 0.7777777777777778,
+            "usg": 0.18044672818791946
+          },
+          {
+            "name": "James Harden",
+            "id": "3992",
+            "starter": true,
+            "minutes": 32.0,
+            "pts": 19,
+            "fgm": 5,
+            "fga": 10,
+            "tpm": 4,
+            "tpa": 7,
+            "ftm": 5,
+            "fta": 7,
+            "oreb": 0,
+            "dreb": 5,
+            "reb": 5,
+            "ast": 9,
+            "tov": 5,
+            "stl": 1,
+            "blk": 0,
+            "pm": 32,
+            "ts": 0.7262996941896025,
+            "efg": 0.7,
+            "usg": 0.22846476510067115
+          },
+          {
+            "name": "Donovan Mitchell",
+            "id": "3908809",
+            "starter": true,
+            "minutes": 36.0,
+            "pts": 22,
+            "fgm": 9,
+            "fga": 21,
+            "tpm": 2,
+            "tpa": 6,
+            "ftm": 2,
+            "fta": 2,
+            "oreb": 1,
+            "dreb": 5,
+            "reb": 6,
+            "ast": 4,
+            "tov": 2,
+            "stl": 3,
+            "blk": 1,
+            "pm": 21,
+            "ts": 0.5027422303473492,
+            "efg": 0.47619047619047616,
+            "usg": 0.2682270693512305
+          },
+          {
+            "name": "Peyton Watson",
+            "id": "4576087",
+            "starter": true,
+            "minutes": 28.0,
+            "pts": 18,
+            "fgm": 7,
+            "fga": 15,
+            "tpm": 1,
+            "tpa": 6,
+            "ftm": 3,
+            "fta": 3,
+            "oreb": 1,
+            "dreb": 3,
+            "reb": 4,
+            "ast": 2,
+            "tov": 0,
+            "stl": 1,
+            "blk": 2,
+            "pm": 21,
+            "ts": 0.5514705882352942,
+            "efg": 0.5,
+            "usg": 0.23568552253116012
+          },
+          {
+            "name": "Jaylon Tyson",
+            "id": "4683747",
+            "starter": true,
+            "minutes": 28.0,
+            "pts": 4,
+            "fgm": 1,
+            "fga": 10,
+            "tpm": 0,
+            "tpa": 5,
+            "ftm": 2,
+            "fta": 2,
+            "oreb": 2,
+            "dreb": 3,
+            "reb": 5,
+            "ast": 3,
+            "tov": 0,
+            "stl": 0,
+            "blk": 1,
+            "pm": 6,
+            "ts": 0.1838235294117647,
+            "efg": 0.1,
+            "usg": 0.1571236816874401
+          },
+          {
+            "name": "Thomas Bryant",
+            "id": "3934723",
+            "starter": false,
+            "minutes": 16.0,
+            "pts": 7,
+            "fgm": 2,
+            "fga": 6,
+            "tpm": 1,
+            "tpa": 4,
+            "ftm": 2,
+            "fta": 2,
+            "oreb": 2,
+            "dreb": 4,
+            "reb": 6,
+            "ast": 0,
+            "tov": 0,
+            "stl": 0,
+            "blk": 1,
+            "pm": -20,
+            "ts": 0.5087209302325582,
+            "efg": 0.4166666666666667,
+            "usg": 0.1738758389261745
+          },
+          {
+            "name": "Khalifa Diop",
+            "id": "4997530",
+            "starter": false,
+            "minutes": 3.0,
+            "pts": 0,
+            "fgm": 0,
+            "fga": 1,
+            "tpm": 0,
+            "tpa": 0,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 1,
+            "dreb": 0,
+            "reb": 1,
+            "ast": 0,
+            "tov": 1,
+            "stl": 0,
+            "blk": 0,
+            "pm": -9,
+            "ts": 0.0,
+            "efg": 0.0,
+            "usg": 0.2695749440715884
+          },
+          {
+            "name": "Sam Merrill",
+            "id": "4066757",
+            "starter": false,
+            "minutes": 23.0,
+            "pts": 14,
+            "fgm": 5,
+            "fga": 9,
+            "tpm": 2,
+            "tpa": 4,
+            "ftm": 2,
+            "fta": 2,
+            "oreb": 2,
+            "dreb": 1,
+            "reb": 3,
+            "ast": 2,
+            "tov": 1,
+            "stl": 4,
+            "blk": 0,
+            "pm": 3,
+            "ts": 0.7085020242914979,
+            "efg": 0.6666666666666666,
+            "usg": 0.19128100379340535
+          },
+          {
+            "name": "Craig Porter Jr.",
+            "id": "4701233",
+            "starter": false,
+            "minutes": 3.0,
+            "pts": 0,
+            "fgm": 0,
+            "fga": 0,
+            "tpm": 0,
+            "tpa": 0,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 1,
+            "reb": 1,
+            "ast": 1,
+            "tov": 0,
+            "stl": 0,
+            "blk": 0,
+            "pm": -9,
+            "ts": null,
+            "efg": null,
+            "usg": 0.0
+          },
+          {
+            "name": "Zack Austin",
+            "id": "4702099",
+            "starter": false,
+            "minutes": 3.0,
+            "pts": 3,
+            "fgm": 1,
+            "fga": 2,
+            "tpm": 1,
+            "tpa": 2,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 0,
+            "reb": 0,
+            "ast": 0,
+            "tov": 0,
+            "stl": 0,
+            "blk": 0,
+            "pm": -9,
+            "ts": 0.75,
+            "efg": 0.75,
+            "usg": 0.2695749440715884
+          },
+          {
+            "name": "Tyrese Proctor",
+            "id": "5023693",
+            "starter": false,
+            "minutes": 21.0,
+            "pts": 2,
+            "fgm": 1,
+            "fga": 5,
+            "tpm": 0,
+            "tpa": 1,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 1,
+            "reb": 1,
+            "ast": 2,
+            "tov": 2,
+            "stl": 0,
+            "blk": 0,
+            "pm": -2,
+            "ts": 0.2,
+            "efg": 0.2,
+            "usg": 0.1347874720357942
+          },
+          {
+            "name": "Meleek Thomas",
+            "id": "5041951",
+            "starter": false,
+            "minutes": 16.0,
+            "pts": 5,
+            "fgm": 2,
+            "fga": 6,
+            "tpm": 1,
+            "tpa": 2,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 1,
+            "dreb": 1,
+            "reb": 2,
+            "ast": 0,
+            "tov": 1,
+            "stl": 1,
+            "blk": 1,
+            "pm": -6,
+            "ts": 0.4166666666666667,
+            "efg": 0.4166666666666667,
+            "usg": 0.1769085570469799
+          }
+        ],
+        "inactive": [
+          {
+            "name": "Mario Hezonja",
+            "id": "2995706",
+            "reason": "COACH'S DECISION"
+          }
+        ]
+      },
+      "blazers": false,
+      "lead_changes_espn": 9,
+      "article": {
+        "id": 50681408,
+        "headline": "Allen and Mitchell each score 22 as the Cavaliers beat the Bulls 116-104 to end their 4-game skid",
+        "description": "Jarrett Allen had 22 points and 12 rebounds, Donovan Mitchell also scored 22 points and the Cleveland Cavaliers snapped a four-game slide with a 116-104 victory over the Chicago Bulls on Thursday night.",
+        "url": "http://www.espn.com/nba/recap?gameId=401910087",
+        "published": "2026-12-04T03:54:40Z",
+        "story": null,
+        "quotes": []
+      },
+      "injuries": [
+        {
+          "team": "CHI",
+          "team_zh": "公牛",
+          "name": "Norman Powell",
+          "id": "2595516",
+          "status": "Out",
+          "detail": "Hamstring",
+          "location": "Leg",
+          "return_date": "2026-12-10",
+          "updated": "2026-12-02T20:19Z"
+        },
+        {
+          "team": "CHI",
+          "team_zh": "公牛",
+          "name": "Caleb Wilson",
+          "id": "5095151",
+          "status": "Out",
+          "detail": "Hand",
+          "location": "Arm",
+          "return_date": "2026-12-13",
+          "updated": "2026-11-12T21:35Z"
+        },
+        {
+          "team": "CLE",
+          "team_zh": "骑士",
+          "name": "Norchad Omier",
+          "id": "4702134",
+          "status": "Out",
+          "detail": "Foot",
+          "location": "Leg",
+          "return_date": "2027-01-13",
+          "updated": "2026-12-01T19:07Z"
+        },
+        {
+          "team": "CLE",
+          "team_zh": "骑士",
+          "name": "Nae'Qwan Tomlin",
+          "id": "5106268",
+          "status": "Out",
+          "detail": "Back",
+          "location": "Torso",
+          "return_date": "2026-12-15",
+          "updated": "2026-11-30T18:16Z"
+        },
+        {
+          "team": "CLE",
+          "team_zh": "骑士",
+          "name": "Evan Mobley",
+          "id": "4432158",
+          "status": "Out",
+          "detail": "Toe",
+          "location": "Leg",
+          "return_date": "2026-12-10",
+          "updated": "2026-11-30T18:11Z"
+        }
+      ],
+      "shot_reject": 58,
+      "assists": [
+        {
+          "passer": "Jalen Smith",
+          "scorer": "Buddy Hield",
+          "assists": 2
+        },
+        {
+          "passer": "James Harden",
+          "scorer": "Donovan Mitchell",
+          "assists": 2
+        },
+        {
+          "passer": "James Harden",
+          "scorer": "Peyton Watson",
+          "assists": 2
+        },
+        {
+          "passer": "James Harden",
+          "scorer": "Thomas Bryant",
+          "assists": 2
+        },
+        {
+          "passer": "Josh Giddey",
+          "scorer": "Buddy Hield",
+          "assists": 2
+        },
+        {
+          "passer": "Josh Giddey",
+          "scorer": "Matas Buzelis",
+          "assists": 2
+        },
+        {
+          "passer": "Peyton Watson",
+          "scorer": "Jarrett Allen",
+          "assists": 2
+        },
+        {
+          "passer": "Tyrese Proctor",
+          "scorer": "Peyton Watson",
+          "assists": 2
+        },
+        {
+          "passer": "Buddy Hield",
+          "scorer": "Tre Jones",
+          "assists": 1
+        },
+        {
+          "passer": "Craig Porter Jr.",
+          "scorer": "Zack Austin",
+          "assists": 1
+        },
+        {
+          "passer": "Dailyn Swain",
+          "scorer": "Leonard Miller",
+          "assists": 1
+        },
+        {
+          "passer": "Donovan Mitchell",
+          "scorer": "James Harden",
+          "assists": 1
+        },
+        {
+          "passer": "Donovan Mitchell",
+          "scorer": "Jarrett Allen",
+          "assists": 1
+        },
+        {
+          "passer": "Donovan Mitchell",
+          "scorer": "Peyton Watson",
+          "assists": 1
+        },
+        {
+          "passer": "Donovan Mitchell",
+          "scorer": "Sam Merrill",
+          "assists": 1
+        },
+        {
+          "passer": "Isaac Okoro",
+          "scorer": "Buddy Hield",
+          "assists": 1
+        },
+        {
+          "passer": "Isaac Okoro",
+          "scorer": "Jalen Smith",
+          "assists": 1
+        },
+        {
+          "passer": "Isaac Okoro",
+          "scorer": "Patrick Williams",
+          "assists": 1
+        },
+        {
+          "passer": "Jalen Smith",
+          "scorer": "Isaac Okoro",
+          "assists": 1
+        },
+        {
+          "passer": "Jalen Smith",
+          "scorer": "Matas Buzelis",
+          "assists": 1
+        },
+        {
+          "passer": "James Harden",
+          "scorer": "Jarrett Allen",
+          "assists": 1
+        },
+        {
+          "passer": "James Harden",
+          "scorer": "Sam Merrill",
+          "assists": 1
+        },
+        {
+          "passer": "James Harden",
+          "scorer": "Tyrese Proctor",
+          "assists": 1
+        },
+        {
+          "passer": "Jarrett Allen",
+          "scorer": "James Harden",
+          "assists": 1
+        },
+        {
+          "passer": "Jaylon Tyson",
+          "scorer": "Donovan Mitchell",
+          "assists": 1
+        },
+        {
+          "passer": "Jaylon Tyson",
+          "scorer": "Jarrett Allen",
+          "assists": 1
+        },
+        {
+          "passer": "Jaylon Tyson",
+          "scorer": "Sam Merrill",
+          "assists": 1
+        },
+        {
+          "passer": "Jordan Hawkins",
+          "scorer": "Noa Essengue",
+          "assists": 1
+        },
+        {
+          "passer": "Jordan Hawkins",
+          "scorer": "Zach Collins",
+          "assists": 1
+        },
+        {
+          "passer": "Josh Giddey",
+          "scorer": "Isaac Okoro",
+          "assists": 1
+        },
+        {
+          "passer": "Leonard Miller",
+          "scorer": "Josh Giddey",
+          "assists": 1
+        },
+        {
+          "passer": "Leonard Miller",
+          "scorer": "Noa Essengue",
+          "assists": 1
+        },
+        {
+          "passer": "Matas Buzelis",
+          "scorer": "Jalen Smith",
+          "assists": 1
+        },
+        {
+          "passer": "Matas Buzelis",
+          "scorer": "Josh Giddey",
+          "assists": 1
+        },
+        {
+          "passer": "Matas Buzelis",
+          "scorer": "Noa Essengue",
+          "assists": 1
+        },
+        {
+          "passer": "Sam Merrill",
+          "scorer": "James Harden",
+          "assists": 1
+        },
+        {
+          "passer": "Sam Merrill",
+          "scorer": "Jarrett Allen",
+          "assists": 1
+        },
+        {
+          "passer": "Tre Jones",
+          "scorer": "Jalen Smith",
+          "assists": 1
+        },
+        {
+          "passer": "Zach Collins",
+          "scorer": "Patrick Williams",
+          "assists": 1
+        }
+      ],
+      "lead_changes_recount": 9,
+      "zones": {
+        "CHI": {
+          "限制区": {
+            "fga": 27,
+            "fgm": 13
+          },
+          "弧顶三分": {
+            "fga": 29,
+            "fgm": 10
+          },
+          "底角三分": {
+            "fga": 14,
+            "fgm": 6
+          },
+          "中距离": {
+            "fga": 15,
+            "fgm": 5
+          }
+        },
+        "CLE": {
+          "中距离": {
+            "fga": 17,
+            "fgm": 7
+          },
+          "限制区": {
+            "fga": 40,
+            "fgm": 21
+          },
+          "弧顶三分": {
+            "fga": 26,
+            "fgm": 9
+          },
+          "底角三分": {
+            "fga": 11,
+            "fgm": 3
+          }
+        }
+      },
+      "shot_count": 179,
+      "flow_points": 536
+    },
+    {
+      "id": "401910089",
+      "tip": "2026-12-04T03:00Z",
+      "short_name": "UTAH @ POR",
+      "status": "STATUS_FINAL",
+      "completed": true,
+      "closed": true,
+      "final": true,
+      "home": {
+        "abbr": "POR",
+        "id": "22",
+        "zh": "开拓者",
+        "nickname": "Trail Blazers",
+        "label": "开拓者（POR）",
+        "home": true,
+        "score": 118,
+        "winner": true,
+        "record": "15-7",
+        "lines": [
+          13,
+          40,
+          33,
+          32
+        ],
+        "box": {
+          "fgm": 40,
+          "fga": 90,
+          "tpm": 16,
+          "tpa": 42,
+          "ftm": 22,
+          "fta": 25,
+          "oreb": 19,
+          "dreb": 33,
+          "tov": 21,
+          "ast": 26,
+          "paint": 40,
+          "largest_lead": 13,
+          "lead_changes": 4,
+          "efg": 0.5333333333333333,
+          "ts": 0.5841584158415841,
+          "tov_pct": 0.1721311475409836,
+          "orb_pct": 0.41304347826086957,
+          "ftr": 0.2777777777777778,
+          "poss_raw": 103.0,
+          "tpa_rate": 0.4666666666666667,
+          "three_pct": 0.38095238095238093,
+          "poss": 105.14,
+          "ortg": 112.23131063344113,
+          "drtg": 103.6712954156363
+        },
+        "players": [
+          {
+            "name": "Toumani Camara",
+            "id": "4431736",
+            "starter": true,
+            "minutes": 34.0,
+            "pts": 18,
+            "fgm": 7,
+            "fga": 12,
+            "tpm": 4,
+            "tpa": 7,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 3,
+            "dreb": 5,
+            "reb": 8,
+            "ast": 1,
+            "tov": 3,
+            "stl": 4,
+            "blk": 1,
+            "pm": 20,
+            "ts": 0.75,
+            "efg": 0.75,
+            "usg": 0.1750241080038573
+          },
+          {
+            "name": "Deni Avdija",
+            "id": "4683021",
+            "starter": true,
+            "minutes": 33.0,
+            "pts": 27,
+            "fgm": 6,
+            "fga": 11,
+            "tpm": 3,
+            "tpa": 6,
+            "ftm": 12,
+            "fta": 14,
+            "oreb": 1,
+            "dreb": 7,
+            "reb": 8,
+            "ast": 10,
+            "tov": 5,
+            "stl": 0,
+            "blk": 1,
+            "pm": 28,
+            "ts": 0.7867132867132867,
+            "efg": 0.6818181818181818,
+            "usg": 0.26640437158469943
+          },
+          {
+            "name": "Donovan Clingan",
+            "id": "5105565",
+            "starter": true,
+            "minutes": 31.0,
+            "pts": 13,
+            "fgm": 6,
+            "fga": 11,
+            "tpm": 0,
+            "tpa": 3,
+            "ftm": 1,
+            "fta": 2,
+            "oreb": 9,
+            "dreb": 5,
+            "reb": 14,
+            "ast": 1,
+            "tov": 2,
+            "stl": 0,
+            "blk": 2,
+            "pm": 7,
+            "ts": 0.5471380471380471,
+            "efg": 0.5454545454545454,
+            "usg": 0.17762876784769963
+          },
+          {
+            "name": "Ja Morant",
+            "id": "4279888",
+            "starter": true,
+            "minutes": 26.0,
+            "pts": 14,
+            "fgm": 6,
+            "fga": 16,
+            "tpm": 2,
+            "tpa": 6,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 1,
+            "reb": 1,
+            "ast": 4,
+            "tov": 2,
+            "stl": 0,
+            "blk": 0,
+            "pm": 1,
+            "ts": 0.4375,
+            "efg": 0.4375,
+            "usg": 0.27465321563682216
+          },
+          {
+            "name": "Sidy Cissoko",
+            "id": "5081727",
+            "starter": true,
+            "minutes": 28.0,
+            "pts": 2,
+            "fgm": 0,
+            "fga": 5,
+            "tpm": 0,
+            "tpa": 4,
+            "ftm": 2,
+            "fta": 2,
+            "oreb": 1,
+            "dreb": 3,
+            "reb": 4,
+            "ast": 2,
+            "tov": 0,
+            "stl": 1,
+            "blk": 0,
+            "pm": -9,
+            "ts": 0.17006802721088435,
+            "efg": 0.0,
+            "usg": 0.08331147540983606
+          },
+          {
+            "name": "Micah Potter",
+            "id": "4066399",
+            "starter": false,
+            "minutes": 16.0,
+            "pts": 3,
+            "fgm": 1,
+            "fga": 5,
+            "tpm": 0,
+            "tpa": 1,
+            "ftm": 1,
+            "fta": 1,
+            "oreb": 2,
+            "dreb": 3,
+            "reb": 5,
+            "ast": 3,
+            "tov": 1,
+            "stl": 0,
+            "blk": 1,
+            "pm": 2,
+            "ts": 0.275735294117647,
+            "efg": 0.2,
+            "usg": 0.15968032786885247
+          },
+          {
+            "name": "Jrue Holiday",
+            "id": "3995",
+            "starter": false,
+            "minutes": 27.0,
+            "pts": 12,
+            "fgm": 4,
+            "fga": 12,
+            "tpm": 2,
+            "tpa": 5,
+            "ftm": 2,
+            "fta": 2,
+            "oreb": 2,
+            "dreb": 3,
+            "reb": 5,
+            "ast": 3,
+            "tov": 4,
+            "stl": 0,
+            "blk": 0,
+            "pm": -9,
+            "ts": 0.4658385093167702,
+            "efg": 0.4166666666666667,
+            "usg": 0.24802428658166364
+          },
+          {
+            "name": "Scoot Henderson",
+            "id": "4683678",
+            "starter": false,
+            "minutes": 33.0,
+            "pts": 26,
+            "fgm": 9,
+            "fga": 15,
+            "tpm": 4,
+            "tpa": 7,
+            "ftm": 4,
+            "fta": 4,
+            "oreb": 0,
+            "dreb": 3,
+            "reb": 3,
+            "ast": 2,
+            "tov": 3,
+            "stl": 1,
+            "blk": 0,
+            "pm": 24,
+            "ts": 0.7756563245823388,
+            "efg": 0.7333333333333333,
+            "usg": 0.23755191256830602
+          },
+          {
+            "name": "Jayson Kent",
+            "id": "4703889",
+            "starter": false,
+            "minutes": 6.0,
+            "pts": 3,
+            "fgm": 1,
+            "fga": 1,
+            "tpm": 1,
+            "tpa": 1,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 2,
+            "reb": 2,
+            "ast": 0,
+            "tov": 0,
+            "stl": 0,
+            "blk": 0,
+            "pm": -7,
+            "ts": 1.5,
+            "efg": 1.5,
+            "usg": 0.06612021857923497
+          },
+          {
+            "name": "Chris Youngblood",
+            "id": "4706557",
+            "starter": false,
+            "minutes": 8.0,
+            "pts": 0,
+            "fgm": 0,
+            "fga": 2,
+            "tpm": 0,
+            "tpa": 2,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 1,
+            "dreb": 1,
+            "reb": 2,
+            "ast": 0,
+            "tov": 1,
+            "stl": 0,
+            "blk": 0,
+            "pm": -12,
+            "ts": 0.0,
+            "efg": 0.0,
+            "usg": 0.14877049180327867
+          }
+        ],
+        "inactive": [
+          {
+            "name": "Branden Carlson",
+            "id": "4592435",
+            "reason": "COACH'S DECISION"
+          },
+          {
+            "name": "Damian Lillard",
+            "id": "6606",
+            "reason": "RIGHT CALF"
+          }
+        ]
+      },
+      "away": {
+        "abbr": "UTAH",
+        "id": "26",
+        "zh": "爵士",
+        "nickname": "Jazz",
+        "label": "爵士（UTAH）",
+        "home": false,
+        "score": 109,
+        "winner": false,
+        "record": "5-18",
+        "lines": [
+          23,
+          29,
+          24,
+          33
+        ],
+        "box": {
+          "fgm": 35,
+          "fga": 81,
+          "tpm": 8,
+          "tpa": 29,
+          "ftm": 31,
+          "fta": 37,
+          "oreb": 7,
+          "dreb": 27,
+          "tov": 17,
+          "ast": 21,
+          "paint": 40,
+          "largest_lead": 18,
+          "lead_changes": 4,
+          "efg": 0.48148148148148145,
+          "ts": 0.5602384868421053,
+          "tov_pct": 0.1487574378718936,
+          "orb_pct": 0.175,
+          "ftr": 0.4567901234567901,
+          "poss_raw": 107.28,
+          "tpa_rate": 0.35802469135802467,
+          "three_pct": 0.27586206896551724,
+          "poss": 105.14,
+          "ortg": 103.6712954156363,
+          "drtg": 112.23131063344113
+        },
+        "players": [
+          {
+            "name": "Brice Sensabaugh",
+            "id": "5105839",
+            "starter": true,
+            "minutes": 28.0,
+            "pts": 12,
+            "fgm": 4,
+            "fga": 10,
+            "tpm": 2,
+            "tpa": 4,
+            "ftm": 2,
+            "fta": 2,
+            "oreb": 0,
+            "dreb": 0,
+            "reb": 0,
+            "ast": 3,
+            "tov": 1,
+            "stl": 3,
+            "blk": 1,
+            "pm": -11,
+            "ts": 0.551470588235294,
+            "efg": 0.5,
+            "usg": 0.17746637331866594
+          },
+          {
+            "name": "Jusuf Nurkic",
+            "id": "3102530",
+            "starter": true,
+            "minutes": 22.0,
+            "pts": 5,
+            "fgm": 1,
+            "fga": 5,
+            "tpm": 0,
+            "tpa": 2,
+            "ftm": 3,
+            "fta": 5,
+            "oreb": 0,
+            "dreb": 4,
+            "reb": 4,
+            "ast": 2,
+            "tov": 3,
+            "stl": 1,
+            "blk": 0,
+            "pm": -17,
+            "ts": 0.3472222222222222,
+            "efg": 0.2,
+            "usg": 0.19392560537117765
+          },
+          {
+            "name": "Keyonte George",
+            "id": "4433627",
+            "starter": true,
+            "minutes": 40.0,
+            "pts": 19,
+            "fgm": 5,
+            "fga": 13,
+            "tpm": 1,
+            "tpa": 4,
+            "ftm": 8,
+            "fta": 8,
+            "oreb": 0,
+            "dreb": 3,
+            "reb": 3,
+            "ast": 3,
+            "tov": 3,
+            "stl": 0,
+            "blk": 0,
+            "pm": -8,
+            "ts": 0.5750605326876513,
+            "efg": 0.4230769230769231,
+            "usg": 0.2041162058102905
+          },
+          {
+            "name": "Ace Bailey",
+            "id": "4873138",
+            "starter": true,
+            "minutes": 38.0,
+            "pts": 13,
+            "fgm": 5,
+            "fga": 12,
+            "tpm": 1,
+            "tpa": 4,
+            "ftm": 2,
+            "fta": 2,
+            "oreb": 2,
+            "dreb": 6,
+            "reb": 8,
+            "ast": 4,
+            "tov": 2,
+            "stl": 3,
+            "blk": 1,
+            "pm": -1,
+            "ts": 0.5046583850931676,
+            "efg": 0.4583333333333333,
+            "usg": 0.16378608404104414
+          },
+          {
+            "name": "Darryn Peterson",
+            "id": "5041955",
+            "starter": true,
+            "minutes": 37.0,
+            "pts": 22,
+            "fgm": 7,
+            "fga": 16,
+            "tpm": 1,
+            "tpa": 6,
+            "ftm": 7,
+            "fta": 9,
+            "oreb": 0,
+            "dreb": 2,
+            "reb": 2,
+            "ast": 3,
+            "tov": 2,
+            "stl": 1,
+            "blk": 6,
+            "pm": -16,
+            "ts": 0.5511022044088176,
+            "efg": 0.46875,
+            "usg": 0.24824943949900197
+          },
+          {
+            "name": "Kyle Filipowski",
+            "id": "4684793",
+            "starter": false,
+            "minutes": 13.0,
+            "pts": 0,
+            "fgm": 0,
+            "fga": 2,
+            "tpm": 0,
+            "tpa": 1,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 0,
+            "dreb": 4,
+            "reb": 4,
+            "ast": 0,
+            "tov": 2,
+            "stl": 1,
+            "blk": 0,
+            "pm": 8,
+            "ts": 0.0,
+            "efg": 0.0,
+            "usg": 0.12869874262943914
+          },
+          {
+            "name": "Jaxson Hayes",
+            "id": "4397077",
+            "starter": false,
+            "minutes": 25.0,
+            "pts": 16,
+            "fgm": 5,
+            "fga": 5,
+            "tpm": 0,
+            "tpa": 0,
+            "ftm": 6,
+            "fta": 8,
+            "oreb": 3,
+            "dreb": 7,
+            "reb": 10,
+            "ast": 3,
+            "tov": 0,
+            "stl": 2,
+            "blk": 1,
+            "pm": 8,
+            "ts": 0.9389671361502347,
+            "efg": 1.0,
+            "usg": 0.1425467273363668
+          },
+          {
+            "name": "Josh Okogie",
+            "id": "4065663",
+            "starter": false,
+            "minutes": 17.0,
+            "pts": 5,
+            "fgm": 2,
+            "fga": 7,
+            "tpm": 1,
+            "tpa": 5,
+            "ftm": 0,
+            "fta": 0,
+            "oreb": 2,
+            "dreb": 1,
+            "reb": 3,
+            "ast": 1,
+            "tov": 2,
+            "stl": 2,
+            "blk": 0,
+            "pm": -5,
+            "ts": 0.35714285714285715,
+            "efg": 0.35714285714285715,
+            "usg": 0.22143754246535854
+          },
+          {
+            "name": "Cam Thomas",
+            "id": "4432174",
+            "starter": false,
+            "minutes": 19.0,
+            "pts": 17,
+            "fgm": 6,
+            "fga": 11,
+            "tpm": 2,
+            "tpa": 3,
+            "ftm": 3,
+            "fta": 3,
+            "oreb": 0,
+            "dreb": 0,
+            "reb": 0,
+            "ast": 2,
+            "tov": 1,
+            "stl": 1,
+            "blk": 0,
+            "pm": -3,
+            "ts": 0.689935064935065,
+            "efg": 0.6363636363636364,
+            "usg": 0.29322992465412745
+          }
+        ],
+        "inactive": [
+          {
+            "name": "Mo Bamba",
+            "id": "4277919",
+            "reason": "COACH'S DECISION"
+          },
+          {
+            "name": "Svi Mykhailiuk",
+            "id": "3133602",
+            "reason": "LEFT CALF"
+          },
+          {
+            "name": "Isaiah Collier",
+            "id": "4683766",
+            "reason": "COACH'S DECISION"
+          }
+        ]
+      },
+      "blazers": true,
+      "lead_changes_espn": 4,
+      "article": {
+        "id": 50682162,
+        "headline": "Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz",
+        "description": "Deni Avdija had 27 points, 10 assists and eight rebounds, Scoot Henderson scored 26 points and the Portland Trail Blazers beat the Utah Jazz 118-109 on Thursday night.",
+        "url": "http://www.espn.com/nba/recap?gameId=401910089",
+        "published": "2026-12-04T05:46:31Z",
+        "story": null,
+        "quotes": []
+      },
+      "injuries": [
+        {
+          "team": "POR",
+          "team_zh": "开拓者",
+          "name": "Robert Williams III",
+          "id": "4066211",
+          "status": "Out",
+          "detail": "Illness",
+          "location": "Other",
+          "return_date": "2026-12-05",
+          "updated": "2026-12-03T21:05Z"
+        },
+        {
+          "team": "POR",
+          "team_zh": "开拓者",
+          "name": "Yang Hansen",
+          "id": "5217746",
+          "status": "Out",
+          "detail": "Ankle",
+          "location": "Leg",
+          "return_date": "2026-12-05",
+          "updated": "2026-12-03T01:15Z"
+        },
+        {
+          "team": "POR",
+          "team_zh": "开拓者",
+          "name": "Damian Lillard",
+          "id": "6606",
+          "status": "Out",
+          "detail": "Calf",
+          "location": "Leg",
+          "return_date": "2026-12-05",
+          "updated": "2026-12-03T01:11Z"
+        },
+        {
+          "team": "POR",
+          "team_zh": "开拓者",
+          "name": "Vit Krejci",
+          "id": "4578893",
+          "status": "Out",
+          "detail": "Ankle",
+          "location": "Leg",
+          "return_date": "2027-01-12",
+          "updated": "2026-11-11T19:56Z"
+        },
+        {
+          "team": "POR",
+          "team_zh": "开拓者",
+          "name": "Shaedon Sharpe",
+          "id": "4914336",
+          "status": "Out",
+          "detail": "Knee",
+          "location": "Leg",
+          "return_date": "2027-03-02",
+          "updated": "2026-08-24T20:23Z"
+        },
+        {
+          "team": "UTAH",
+          "team_zh": "爵士",
+          "name": "Josh Green",
+          "id": "4432811",
+          "status": "Day-To-Day",
+          "detail": "Ankle",
+          "location": "Leg",
+          "return_date": "2026-12-06",
+          "updated": "2026-12-04T05:50Z"
+        },
+        {
+          "team": "UTAH",
+          "team_zh": "爵士",
+          "name": "Svi Mykhailiuk",
+          "id": "3133602",
+          "status": "Out",
+          "detail": "Calf",
+          "location": "Leg",
+          "return_date": "2026-12-06",
+          "updated": "2026-12-03T01:05Z"
+        },
+        {
+          "team": "UTAH",
+          "team_zh": "爵士",
+          "name": "Lauri Markkanen",
+          "id": "4066336",
+          "status": "Out",
+          "detail": "Hand",
+          "location": "Arm",
+          "return_date": "2027-01-04",
+          "updated": "2026-11-11T18:22Z"
+        },
+        {
+          "team": "UTAH",
+          "team_zh": "爵士",
+          "name": "Jaren Jackson Jr.",
+          "id": "4277961",
+          "status": "Out",
+          "detail": "Knee",
+          "location": "Leg",
+          "return_date": "2026-12-14",
+          "updated": "2026-10-27T19:25Z"
+        }
+      ],
+      "shot_reject": 64,
+      "assists": [
+        {
+          "passer": "Deni Avdija",
+          "scorer": "Toumani Camara",
+          "assists": 3
+        },
+        {
+          "passer": "Ace Bailey",
+          "scorer": "Brice Sensabaugh",
+          "assists": 2
+        },
+        {
+          "passer": "Darryn Peterson",
+          "scorer": "Ace Bailey",
+          "assists": 2
+        },
+        {
+          "passer": "Deni Avdija",
+          "scorer": "Ja Morant",
+          "assists": 2
+        },
+        {
+          "passer": "Deni Avdija",
+          "scorer": "Jrue Holiday",
+          "assists": 2
+        },
+        {
+          "passer": "Ja Morant",
+          "scorer": "Donovan Clingan",
+          "assists": 2
+        },
+        {
+          "passer": "Jrue Holiday",
+          "scorer": "Deni Avdija",
+          "assists": 2
+        },
+        {
+          "passer": "Keyonte George",
+          "scorer": "Darryn Peterson",
+          "assists": 2
+        },
+        {
+          "passer": "Micah Potter",
+          "scorer": "Scoot Henderson",
+          "assists": 2
+        },
+        {
+          "passer": "Ace Bailey",
+          "scorer": "Cam Thomas",
+          "assists": 1
+        },
+        {
+          "passer": "Ace Bailey",
+          "scorer": "Jusuf Nurkic",
+          "assists": 1
+        },
+        {
+          "passer": "Brice Sensabaugh",
+          "scorer": "Darryn Peterson",
+          "assists": 1
+        },
+        {
+          "passer": "Brice Sensabaugh",
+          "scorer": "Jaxson Hayes",
+          "assists": 1
+        },
+        {
+          "passer": "Brice Sensabaugh",
+          "scorer": "Keyonte George",
+          "assists": 1
+        },
+        {
+          "passer": "Cam Thomas",
+          "scorer": "Jaxson Hayes",
+          "assists": 1
+        },
+        {
+          "passer": "Cam Thomas",
+          "scorer": "Josh Okogie",
+          "assists": 1
+        },
+        {
+          "passer": "Darryn Peterson",
+          "scorer": "Jaxson Hayes",
+          "assists": 1
+        },
+        {
+          "passer": "Deni Avdija",
+          "scorer": "Donovan Clingan",
+          "assists": 1
+        },
+        {
+          "passer": "Deni Avdija",
+          "scorer": "Jayson Kent",
+          "assists": 1
+        },
+        {
+          "passer": "Deni Avdija",
+          "scorer": "Micah Potter",
+          "assists": 1
+        },
+        {
+          "passer": "Donovan Clingan",
+          "scorer": "Jrue Holiday",
+          "assists": 1
+        },
+        {
+          "passer": "Ja Morant",
+          "scorer": "Scoot Henderson",
+          "assists": 1
+        },
+        {
+          "passer": "Ja Morant",
+          "scorer": "Toumani Camara",
+          "assists": 1
+        },
+        {
+          "passer": "Jaxson Hayes",
+          "scorer": "Ace Bailey",
+          "assists": 1
+        },
+        {
+          "passer": "Jaxson Hayes",
+          "scorer": "Josh Okogie",
+          "assists": 1
+        },
+        {
+          "passer": "Jaxson Hayes",
+          "scorer": "Keyonte George",
+          "assists": 1
+        },
+        {
+          "passer": "Josh Okogie",
+          "scorer": "Jaxson Hayes",
+          "assists": 1
+        },
+        {
+          "passer": "Jrue Holiday",
+          "scorer": "Scoot Henderson",
+          "assists": 1
+        },
+        {
+          "passer": "Jusuf Nurkic",
+          "scorer": "Cam Thomas",
+          "assists": 1
+        },
+        {
+          "passer": "Jusuf Nurkic",
+          "scorer": "Darryn Peterson",
+          "assists": 1
+        },
+        {
+          "passer": "Keyonte George",
+          "scorer": "Brice Sensabaugh",
+          "assists": 1
+        },
+        {
+          "passer": "Micah Potter",
+          "scorer": "Deni Avdija",
+          "assists": 1
+        },
+        {
+          "passer": "Scoot Henderson",
+          "scorer": "Deni Avdija",
+          "assists": 1
+        },
+        {
+          "passer": "Scoot Henderson",
+          "scorer": "Toumani Camara",
+          "assists": 1
+        },
+        {
+          "passer": "Sidy Cissoko",
+          "scorer": "Donovan Clingan",
+          "assists": 1
+        },
+        {
+          "passer": "Sidy Cissoko",
+          "scorer": "Scoot Henderson",
+          "assists": 1
+        },
+        {
+          "passer": "Toumani Camara",
+          "scorer": "Deni Avdija",
+          "assists": 1
+        }
+      ],
+      "lead_changes_recount": 4,
+      "zones": {
+        "POR": {
+          "限制区": {
+            "fga": 30,
+            "fgm": 15
+          },
+          "底角三分": {
+            "fga": 9,
+            "fgm": 2
+          },
+          "弧顶三分": {
+            "fga": 33,
+            "fgm": 14
+          },
+          "中距离": {
+            "fga": 18,
+            "fgm": 9
+          }
+        },
+        "UTAH": {
+          "弧顶三分": {
+            "fga": 22,
+            "fgm": 7
+          },
+          "中距离": {
+            "fga": 30,
+            "fgm": 15
+          },
+          "底角三分": {
+            "fga": 7,
+            "fgm": 1
+          },
+          "限制区": {
+            "fga": 22,
+            "fgm": 12
+          }
+        }
+      },
+      "shot_count": 171,
+      "flow_points": 516
+    }
+  ],
+  "featured_id": "401910089",
+  "flow_id": "401910086",
+  "judgment": {
+    "kind": "comeback",
+    "game_id": "401910086",
+    "score": 90.0,
+    "headline": "热火以 125–121 击败奇才。热火一度落后 16 分，终场只赢 4 分。",
+    "observation": "观察。逐回合比分里，热火最多落后 16 分，终场净胜 4 分。TS% 是 61.0% 对 58.6%，eFG% 是 60.9% 对 57.7%。",
+    "interpretation": "解释。终场接近，过程不是均势。后段把两位数的落后追了回来，这一场的结果是在那里改变的。一次追分不是稳定的逆转能力。",
+    "evidence": [
+      "比分：热火以 125–121 击败奇才。",
+      "TS%：热火 61.0%，奇才 58.6%。",
+      "eFG%：热火 60.9%，奇才 57.7%。",
+      "ESPN 领先变化次数：9。",
+      "估算百回合得分：热火进攻 115.4 / 防守 111.7，奇才进攻 111.7 / 防守 115.4。攻防评分用两队估算回合的平均值，不是官方 tracking。"
+    ],
+    "boundary": "这是这一晚的描述，不是球员或球队的稳定能力。真实命中率和四要素在单场里波动很大，后文不再把它们说成趋势。"
+  },
+  "overlooked": [
+    {
+      "kind": "low_usage",
+      "game_id": "401910086",
+      "score": 84.74576271186442,
+      "text": "热火的 Davion Mitchell 使用率只有 13.0%，TS% 为 84.7%，出手 9 次，出场 37 分钟。低使用率上的高命中很不稳定，这里只把它当作没有进入主叙事的一场效率，而不是被埋没的核心。"
+    },
+    {
+      "kind": "bench_scorer",
+      "game_id": "401910089",
+      "score": 26,
+      "text": "开拓者的 Scoot Henderson 在 box score 里不是首发，出场 33 分钟，得到 26 分，TS% 77.6%（投篮 15 次，罚球 4 次），使用率 23.8%。这只记录这一场的角色和效率，不能单独说明轮换已经改变。 这场赛后综述：http://www.espn.com/nba/recap?gameId=401910089"
+    }
+  ],
+  "night": {
+    "ts_median": 0.5721984513418448,
+    "efg_median": 0.5137254901960784,
+    "tov_pct_median": 0.1302782717395244,
+    "orb_pct_median": 0.23333333333333334,
+    "ftr_median": 0.31251564455569464,
+    "ortg_median": 111.70863915894819,
+    "drtg_median": 111.70863915894819,
+    "teams": 6
+  },
+  "figures": [
+    "shot_hotspot",
+    "zone_efficiency",
+    "lead_tracker",
+    "four_factors",
+    "usage_ts",
+    "quarter_heat",
+    "point_diff",
+    "assist_links"
+  ],
+  "figure_skips": [
+    "出场时间：数据够用，但当晚优先保留了前面的 8 张。",
+    "单场攻防评分：数据够用，但当晚优先保留了前面的 8 张。",
+    "胜率位置：数据够用，但当晚优先保留了前面的 8 张。",
+    "球员技术热图：数据够用，但当晚优先保留了前面的 8 张。",
+    "球队技术相关：已有投篮坐标，不再用一场里的代数相关代替热区。"
+  ],
+  "standings": {
+    "MIL": {
+      "abbr": "MIL",
+      "zh": "雄鹿",
+      "conference": "东部",
+      "seed": 15.0,
+      "wins": 5.0,
+      "losses": 18.0,
+      "gb": "13",
+      "win_pct": 0.2173913,
+      "diff": -201.0
+    },
+    "CHA": {
+      "abbr": "CHA",
+      "zh": "黄蜂",
+      "conference": "东部",
+      "seed": 14.0,
+      "wins": 5.0,
+      "losses": 15.0,
+      "gb": "11.5",
+      "win_pct": 0.25,
+      "diff": -162.0
+    },
+    "BKN": {
+      "abbr": "BKN",
+      "zh": "篮网",
+      "conference": "东部",
+      "seed": 13.0,
+      "wins": 6.0,
+      "losses": 15.0,
+      "gb": "11",
+      "win_pct": 0.2857143,
+      "diff": -160.0
+    },
+    "WSH": {
+      "abbr": "WSH",
+      "zh": "奇才",
+      "conference": "东部",
+      "seed": 12.0,
+      "wins": 7.0,
+      "losses": 15.0,
+      "gb": "10.5",
+      "win_pct": 0.3181818,
+      "diff": -147.0
+    },
+    "IND": {
+      "abbr": "IND",
+      "zh": "步行者",
+      "conference": "东部",
+      "seed": 11.0,
+      "wins": 8.0,
+      "losses": 14.0,
+      "gb": "9.5",
+      "win_pct": 0.36363637,
+      "diff": -60.0
+    },
+    "TOR": {
+      "abbr": "TOR",
+      "zh": "猛龙",
+      "conference": "东部",
+      "seed": 9.0,
+      "wins": 8.0,
+      "losses": 13.0,
+      "gb": "9",
+      "win_pct": 0.3809524,
+      "diff": 19.0
+    },
+    "CHI": {
+      "abbr": "CHI",
+      "zh": "公牛",
+      "conference": "东部",
+      "seed": 10.0,
+      "wins": 8.0,
+      "losses": 13.0,
+      "gb": "9",
+      "win_pct": 0.3809524,
+      "diff": -116.0
+    },
+    "CLE": {
+      "abbr": "CLE",
+      "zh": "骑士",
+      "conference": "东部",
+      "seed": 8.0,
+      "wins": 10.0,
+      "losses": 12.0,
+      "gb": "7.5",
+      "win_pct": 0.45454547,
+      "diff": -3.0
+    },
+    "ORL": {
+      "abbr": "ORL",
+      "zh": "魔术",
+      "conference": "东部",
+      "seed": 7.0,
+      "wins": 10.0,
+      "losses": 10.0,
+      "gb": "6.5",
+      "win_pct": 0.5,
+      "diff": -44.0
+    },
+    "NY": {
+      "abbr": "NY",
+      "zh": "尼克斯",
+      "conference": "东部",
+      "seed": 6.0,
+      "wins": 12.0,
+      "losses": 10.0,
+      "gb": "5.5",
+      "win_pct": 0.54545456,
+      "diff": 72.0
+    },
+    "ATL": {
+      "abbr": "ATL",
+      "zh": "老鹰",
+      "conference": "东部",
+      "seed": 5.0,
+      "wins": 13.0,
+      "losses": 8.0,
+      "gb": "4",
+      "win_pct": 0.61904764,
+      "diff": 65.0
+    },
+    "BOS": {
+      "abbr": "BOS",
+      "zh": "凯尔特人",
+      "conference": "东部",
+      "seed": 4.0,
+      "wins": 14.0,
+      "losses": 8.0,
+      "gb": "3.5",
+      "win_pct": 0.6363636,
+      "diff": 178.0
+    },
+    "MIA": {
+      "abbr": "MIA",
+      "zh": "热火",
+      "conference": "东部",
+      "seed": 2.0,
+      "wins": 14.0,
+      "losses": 7.0,
+      "gb": "3",
+      "win_pct": 0.6666667,
+      "diff": 30.0
+    },
+    "DET": {
+      "abbr": "DET",
+      "zh": "活塞",
+      "conference": "东部",
+      "seed": 3.0,
+      "wins": 14.0,
+      "losses": 7.0,
+      "gb": "3",
+      "win_pct": 0.6666667,
+      "diff": 124.0
+    },
+    "PHI": {
+      "abbr": "PHI",
+      "zh": "76人",
+      "conference": "东部",
+      "seed": 1.0,
+      "wins": 18.0,
+      "losses": 5.0,
+      "gb": "-",
+      "win_pct": 0.7826087,
+      "diff": 48.0
+    },
+    "SAC": {
+      "abbr": "SAC",
+      "zh": "国王",
+      "conference": "西部",
+      "seed": 15.0,
+      "wins": 2.0,
+      "losses": 19.0,
+      "gb": "15",
+      "win_pct": 0.0952381,
+      "diff": -273.0
+    },
+    "UTAH": {
+      "abbr": "UTAH",
+      "zh": "爵士",
+      "conference": "西部",
+      "seed": 14.0,
+      "wins": 5.0,
+      "losses": 18.0,
+      "gb": "13",
+      "win_pct": 0.2173913,
+      "diff": -154.0
+    },
+    "LAC": {
+      "abbr": "LAC",
+      "zh": "快船",
+      "conference": "西部",
+      "seed": 13.0,
+      "wins": 5.0,
+      "losses": 16.0,
+      "gb": "12",
+      "win_pct": 0.23809524,
+      "diff": -122.0
+    },
+    "NO": {
+      "abbr": "NO",
+      "zh": "鹈鹕",
+      "conference": "西部",
+      "seed": 12.0,
+      "wins": 7.0,
+      "losses": 16.0,
+      "gb": "11",
+      "win_pct": 0.3043478,
+      "diff": -152.0
+    },
+    "PHX": {
+      "abbr": "PHX",
+      "zh": "太阳",
+      "conference": "西部",
+      "seed": 11.0,
+      "wins": 10.0,
+      "losses": 11.0,
+      "gb": "7",
+      "win_pct": 0.47619048,
+      "diff": -27.0
+    },
+    "OKC": {
+      "abbr": "OKC",
+      "zh": "雷霆",
+      "conference": "西部",
+      "seed": 10.0,
+      "wins": 11.0,
+      "losses": 11.0,
+      "gb": "6.5",
+      "win_pct": 0.5,
+      "diff": 42.0
+    },
+    "GS": {
+      "abbr": "GS",
+      "zh": "勇士",
+      "conference": "西部",
+      "seed": 9.0,
+      "wins": 11.0,
+      "losses": 10.0,
+      "gb": "6",
+      "win_pct": 0.52380955,
+      "diff": -19.0
+    },
+    "DEN": {
+      "abbr": "DEN",
+      "zh": "掘金",
+      "conference": "西部",
+      "seed": 8.0,
+      "wins": 11.0,
+      "losses": 9.0,
+      "gb": "5.5",
+      "win_pct": 0.55,
+      "diff": -21.0
+    },
+    "DAL": {
+      "abbr": "DAL",
+      "zh": "独行侠",
+      "conference": "西部",
+      "seed": 7.0,
+      "wins": 12.0,
+      "losses": 9.0,
+      "gb": "5",
+      "win_pct": 0.5714286,
+      "diff": -10.0
+    },
+    "MEM": {
+      "abbr": "MEM",
+      "zh": "灰熊",
+      "conference": "西部",
+      "seed": 6.0,
+      "wins": 15.0,
+      "losses": 8.0,
+      "gb": "3",
+      "win_pct": 0.65217394,
+      "diff": 161.0
+    },
+    "POR": {
+      "abbr": "POR",
+      "zh": "开拓者",
+      "conference": "西部",
+      "seed": 5.0,
+      "wins": 15.0,
+      "losses": 7.0,
+      "gb": "2.5",
+      "win_pct": 0.6818182,
+      "diff": 140.0
+    },
+    "MIN": {
+      "abbr": "MIN",
+      "zh": "森林狼",
+      "conference": "西部",
+      "seed": 4.0,
+      "wins": 17.0,
+      "losses": 6.0,
+      "gb": "1",
+      "win_pct": 0.73913044,
+      "diff": 222.0
+    },
+    "HOU": {
+      "abbr": "HOU",
+      "zh": "火箭",
+      "conference": "西部",
+      "seed": 2.0,
+      "wins": 17.0,
+      "losses": 5.0,
+      "gb": "0.5",
+      "win_pct": 0.77272725,
+      "diff": 202.0
+    },
+    "LAL": {
+      "abbr": "LAL",
+      "zh": "湖人",
+      "conference": "西部",
+      "seed": 3.0,
+      "wins": 17.0,
+      "losses": 5.0,
+      "gb": "0.5",
+      "win_pct": 0.77272725,
+      "diff": 126.0
+    },
+    "SA": {
+      "abbr": "SA",
+      "zh": "马刺",
+      "conference": "西部",
+      "seed": 1.0,
+      "wins": 18.0,
+      "losses": 5.0,
+      "gb": "-",
+      "win_pct": 0.7826087,
+      "diff": 242.0
+    }
+  },
+  "standings_at": "2026-12-04T22:29:48.254609+08:00",
+  "standings_focus": [
+    "POR",
+    "UTAH",
+    "MIA",
+    "WSH"
+  ],
+  "season": {
+    "POR": {
+      "games": 22.0,
+      "ppg": 116.0,
+      "fga": 87.13636,
+      "fta": 27.954546,
+      "fgm": 39.454544,
+      "tpm": 15.136364,
+      "tpa": 43.409092,
+      "ts": 0.5832876410601813,
+      "efg": 0.5396452869961518,
+      "season": "2026-27"
+    },
+    "UTAH": {
+      "games": 23.0,
+      "ppg": 108.304344,
+      "fga": 85.17391,
+      "fta": 24.434782,
+      "fgm": 38.52174,
+      "tpm": 12.956522,
+      "tpa": 37.04348,
+      "ts": 0.5645249011885238,
+      "efg": 0.5283308116299932,
+      "season": "2026-27"
+    },
+    "MIA": {
+      "games": 21.0,
+      "ppg": 118.90476,
+      "fga": 88.09524,
+      "fta": 29.047619,
+      "fgm": 41.809525,
+      "tpm": 13.952381,
+      "tpa": 39.761906,
+      "ts": 0.589359873812747,
+      "efg": 0.5537837855938641,
+      "season": "2026-27"
+    },
+    "WSH": {
+      "games": 22.0,
+      "ppg": 109.86364,
+      "fga": 86.181816,
+      "fta": 25.0,
+      "fgm": 39.409092,
+      "tpm": 11.363636,
+      "tpa": 33.18182,
+      "ts": 0.5652479266285784,
+      "efg": 0.5232067748491167,
+      "season": "2026-27"
+    }
+  },
+  "por": {
+    "include": true,
+    "game_id": "401910089",
+    "team_id": "22",
+    "recent": [
+      {
+        "tip": "2026-11-26T03:00Z",
+        "opponent": "马刺",
+        "where": "主场",
+        "result": "胜",
+        "score": "116–111",
+        "status": "STATUS_FINAL"
+      },
+      {
+        "tip": "2026-11-28T02:30Z",
+        "opponent": "勇士",
+        "where": "主场",
+        "result": "胜",
+        "score": "116–94",
+        "status": "STATUS_FINAL"
+      },
+      {
+        "tip": "2026-11-29T23:00Z",
+        "opponent": "鹈鹕",
+        "where": "主场",
+        "result": "胜",
+        "score": "112–109",
+        "status": "STATUS_FINAL"
+      },
+      {
+        "tip": "2026-12-02T04:00Z",
+        "opponent": "森林狼",
+        "where": "主场",
+        "result": "负",
+        "score": "104–113",
+        "status": "STATUS_FINAL"
+      },
+      {
+        "tip": "2026-12-04T03:00Z",
+        "opponent": "爵士",
+        "where": "主场",
+        "result": "胜",
+        "score": "118–109",
+        "status": "STATUS_FINAL"
+      }
+    ],
+    "next": {
+      "tip": "2026-12-06T03:00Z",
+      "opponent": "灰熊",
+      "where": "主场",
+      "result": "未赛",
+      "score": "—",
+      "status": "STATUS_SCHEDULED"
+    },
+    "schedule_error": false
+  },
+  "recaps": [
+    {
+      "game_id": "401910086",
+      "headline": "Heat erase 16-point deficit on Thompson's big night, top Wizards 125-121 for 14th win in 17 games",
+      "url": "http://www.espn.com/nba/recap?gameId=401910086",
+      "lede": "Giannis Antetokounmpo had 29 points and 13 rebounds, Bam Adebayo was an assist shy of a triple-double and the Miami Heat erased a 16-point deficit to beat the Washington Wizards 125-121 on Thursday night.",
+      "focus": true,
+      "published": "2026-12-04T03:11:32Z"
+    },
+    {
+      "game_id": "401910087",
+      "headline": "Allen and Mitchell each score 22 as the Cavaliers beat the Bulls 116-104 to end their 4-game skid",
+      "url": "http://www.espn.com/nba/recap?gameId=401910087",
+      "lede": "Jarrett Allen had 22 points and 12 rebounds, Donovan Mitchell also scored 22 points and the Cleveland Cavaliers snapped a four-game slide with a 116-104 victory over the Chicago Bulls on Thursday night.",
+      "focus": false,
+      "published": "2026-12-04T03:54:40Z"
+    },
+    {
+      "game_id": "401910089",
+      "headline": "Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz",
+      "url": "http://www.espn.com/nba/recap?gameId=401910089",
+      "lede": "Deni Avdija had 27 points, 10 assists and eight rebounds, Scoot Henderson scored 26 points and the Portland Trail Blazers beat the Utah Jazz 118-109 on Thursday night.",
+      "focus": true,
+      "published": "2026-12-04T05:46:31Z"
+    }
+  ],
+  "quotes": [],
+  "headlines": [
+    {
+      "headline": "Jingle Ball vs. basketball: The Pistons' potential NBA Cup scheduling conflict",
+      "url": "https://www.espn.com/nba/story/_/id/50679407/detroit-pistons-jingle-ball-nba-cup",
+      "published": "2026-12-04T14:16:54Z"
+    },
+    {
+      "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "published": "2026-12-04T13:13:59Z"
+    },
+    {
+      "headline": "NBA coaching carousel: Firings, hirings, what's next for each job",
+      "url": "https://www.espn.com/nba/story/_/id/50677209/coaching-firings-hirings-next-steps",
+      "published": "2026-12-04T13:25:12Z"
+    },
+    {
+      "headline": "Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz",
+      "url": "http://www.espn.com/nba/recap?gameId=401910089",
+      "published": "2026-12-04T05:46:32Z"
+    }
+  ],
+  "rumors_skipped": 0,
+  "injuries": [
+    {
+      "team": "MIA",
+      "team_zh": "热火",
+      "name": "Pelle Larsson",
+      "id": "4601025",
+      "status": "Day-To-Day",
+      "detail": "Ankle",
+      "location": "Leg",
+      "return_date": "2026-12-07",
+      "updated": "2026-12-04T02:15Z"
+    },
+    {
+      "team": "WSH",
+      "team_zh": "奇才",
+      "name": "Tristan Vukcevic",
+      "id": "4997537",
+      "status": "Out",
+      "detail": "Hip",
+      "location": "Torso",
+      "return_date": "2026-12-14",
+      "updated": "2026-12-02T20:48Z"
+    },
+    {
+      "team": "WSH",
+      "team_zh": "奇才",
+      "name": "Felix Okpara",
+      "id": "5105841",
+      "status": "Suspension",
+      "detail": "Suspension",
+      "location": "Other",
+      "return_date": "2026-12-12",
+      "updated": "2026-11-29T22:24Z"
+    },
+    {
+      "team": "WSH",
+      "team_zh": "奇才",
+      "name": "Justin Champagnie",
+      "id": "4432907",
+      "status": "Out",
+      "detail": "Foot",
+      "location": "Leg",
+      "return_date": "2027-02-25",
+      "updated": "2026-10-28T18:38Z"
+    },
+    {
+      "team": "WSH",
+      "team_zh": "奇才",
+      "name": "Jamir Watkins",
+      "id": "4606840",
+      "status": "Out",
+      "detail": "Knee",
+      "location": "Leg",
+      "return_date": "2027-04-02",
+      "updated": "2026-07-30T20:11Z"
+    },
+    {
+      "team": "CHI",
+      "team_zh": "公牛",
+      "name": "Norman Powell",
+      "id": "2595516",
+      "status": "Out",
+      "detail": "Hamstring",
+      "location": "Leg",
+      "return_date": "2026-12-10",
+      "updated": "2026-12-02T20:19Z"
+    },
+    {
+      "team": "CHI",
+      "team_zh": "公牛",
+      "name": "Caleb Wilson",
+      "id": "5095151",
+      "status": "Out",
+      "detail": "Hand",
+      "location": "Arm",
+      "return_date": "2026-12-13",
+      "updated": "2026-11-12T21:35Z"
+    },
+    {
+      "team": "CLE",
+      "team_zh": "骑士",
+      "name": "Norchad Omier",
+      "id": "4702134",
+      "status": "Out",
+      "detail": "Foot",
+      "location": "Leg",
+      "return_date": "2027-01-13",
+      "updated": "2026-12-01T19:07Z"
+    },
+    {
+      "team": "CLE",
+      "team_zh": "骑士",
+      "name": "Nae'Qwan Tomlin",
+      "id": "5106268",
+      "status": "Out",
+      "detail": "Back",
+      "location": "Torso",
+      "return_date": "2026-12-15",
+      "updated": "2026-11-30T18:16Z"
+    },
+    {
+      "team": "CLE",
+      "team_zh": "骑士",
+      "name": "Evan Mobley",
+      "id": "4432158",
+      "status": "Out",
+      "detail": "Toe",
+      "location": "Leg",
+      "return_date": "2026-12-10",
+      "updated": "2026-11-30T18:11Z"
+    },
+    {
+      "team": "POR",
+      "team_zh": "开拓者",
+      "name": "Robert Williams III",
+      "id": "4066211",
+      "status": "Out",
+      "detail": "Illness",
+      "location": "Other",
+      "return_date": "2026-12-05",
+      "updated": "2026-12-03T21:05Z"
+    },
+    {
+      "team": "POR",
+      "team_zh": "开拓者",
+      "name": "Yang Hansen",
+      "id": "5217746",
+      "status": "Out",
+      "detail": "Ankle",
+      "location": "Leg",
+      "return_date": "2026-12-05",
+      "updated": "2026-12-03T01:15Z"
+    },
+    {
+      "team": "POR",
+      "team_zh": "开拓者",
+      "name": "Damian Lillard",
+      "id": "6606",
+      "status": "Out",
+      "detail": "Calf",
+      "location": "Leg",
+      "return_date": "2026-12-05",
+      "updated": "2026-12-03T01:11Z"
+    },
+    {
+      "team": "POR",
+      "team_zh": "开拓者",
+      "name": "Vit Krejci",
+      "id": "4578893",
+      "status": "Out",
+      "detail": "Ankle",
+      "location": "Leg",
+      "return_date": "2027-01-12",
+      "updated": "2026-11-11T19:56Z"
+    },
+    {
+      "team": "POR",
+      "team_zh": "开拓者",
+      "name": "Shaedon Sharpe",
+      "id": "4914336",
+      "status": "Out",
+      "detail": "Knee",
+      "location": "Leg",
+      "return_date": "2027-03-02",
+      "updated": "2026-08-24T20:23Z"
+    },
+    {
+      "team": "UTAH",
+      "team_zh": "爵士",
+      "name": "Josh Green",
+      "id": "4432811",
+      "status": "Day-To-Day",
+      "detail": "Ankle",
+      "location": "Leg",
+      "return_date": "2026-12-06",
+      "updated": "2026-12-04T05:50Z"
+    },
+    {
+      "team": "UTAH",
+      "team_zh": "爵士",
+      "name": "Svi Mykhailiuk",
+      "id": "3133602",
+      "status": "Out",
+      "detail": "Calf",
+      "location": "Leg",
+      "return_date": "2026-12-06",
+      "updated": "2026-12-03T01:05Z"
+    },
+    {
+      "team": "UTAH",
+      "team_zh": "爵士",
+      "name": "Lauri Markkanen",
+      "id": "4066336",
+      "status": "Out",
+      "detail": "Hand",
+      "location": "Arm",
+      "return_date": "2027-01-04",
+      "updated": "2026-11-11T18:22Z"
+    },
+    {
+      "team": "UTAH",
+      "team_zh": "爵士",
+      "name": "Jaren Jackson Jr.",
+      "id": "4277961",
+      "status": "Out",
+      "detail": "Knee",
+      "location": "Leg",
+      "return_date": "2026-12-14",
+      "updated": "2026-10-27T19:25Z"
+    }
+  ],
+  "played_minutes": {
+    "3032977": 34.0,
+    "4066261": 35.0,
+    "6475": 29.0,
+    "4278053": 37.0,
+    "4601025": 17.0,
+    "3059319": 18.0,
+    "3064482": 14.0,
+    "4431772": 15.0,
+    "4997528": 13.0,
+    "5107157": 27.0,
+    "6583": 37.0,
+    "5142718": 35.0,
+    "5174563": 30.0,
+    "5160992": 29.0,
+    "4277905": 30.0,
+    "6609": 3.0,
+    "4278129": 10.0,
+    "4432819": 2.0,
+    "5104155": 19.0,
+    "5144126": 21.0,
+    "5238230": 24.0,
+    "4397189": 26.0,
+    "4432822": 18.0,
+    "4711294": 30.0,
+    "2990984": 30.0,
+    "4871145": 26.0,
+    "4066650": 3.0,
+    "4431687": 14.0,
+    "5044385": 9.0,
+    "5242496": 25.0,
+    "4278067": 17.0,
+    "4395626": 19.0,
+    "4683750": 21.0,
+    "4848625": 3.0,
+    "4066328": 32.0,
+    "3992": 32.0,
+    "3908809": 36.0,
+    "4576087": 28.0,
+    "4683747": 28.0,
+    "3934723": 16.0,
+    "4997530": 3.0,
+    "4066757": 23.0,
+    "4701233": 3.0,
+    "4702099": 3.0,
+    "5023693": 21.0,
+    "5041951": 16.0,
+    "4431736": 34.0,
+    "4683021": 33.0,
+    "5105565": 31.0,
+    "4279888": 26.0,
+    "5081727": 28.0,
+    "4066399": 16.0,
+    "3995": 27.0,
+    "4683678": 33.0,
+    "4703889": 6.0,
+    "4706557": 8.0,
+    "5105839": 28.0,
+    "3102530": 22.0,
+    "4433627": 40.0,
+    "4873138": 38.0,
+    "5041955": 37.0,
+    "4684793": 13.0,
+    "4397077": 25.0,
+    "4065663": 17.0,
+    "4432174": 19.0
+  },
+  "coach_decision_count": 11,
+  "inactive_notes": [
+    "开拓者 Damian Lillard：RIGHT CALF",
+    "爵士 Svi Mykhailiuk：LEFT CALF"
+  ],
+  "audits": [],
+  "failures": [
+    {
+      "source": "NBA CDN scoreboard",
+      "url": "https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json",
+      "status": 403,
+      "error": "HTTP 403"
+    }
+  ],
+  "sources": [
+    {
+      "name": "ESPN scoreboard（探测赛历）",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261204&limit=100"
+    },
+    {
+      "name": "ESPN 赛程日 2026-12-03",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203&limit=100"
+    },
+    {
+      "name": "ESPN summary WSH @ MIA",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086"
+    },
+    {
+      "name": "ESPN summary CLE @ CHI",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910087"
+    },
+    {
+      "name": "ESPN summary UTAH @ POR",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910089"
+    },
+    {
+      "name": "ESPN standings",
+      "url": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+    },
+    {
+      "name": "开拓者赛程",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/por/schedule"
+    },
+    {
+      "name": "POR 赛季技术统计",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/22/statistics"
+    },
+    {
+      "name": "UTAH 赛季技术统计",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/statistics"
+    },
+    {
+      "name": "MIA 赛季技术统计",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/14/statistics"
+    },
+    {
+      "name": "WSH 赛季技术统计",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/27/statistics"
+    },
+    {
+      "name": "赛后稿 Heat erase 16-point deficit on Thompson's big night, top Wizards 125-121 for 14th win in 17 games",
+      "url": "http://www.espn.com/nba/recap?gameId=401910086"
+    },
+    {
+      "name": "赛后稿 Allen and Mitchell each score 22 as the Cavaliers beat the Bulls 116-104 to end their 4-game skid",
+      "url": "http://www.espn.com/nba/recap?gameId=401910087"
+    },
+    {
+      "name": "赛后稿 Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz",
+      "url": "http://www.espn.com/nba/recap?gameId=401910089"
+    },
+    {
+      "name": "ESPN NBA news",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=20"
+    }
+  ],
+  "cdn_note": "cdn.nba.com 的当日记分板没有取到（常见是 403 或超时）。本报比分不用它，也不把失败补成数字。",
+  "x": {
+    "status": "ok",
+    "note": "下面是短摘录，来自当晚出场的球员、当值主教练，或 ESPN 的记者与评论员，并附上原帖。只收录已核实的官方账号，不是按队名关键词去搜的。",
+    "query": "(from:AiriousB OR from:bosnianbeast27 OR from:hayes_jaxson OR from:CallMe_NonStop OR from:JaMorant OR from:clingan_donovan OR from:Jrue_Holiday11) lang:en -is:retweet -is:reply",
+    "queries": [
+      "(from:AiriousB OR from:bosnianbeast27 OR from:hayes_jaxson OR from:CallMe_NonStop OR from:JaMorant OR from:clingan_donovan OR from:Jrue_Holiday11) lang:en -is:retweet -is:reply",
+      "(from:AJ_Dybantsa OR from:AntDavis23 OR from:TheTraeYoung OR from:Giannis_An34 OR from:Bam1of1 OR from:KlayThompson OR from:spidadmitchell OR from:_bigjayy_ OR from:JHarden13 OR from:jaylontyson OR from:buddyhield OR from:JalenJuice4 OR from:isaacokoro303 OR from:tiagosplitter OR from:AlyssaLang OR from:WindhorstESPN OR from:DGreen_14 OR from:mcten OR from:DavePasch OR from:imanshumpert OR from:RealJasonKidd OR from:JLin7 OR from:Katie_George05 OR from:saltersl) lang:en -is:retweet -is:reply",
+      "(from:MikeMonaco_ OR from:ramonashelburne OR from:ShamsCharania OR from:VinceGoodwill) lang:en -is:retweet -is:reply"
+    ],
+    "posts": [
+      {
+        "name": "Giannis Antetokounmpo",
+        "username": "Giannis_An34",
+        "created_at": "2026-12-04T04:19:32.000Z",
+        "text": "STAY HUNGRY 🍽️🔥 https://t.co/wJrvtfAxK5",
+        "truncated": false,
+        "url": "https://x.com/Giannis_An34/status/2128705740940460260"
+      }
+    ]
+  },
+  "next_games": [],
+  "methods_href": "../../docs/methods.md",
+  "cover": {
+    "mode": "game",
+    "slate": "2026-12-03",
+    "kicker": "焦点战",
+    "hero": "16",
+    "unit": "分的洞",
+    "deck": "终场只赢 4 分",
+    "issue_title": "16分的洞",
+    "dek": "热火曾落后 16 分，终场 125–121 赢下奇才。封面只留这场。同夜其余终场在正文。",
+    "n_games": 3,
+    "accent": "#98002E",
+    "second": "#002B5C",
+    "away_zh": "奇才",
+    "away_score": "121",
+    "away_ink": "#002B5C",
+    "away_on": "#F3EEE4",
+    "home_zh": "热火",
+    "home_score": "125",
+    "home_ink": "#98002E",
+    "home_on": "#F3EEE4",
+    "winner_side": "home",
+    "subject_name": "",
+    "masthead": "NBA 画报",
+    "date_display": "2026.12.03",
+    "ink": "#141414",
+    "paper": "#F3EEE4",
+    "gold": "#C6A15B",
+    "alt": "2026.12.03 画报封面：奇才 121，热火 125。16分的洞。"
+  },
+  "figure_files": [
+    {
+      "id": "shot_hotspot",
+      "title": "爵士 @ 开拓者的出手位置",
+      "png": "figures/shot-hotspot-annotated.png",
+      "caption": "颜色是约 2 英尺格子里的出手次数，不是命中率。篮筐取在 (25, 1)，这是和 ESPN 播报距离对齐后的坐标，不是官方 tracking 的声明。"
+    },
+    {
+      "id": "zone_efficiency",
+      "title": "爵士与开拓者的区域效率",
+      "png": "figures/zone-efficiency-annotated.png",
+      "caption": "颜色是该队区域命中率减去同夜其他比赛的命中率，单位为百分点，0 放在中间。对照不含本场。出手次数写在简报正文。"
+    },
+    {
+      "id": "lead_tracker",
+      "title": "奇才 @ 热火的分差",
+      "png": "figures/lead-tracker-annotated.png",
+      "caption": "纵轴为主队得分减客队得分，零线是平局。 ESPN 汇总的领先变化是 9 次。"
+    },
+    {
+      "id": "four_factors",
+      "title": "爵士 @ 开拓者的四要素",
+      "png": "figures/four-factors-annotated.png",
+      "caption": "eFG% 为有效命中率，TOV% 为失误率，ORB% 为进攻篮板率，FTA/FGA 为罚球率。中位数不是赛季基线。"
+    },
+    {
+      "id": "usage_ts",
+      "title": "使用率与真实命中率",
+      "png": "figures/usage-ts-annotated.png",
+      "caption": "点的大小是出场分钟。名字只留给开拓者轮换，以及出手不少于 8 次、真实命中率落在两端的人。重叠的名字不硬挤。"
+    },
+    {
+      "id": "quarter_heat",
+      "title": "分节得分",
+      "png": "figures/quarter-heat-annotated.png",
+      "caption": "颜色是该节得分。没有把比分差或效率写进颜色。"
+    },
+    {
+      "id": "point_diff",
+      "title": "终场分差",
+      "png": "figures/point-diff-annotated.png",
+      "caption": "蓝色表示主队获胜，橙色表示客队获胜。分差来自 ESPN 记分板。"
+    },
+    {
+      "id": "assist_links",
+      "title": "爵士 @ 开拓者的助攻连接",
+      "png": "figures/assist-links-annotated.png",
+      "caption": "句子格式是“球员 makes …（球员 assists）”。这不是全场传球网络，单场一次的连接没有画进去。"
+    }
+  ]
+}
