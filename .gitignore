@@ -1,4 +1,6 @@
 __pycache__/
+reports/.*.partial/
+reports/.*.previous/
 *.py[cod]
 .venv/
 .env

@@ -3,6 +3,9 @@
 from __future__ import annotations
 
 import json
+import shutil
+import traceback
+from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -36,18 +39,233 @@ SHANGHAI = ZoneInfo("Asia/Shanghai")
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
 CDN_SCOREBOARD = "https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json"
 REPO_ROOT = Path(__file__).resolve().parents[1]
+# Inclusive Shanghai calendar days, counting today. A dropped cron is filled by
+# the same-day backup run or by the next successful run while the slate is
+# still inside this window.
+CATCHUP_DAYS = 7
 
 
-def generate(slate: date | None, output_root: Path, skip_figures: bool = False) -> Path:
+class ReportAlreadyComplete(Exception):
+    """A finished reports/<date>/ folder must not be rewritten."""
+
+    def __init__(self, path: Path):
+        self.path = path
+        super().__init__(f"报告已完整，跳过 {path}")
+
+
+@dataclass
+class SlateResult:
+    slate: date
+    status: str
+    path: Path | None = None
+    detail: str = ""
+
+
+@dataclass
+class RunOutcome:
+    results: list[SlateResult]
+    window: tuple[date, date] | None = None
+
+
+@dataclass
+class CatchupPlan:
+    window: tuple[date, date]
+    pending: list[tuple[date, str]]
+    skipped: list[date]
+    waiting: list[date]
+    unavailable: list[tuple[date, str]]
+
+
+def catchup_dates(today: date, days: int = CATCHUP_DAYS) -> list[date]:
+    """Oldest-first Shanghai calendar dates, including today."""
+    if days < 1:
+        raise ValueError("days must be positive")
+    start = today - timedelta(days=days - 1)
+    return [start + timedelta(days=offset) for offset in range(days)]
+
+
+def report_is_complete(folder: Path, slate: date, *, require_figures: bool) -> bool:
+    """True when this folder is a finished slate and must be left untouched.
+
+    Text artifacts plus a brief whose games are all closed (and at least one
+    final) count. A full run also requires the cover, so a text-only folder
+    can still receive figures later. ``--skip-figures`` does not require it.
+    """
+    report = folder / "report.md"
+    issue = folder / "issue.html"
+    brief_path = folder / "data" / "brief.json"
+    if not _nonempty(report) or not _nonempty(issue) or not _nonempty(brief_path):
+        return False
+    if require_figures and not _nonempty(folder / "figures" / "cover.png"):
+        return False
+    try:
+        brief = json.loads(brief_path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError):
+        return False
+    if not isinstance(brief, dict) or brief.get("slate") != slate.isoformat():
+        return False
+    games = brief.get("games")
+    if not isinstance(games, list):
+        return False
+    return slate_is_complete(games)
+
+
+def select_pending_slates(
+    today: date,
+    events_by_date: dict[date, list[dict]],
+    output_root: Path,
+    *,
+    require_figures: bool,
+    calendar: set[date] | None = None,
+    window_days: int = CATCHUP_DAYS,
+) -> tuple[list[tuple[date, str]], list[date], list[date]]:
+    """Choose completed slates that still need a report.
+
+    Returns ``(pending, skipped, waiting)``. ``pending`` is oldest first.
+    The newest completed slate in the window is ``latest_completed``; every
+    earlier gap is ``backfill``. Dates with no events are off days. Dates
+    missing from ``events_by_date`` are left for the caller (usually a failed
+    scoreboard fetch) and are not treated as finished.
+    """
+    window = catchup_dates(today, window_days)
+    if calendar:
+        candidates = [day for day in window if day in calendar]
+    else:
+        candidates = [day for day in window if day in events_by_date]
+    completed: list[date] = []
+    waiting: list[date] = []
+    for slate in candidates:
+        events = events_by_date.get(slate)
+        if events is None:
+            continue
+        if slate_is_complete(events):
+            completed.append(slate)
+            continue
+        if events:
+            waiting.append(slate)
+    latest = completed[-1] if completed else None
+    pending: list[tuple[date, str]] = []
+    skipped: list[date] = []
+    for slate in completed:
+        if report_is_complete(output_root / slate.isoformat(), slate, require_figures=require_figures):
+            skipped.append(slate)
+            continue
+        label = "latest_completed" if slate == latest else "backfill"
+        pending.append((slate, label))
+    return pending, skipped, waiting
+
+
+def plan_catchup(now: datetime, output_root: Path, *, require_figures: bool) -> CatchupPlan:
+    """Look up the recent window. Scoreboards only; summaries and X stay in generate."""
+    moment = _as_shanghai(now)
+    today = moment.date()
+    window = catchup_dates(today, CATCHUP_DAYS)
+    failures: list[dict] = []
+    probe_url = f"{ESPN}/scoreboard?dates={today.strftime('%Y%m%d')}&limit=100"
+    probe = fetch_json(probe_url, source="ESPN scoreboard", failures=failures)
+    full_calendar = set(calendar_dates(probe or {}))
+    candidates = [day for day in window if day in full_calendar] if full_calendar else list(window)
+    events_by_date: dict[date, list[dict]] = {}
+    unavailable: list[tuple[date, str]] = []
+    if isinstance(probe, dict) and today in candidates:
+        events_by_date[today] = _scoreboard_events(probe)
+    for slate in candidates:
+        if slate in events_by_date:
+            continue
+        url = f"{ESPN}/scoreboard?dates={slate.strftime('%Y%m%d')}&limit=100"
+        payload = fetch_json(url, source=f"ESPN scoreboard {slate.isoformat()}", failures=failures)
+        if not isinstance(payload, dict):
+            unavailable.append((slate, _scoreboard_failure(failures, slate)))
+            continue
+        events_by_date[slate] = _scoreboard_events(payload)
+    pending, skipped, waiting = select_pending_slates(
+        today,
+        events_by_date,
+        output_root,
+        require_figures=require_figures,
+        calendar=full_calendar or None,
+    )
+    return CatchupPlan(
+        window=(window[0], window[-1]),
+        pending=pending,
+        skipped=skipped,
+        waiting=waiting,
+        unavailable=unavailable,
+    )
+
+
+def run(
+    slate: date | None,
+    output_root: Path,
+    skip_figures: bool = False,
+    *,
+    now: datetime | None = None,
+) -> RunOutcome:
+    """Write one requested date, or backfill the recent completed window."""
+    output_root.mkdir(parents=True, exist_ok=True)
+    if slate is not None:
+        return RunOutcome(results=[_write_one(slate, output_root, skip_figures, "requested")])
+    moment = _as_shanghai(now or datetime.now(SHANGHAI))
+    plan = plan_catchup(moment, output_root, require_figures=not skip_figures)
+    results: list[SlateResult] = []
+    for day in plan.skipped:
+        results.append(SlateResult(day, "skipped", output_root / day.isoformat(), "complete"))
+    for day, detail in plan.unavailable:
+        results.append(SlateResult(day, "failed", None, detail))
+    for day in plan.waiting:
+        results.append(SlateResult(day, "waiting", None, "not_complete"))
+    for day, selection in plan.pending:
+        results.append(_write_one(day, output_root, skip_figures, selection))
+    results.sort(key=lambda item: item.slate)
+    return RunOutcome(results=results, window=plan.window)
+
+
+def generate(
+    slate: date,
+    output_root: Path,
+    skip_figures: bool = False,
+    *,
+    selection: str = "requested",
+) -> Path:
+    """Write reports/<slate>/. A complete folder is refused before any fetch."""
+    if not isinstance(slate, date):
+        raise TypeError("slate 必须是 datetime.date")
+    dest = output_root / slate.isoformat()
+    if report_is_complete(dest, slate, require_figures=not skip_figures):
+        raise ReportAlreadyComplete(dest)
+    staging = output_root / f".{slate.isoformat()}.partial"
+    if staging.exists():
+        shutil.rmtree(staging)
+    try:
+        _write_slate(slate, staging, skip_figures=skip_figures, selection=selection)
+        _publish_dir(staging, dest)
+    except Exception:
+        if staging.exists():
+            shutil.rmtree(staging)
+        raise
+    return dest
+
+
+def _write_one(slate: date, output_root: Path, skip_figures: bool, selection: str) -> SlateResult:
+    dest = output_root / slate.isoformat()
+    if report_is_complete(dest, slate, require_figures=not skip_figures):
+        return SlateResult(slate, "skipped", dest, "complete")
+    try:
+        path = generate(slate, output_root, skip_figures=skip_figures, selection=selection)
+    except ReportAlreadyComplete:
+        return SlateResult(slate, "skipped", dest, "complete")
+    except Exception as exc:  # noqa: BLE001 - one slate must not drop the rest of the window
+        traceback.print_exc()
+        return SlateResult(slate, "failed", None, str(exc))
+    return SlateResult(slate, "wrote", path, selection)
+
+
+def _write_slate(slate: date, out_dir: Path, *, skip_figures: bool, selection: str) -> None:
     now = datetime.now(SHANGHAI)
     failures: list[dict] = []
     sources: list[dict] = []
-    if slate is None:
-        slate, selection = resolve_slate(now, failures, sources)
-    else:
-        selection = "requested"
     bundle = collect(slate, selection, now, failures, sources)
-    out_dir = prepare_output_dir(output_root / slate.isoformat())
+    prepare_output_dir(out_dir)
     bundle["methods_href"] = Path(
         os_relpath(REPO_ROOT / "docs" / "methods.md", out_dir)
     ).as_posix()
@@ -65,25 +283,52 @@ def generate(slate: date | None, output_root: Path, skip_figures: bool = False) 
         json.dumps(_slim(bundle), ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
-    return out_dir
 
 
-def resolve_slate(now: datetime, failures: list[dict], sources: list[dict]) -> tuple[date, str]:
-    probe_url = f"{ESPN}/scoreboard?dates={now.date().strftime('%Y%m%d')}&limit=100"
-    probe = fetch_json(probe_url, source="ESPN scoreboard", failures=failures)
-    sources.append({"name": "ESPN scoreboard（探测赛历）", "url": probe_url})
-    calendar = calendar_dates(probe or {})
-    upper = now.date()
-    candidates = sorted({item for item in calendar if item <= upper}, reverse=True)[:21]
-    if not candidates:
-        candidates = [upper - timedelta(days=offset) for offset in range(0, 15)]
-    for slate in candidates:
-        url = f"{ESPN}/scoreboard?dates={slate.strftime('%Y%m%d')}&limit=100"
-        payload = fetch_json(url, source=f"ESPN scoreboard {slate.isoformat()}", failures=failures)
-        events = [parse_scoreboard_event(event) for event in (payload or {}).get("events") or []]
-        if slate_is_complete(events):
-            return slate, "latest_completed"
-    return upper, "no_completed_slate"
+def _publish_dir(staging: Path, dest: Path) -> None:
+    """Replace dest only after staging is fully written. Roll back on failure."""
+    backup = dest.parent / f".{dest.name}.previous"
+    if backup.exists():
+        shutil.rmtree(backup)
+    moved = False
+    if dest.exists():
+        dest.rename(backup)
+        moved = True
+    try:
+        staging.rename(dest)
+    except Exception:
+        if moved and not dest.exists() and backup.exists():
+            backup.rename(dest)
+        raise
+    if backup.exists():
+        shutil.rmtree(backup)
+
+
+def _scoreboard_events(payload: dict) -> list[dict]:
+    return [parse_scoreboard_event(event) for event in payload.get("events") or []]
+
+
+def _scoreboard_failure(failures: list[dict], slate: date) -> str:
+    source = f"ESPN scoreboard {slate.isoformat()}"
+    for item in reversed(failures):
+        if item.get("source") != source:
+            continue
+        status = f" HTTP {item['status']}" if item.get("status") else ""
+        return f"记分板没有取到{status}：{item.get('error')}。这次不写，下次再试"
+    return "记分板没有取到，这次不写，下次再试"
+
+
+def _as_shanghai(moment: datetime) -> datetime:
+    if moment.tzinfo is None:
+        return moment.replace(tzinfo=SHANGHAI)
+    return moment.astimezone(SHANGHAI)
+
+
+def _nonempty(path: Path) -> bool:
+    try:
+        return path.is_file() and path.stat().st_size > 0
+    except OSError:
+        return False
 
 
 def slate_is_complete(events: list[dict]) -> bool:
